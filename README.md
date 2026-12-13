@@ -35,12 +35,12 @@ All paths are relative to `event_policy/` unless they start with `simulator/`.
 | Report | Code | Result files |
 |---|---|---|
 | Table 1, baselines vs event Transformer (5-fold CV, player-held-out) | `train.py`, `baselines.py`, `gbm_worker.py`, `compare.py` | `out/main_cv.json`, `out/main_byplayer.json`, `out/baselines.json` |
-| Table 2, ablations | `train.py` (ablation switches), `run_abl.sh` | `out/abl_noopp_f0.json`, `out/abl_indep_f0.json`, `out/abl_hogonly_f0.json` |
+| Table 2, ablations (fold 0 of the 5-fold split) | `train.py` (ablation switches), `run_abl.sh` | `out/f0_e30.json` (full model on fold 0), `out/abl_noopp_f0.json`, `out/abl_indep_f0.json`, `out/abl_hogonly_f0.json` |
 | Table 3, final test on 284 battles collected after the freeze | `eval_fresh.py`, `joint_eval.py`, `train_big.py`, `train_t.py` | `out/fresh_final_*.json` (final model), `out/fresh_old_*.json` (small model, own data only), `out/FROZEN.txt` |
 | Table 4, timing AUC | `timing.py`, `tdata.py`, `kin.py`, `train_t.py`, `compare_t.py`, `summ_t.py` | `out/t_base_*.json`, `out/t_cv_*.json`, `out/t_pre_*.json` |
-| Perception cost on my 8 recorded games | `user8.py`, `eval_noise.py`, `eval_perception_gap.py`, `noisy.py` | `out/user8_*.json`, `out/noise_*.json`, `out/perception_gap_*.json` |
-| Table 5, strength against FirstLight in the simulator | `simulator/fl_adapter/` (FirstLight seated in crforge, exhibition games), `simulator/tuning/rs_*.py` and `rs2_*.py` (rollout search), `simulator/tuning/xi_*.py` (distillation of the search) | `RESULTS.md` section 3.41 (pre-registered fresh-seed test), `simulator/tuning/out/xi/full/summary.md` |
-| Table 6, fusion with FirstLight's Hog specialist | `simulator/tuning/hyb_run.py`, `hyb_harness.py`, `hyb_report.py`, `hyb_queue.sh` | `simulator/tuning/results_snapshot/hyb/hyb_summary.txt`, and the rule fixed before any game: `.../hyb/unpack/out/hyb/mode_rule.txt` |
+| Perception cost on my 8 recorded games | `user8.py`, `eval_noise.py`, `eval_perception_gap.py`, `noisy.py` | `out/user8_frozen.json` (final model; the numbers quoted in the report), `out/perception_gap_v1.json` (small model `final_v1.pt`), `out/noise_*.json` |
+| Table 5, strength against FirstLight in the simulator | `simulator/fl_adapter/` (FirstLight seated in crforge, exhibition games), `simulator/tuning/rs_*.py` and `rs2_*.py` (rollout search), `simulator/tuning/xi_*.py` (distillation of the search) | `simulator/tuning/results_snapshot/flrank/existing_records.txt` (win / loss counts of the exhibition games), `RESULTS.md` sections 3.30, 3.34 and 3.41 (exhibition games and the pre-registered fresh-seed mirror test), `simulator/tuning/out/xi/full/summary.md` (distillation gate) |
+| Table 6, fusion with FirstLight's Hog specialist | `simulator/tuning/hyb_run.py`, `hyb_harness.py`, `hyb_report.py`, `hyb_queue.sh` | `simulator/tuning/results_snapshot/hyb/hyb_summary.txt` (the report's G is `mean G` there: tower-HP difference / 1000 + 2 × crown difference), and the rule fixed before any game: `.../hyb/unpack/out/hyb/mode_rule.txt` |
 | Phone result (111 of 111 plays executed, games lost) | `phone/ios/` | described in `RESULTS.md`, sections 3.13 to 3.17 |
 
 `RESULTS.md` gives, for every number in the report, the section where it was measured, the

@@ -4,7 +4,7 @@
 
 | Set | Files | Battles | Use |
 |---|---|---|---|
-| Development | `event_policy/data/raw/*.json` (6 files) | 657 rows, 537 distinct battles in the files; the report counts 505 battles and 20,679 decisions | 5-fold cross-validation by battle, player-held-out split, ablations |
+| Development | `event_policy/data/raw/*.json` (6 files) | 657 rows, 537 distinct battles in the files; 505 of them have play events (the report's count) and 483 of those yield Hog Rider 2.6 decisions (20,679 decisions), the set every development metric is computed on | 5-fold cross-validation by battle, player-held-out split, ablations |
 | Final test | `event_policy/data/fresh/hog26_fresh_20261113.json` | 284 battles (14,556 decisions, 119,101 half-second timing steps) | Evaluated once, after the models and thresholds were frozen |
 
 How it was collected. Replays cannot be downloaded, so the userscript
@@ -47,8 +47,11 @@ for research in a course project.
 | Cochon123/clash-royale-replays | Hugging Face | Pretraining of the final model (63,825 battles, 2.62 M decisions); a 2 % hold-out by battle is used for model selection |
 | VanguardX101/IL_Replay (FirstLight's replay corpus), revision `059d43a0` | Hugging Face; `event_policy/fetch_firstlight.sh` downloads it | One extra pretraining experiment (`RESULTS_B.md`) |
 
-Overlap between the self-collected battles and the public corpora was checked by battle
-content, not by identifier (`event_policy/check_overlap.py`, `firstlight_overlap.py`).
+Overlap between the self-collected battles and the Cochon123 corpus, and between the
+development and final test sets, is checked by battle tag (`event_policy/prep_big.py`,
+`eval_fresh.py`). The FirstLight corpus has no battle tags, so overlap with it is checked by
+battle content (`event_policy/firstlight_overlap.py`). `event_policy/check_overlap.py` checks
+whether the evaluated players also appear in the public corpus.
 All test numbers in the report come from self-collected data.
 
 ## Data that is not published
