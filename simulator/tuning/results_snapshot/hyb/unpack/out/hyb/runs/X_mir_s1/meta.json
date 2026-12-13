@@ -1,0 +1,30 @@
+{
+ "arm": "X_mir_s1",
+ "specs": [
+  {
+   "kind": "ours"
+  },
+  {
+   "kind": "ours"
+  }
+ ],
+ "agent_seat": 1,
+ "rule_y": 16000,
+ "n_games": 4,
+ "seeds": [
+  299596,
+  299599
+ ],
+ "n_envs": 4,
+ "threads": 2,
+ "wall_s": 9.5,
+ "games_per_s": 0.4228,
+ "split_s": {
+  "fl": 0.0,
+  "ours": 7.5,
+  "sim": 1.2,
+  "scan": 0.4
+ },
+ "fl": {},
+ "steps": 3994
+}

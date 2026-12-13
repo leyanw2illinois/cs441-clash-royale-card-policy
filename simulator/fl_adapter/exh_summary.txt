@@ -1,0 +1,10 @@
+general: n 60  ours W/L/D 47/13/0  win 78% [95% 66, 87]  crowns for/against 0.78/0.22  mean t 281s  errors 0 faults 0
+  ours plays/min 14.15  hog share 17.2%  leak/game 6.13  own-half share 87%
+  fl   plays/min 12.84  hog share 1.4%  leak/game 37.17  own-half share 99%
+  our seat 0: n 30 W/L/D 22/8/0
+  our seat 1: n 30 W/L/D 25/5/0
+spec2: n 60  ours W/L/D 35/25/0  win 58% [95% 46, 70]  crowns for/against 0.58/0.42  mean t 227s  errors 0 faults 0
+  ours plays/min 12.74  hog share 17.7%  leak/game 2.79  own-half share 90%
+  fl   plays/min 11.28  hog share 4.4%  leak/game 23.36  own-half share 99%
+  our seat 0: n 30 W/L/D 14/16/0
+  our seat 1: n 30 W/L/D 21/9/0

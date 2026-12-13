@@ -1,0 +1,32 @@
+FirstLight round-robin in crforge (Hog 2.6 mirror plain, level 11, 1.0 s play delay, mask v2, abilities off,
+argmax, policy A in seat g % 2).  CI = 95 % normal approximation over games.  G = own - enemy tower HP / 1000
++ 2 x crown difference, from A's side.  Hog reach = Hog unit seen in the seat's own observation, enemy tower HP sum
+lower when it disappears than when it appeared (rs3_run rule); first Hog = command time of the first Hog play.
+
+== general vs spec2  (100 games, seeds 299000-299099, faults 0, truncated 0)
+  score general: 0.040 [0.001, 0.079]  (W/D/L 4/0/96)
+  score general by seat: seat 0 0.060, seat 1 0.020
+  mean G (general side): -3.535 [-3.780, -3.291]
+  game length: mean 308.7 s, median 310.1 s, overtime 100 %
+  side        crowns  plays   dead   leak leakmed   Hogs/g  units     reach   1st Hog  median  w/Hog   ref
+  general       0.04   67.0      0  44.80   42.56     1.89    188     0.729     235.6   243.0     89  0.00
+  spec2         0.96   62.8      0  40.87   40.55     6.01    599     0.781     131.5   122.0    100  0.00
+
+== general vs everlight  (100 games, seeds 299100-299199, faults 0, truncated 0)
+  score general: 0.440 [0.343, 0.537]  (W/D/L 43/2/55)  -> inside the 95 % interval of 0.5
+  score general by seat: seat 0 0.500, seat 1 0.380
+  mean G (general side): +0.320 [-0.567, +1.208]
+  game length: mean 288.6 s, median 288.4 s, overtime 100 %
+  side        crowns  plays   dead   leak leakmed   Hogs/g  units     reach   1st Hog  median  w/Hog   ref
+  general       0.43   46.0      2  74.35   23.59     1.49    148     0.378     187.2   242.0     70  0.00
+  everlight     0.55   41.8     44  76.58    6.39     4.76    476     0.672      23.7    10.2     56  0.00
+
+== spec2 vs everlight  (100 games, seeds 299200-299299, faults 0, truncated 0)
+  score spec2: 0.350 [0.256, 0.444]  (W/D/L 35/0/65)
+  score spec2 by seat: seat 0 0.260, seat 1 0.440
+  mean G (spec2 side): +3.208 [+1.261, +5.156]
+  game length: mean 217.3 s, median 205.1 s, overtime 66 %
+  side        crowns  plays   dead   leak leakmed   Hogs/g  units     reach   1st Hog  median  w/Hog   ref
+  spec2         1.03   37.5      0  25.78   26.54     3.79    373     0.458      96.7   120.8     99  0.00
+  everlight     0.65   34.6     32  29.15   17.47     5.14    513     0.706      35.9    10.3     66  0.00
+

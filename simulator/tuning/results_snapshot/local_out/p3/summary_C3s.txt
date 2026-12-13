@@ -1,0 +1,9 @@
+== C3s ==
+-- vs trainer: cfg n win draw cr_for cr_ag crdiff 1stTow(med) c180 ownHP dmg hog ppm lock <tau g/s
+t1256_f_r95 1000 0.264 0.000 1.11 1.97 -0.86 136 126 11876 8472 3.88 9.25 0.63 0.761 1.769
+t080_f_r95 1000 0.357 0.000 1.24 1.74 -0.49 148 134 10906 9203 4.06 9.89 0.67 0.716 1.807
+paired vs t1256_f_r95 (trainer): cfg | win | crowns_against | first_tower_c180 | own_hp_lost | dmg_dealt | crown_diff
+t080_f_r95 | 0.093 [0.054,0.134] | -0.234 [-0.336,-0.137] | 7.723 [4.37,11.295] | -969.917 [-1369.51,-575.728] | 731.471 [452.117,1002.716] | 0.364 [0.232,0.494]
+rank trainer by win: t080_f_r95 > t1256_f_r95
+rank pool by crown diff:
+combined (rank sum): t080_f_r95(2) > t1256_f_r95(3)

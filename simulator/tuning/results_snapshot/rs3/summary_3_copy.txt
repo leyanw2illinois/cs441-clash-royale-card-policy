@@ -1,0 +1,8 @@
+(copied from server out/rs3/summary_3.txt + hogeval/summary.txt, 2026-12-11 08:45 UTC)
+XI_GATE rs3_r1 mirror vs pre_v3 0.5988 | per deck 0:0.728 1:0.660 2:0.590 3:0.595 4:0.585 5:0.505 6:0.700 7:0.640 8:0.560 9:0.425
+XI_GATE rs3_r1 vs FL: G -3.779 score 0.062 crowns -0.88 | bridge share 0.589 hogs/game 8.53 (acc xi_r1: G -3.456 bridge 0.541 hogs 5.47)
+XI_GATE rs3_r1 vs previous xi_r1 (Hog mirror, both seats): score 0.5725 over 200 games
+XI_DECISION REJECT mirror vs pre_v3 0.5988, paired vs xi_r1 -0.0075 (SE 0.0147, n 1000) NOT > 1.96 SE; FL G -3.779 vs xi_r1 -3.456, paired dG -0.323 (SE 0.195, n 192) ok
+hogeval (rs3_run harness, seeds 236000-236191): xi_r1 G -3.453 score 0.1016 Hogs/game 5.47 first Hog 15.9 s reach 0.343 (1039); rs3_r1 G -3.785 score 0.0625 Hogs/game 8.46 first Hog 14.4 s reach 0.444 (1618)
+Coordinator rule (FL paired dG > 0 with 95% CI excluding 0 AND mirror paired diff >= -0.02): FL dG -0.323 [-0.705, +0.059] -> REJECT
+generation: 600 games (297000-297599), 40114 play decisions, 9289 searched (23.2 %, cut 0.38) = 9289 label rows (7973 after WAIT rows dropped), 01:19-07:41 UTC

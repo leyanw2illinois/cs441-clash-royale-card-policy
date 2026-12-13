@@ -1,0 +1,606 @@
+{
+ "n_grid": 45306,
+ "play_rate": 0.11232507835606763,
+ "mean_p_play": 0.118875652551651,
+ "A1_lead": [
+  {
+   "lead": [
+    -10,
+    -3
+   ],
+   "n": 1327,
+   "human_play": 0.10022607385079126,
+   "model_p_play": 0.10451781749725342,
+   "human_hog": 0.04973624717407687,
+   "model_hog": 0.04893220588564873,
+   "human_hog_ci": [
+    0.0382,
+    0.0614
+   ],
+   "model_hog_ci": [
+    0.0432,
+    0.0554
+   ],
+   "human_hog_share": 0.49624060150375937,
+   "model_p_hog_at_plays": 0.4367902874946594,
+   "n_plays": 133
+  },
+  {
+   "lead": [
+    -3,
+    -1
+   ],
+   "n": 2804,
+   "human_play": 0.09843081312410841,
+   "model_p_play": 0.11472554504871368,
+   "human_hog": 0.042796005706134094,
+   "model_hog": 0.04419361799955368,
+   "human_hog_ci": [
+    0.0349,
+    0.0517
+   ],
+   "model_hog_ci": [
+    0.0403,
+    0.0491
+   ],
+   "human_hog_share": 0.43478260869565216,
+   "model_p_hog_at_plays": 0.3697223365306854,
+   "n_plays": 276
+  },
+  {
+   "lead": [
+    -1,
+    1
+   ],
+   "n": 3525,
+   "human_play": 0.14070921985815601,
+   "model_p_play": 0.15393052995204926,
+   "human_hog": 0.04851063829787234,
+   "model_hog": 0.04973049461841583,
+   "human_hog_ci": [
+    0.0414,
+    0.0566
+   ],
+   "model_hog_ci": [
+    0.046,
+    0.054
+   ],
+   "human_hog_share": 0.34475806451612906,
+   "model_p_hog_at_plays": 0.3063508868217468,
+   "n_plays": 496
+  },
+  {
+   "lead": [
+    1,
+    3
+   ],
+   "n": 2946,
+   "human_play": 0.18058384249830278,
+   "model_p_play": 0.1902417540550232,
+   "human_hog": 0.048879837067209775,
+   "model_hog": 0.04605178162455559,
+   "human_hog_ci": [
+    0.0417,
+    0.0566
+   ],
+   "model_hog_ci": [
+    0.0421,
+    0.0501
+   ],
+   "human_hog_share": 0.2706766917293233,
+   "model_p_hog_at_plays": 0.25081509351730347,
+   "n_plays": 532
+  },
+  {
+   "lead": [
+    3,
+    10.1
+   ],
+   "n": 2327,
+   "human_play": 0.238504512247529,
+   "model_p_play": 0.24023191630840302,
+   "human_hog": 0.04598195100988397,
+   "model_hog": 0.04463111609220505,
+   "human_hog_ci": [
+    0.0375,
+    0.0541
+   ],
+   "model_hog_ci": [
+    0.041,
+    0.0483
+   ],
+   "human_hog_share": 0.1927927927927928,
+   "model_p_hog_at_plays": 0.1840943694114685,
+   "n_plays": 555
+  }
+ ],
+ "A2_lead_quiet": [
+  {
+   "lead": [
+    -10,
+    -3
+   ],
+   "n": 1141,
+   "human_play": 0.0876424189307625,
+   "model_p_play": 0.09907475858926773,
+   "human_hog": 0.04645048203330412,
+   "model_hog": 0.048785120248794556,
+   "human_hog_ci": [
+    0.033,
+    0.0583
+   ],
+   "model_hog_ci": [
+    0.0426,
+    0.0549
+   ]
+  },
+  {
+   "lead": [
+    -3,
+    -1
+   ],
+   "n": 2025,
+   "human_play": 0.08592592592592592,
+   "model_p_play": 0.10163059085607529,
+   "human_hog": 0.03950617283950617,
+   "model_hog": 0.0444784089922905,
+   "human_hog_ci": [
+    0.0304,
+    0.0486
+   ],
+   "model_hog_ci": [
+    0.0389,
+    0.0491
+   ]
+  },
+  {
+   "lead": [
+    -1,
+    1
+   ],
+   "n": 1886,
+   "human_play": 0.12036055143160128,
+   "model_p_play": 0.1317722648382187,
+   "human_hog": 0.05090137857900318,
+   "model_hog": 0.048297684639692307,
+   "human_hog_ci": [
+    0.0407,
+    0.0626
+   ],
+   "model_hog_ci": [
+    0.0423,
+    0.0544
+   ]
+  },
+  {
+   "lead": [
+    1,
+    3
+   ],
+   "n": 945,
+   "human_play": 0.15555555555555556,
+   "model_p_play": 0.1685350239276886,
+   "human_hog": 0.04656084656084656,
+   "model_hog": 0.04919898509979248,
+   "human_hog_ci": [
+    0.0347,
+    0.0599
+   ],
+   "model_hog_ci": [
+    0.043,
+    0.0575
+   ]
+  },
+  {
+   "lead": [
+    3,
+    10.1
+   ],
+   "n": 348,
+   "human_play": 0.1839080459770115,
+   "model_p_play": 0.19457082450389862,
+   "human_hog": 0.034482758620689655,
+   "model_hog": 0.041357167065143585,
+   "human_hog_ci": [
+    0.0171,
+    0.0541
+   ],
+   "model_hog_ci": [
+    0.0353,
+    0.0484
+   ]
+  }
+ ],
+ "A3_after big back play": {
+  "n": 526,
+  "human_play": 0.1520912547528517,
+  "model_p_play": 0.15216952562332153,
+  "human_hog": 0.06273764258555133,
+  "model_hog": 0.06592431664466858,
+  "human_hog_ci": [
+   0.0421,
+   0.0836
+  ],
+  "model_hog_ci": [
+   0.0553,
+   0.0776
+  ],
+  "model_P_hog": 0.3931107819080353
+ },
+ "A3_quiet (opp idle >= 6 s)": {
+  "n": 4440,
+  "human_play": 0.10022522522522523,
+  "model_p_play": 0.10791938751935959,
+  "human_hog": 0.0481981981981982,
+  "model_hog": 0.04910440370440483,
+  "human_hog_ci": [
+   0.0416,
+   0.0562
+  ],
+  "model_hog_ci": [
+   0.0455,
+   0.053
+  ],
+  "model_P_hog": 0.46661388874053955
+ },
+ "A3_lane": {
+  "n": 14,
+  "human_opposite": 0.5,
+  "model_opposite": 0.42857142857142855
+ },
+ "A3_lane_model_all": {
+  "n": 174,
+  "model_hog_cell_opposite": 0.5517241379310345
+ },
+ "A4_sweep_e_opp": [
+  {
+   "e_opp": 2,
+   "p_play": 0.10616584122180939,
+   "above_tau": 0.2916,
+   "P_hog": 0.4128090739250183,
+   "hog_top": 0.4688,
+   "attack": 0.03991270065307617,
+   "hog_at_bridge_or_beyond": 0.9948
+  },
+  {
+   "e_opp": 4,
+   "p_play": 0.10376626253128052,
+   "above_tau": 0.2868,
+   "P_hog": 0.4369119703769684,
+   "hog_top": 0.5008,
+   "attack": 0.04217652231454849,
+   "hog_at_bridge_or_beyond": 0.9952
+  },
+  {
+   "e_opp": 6,
+   "p_play": 0.10140200704336166,
+   "above_tau": 0.2784,
+   "P_hog": 0.459532767534256,
+   "hog_top": 0.5292,
+   "attack": 0.044445283710956573,
+   "hog_at_bridge_or_beyond": 0.9952
+  },
+  {
+   "e_opp": 8,
+   "p_play": 0.09954852610826492,
+   "above_tau": 0.276,
+   "P_hog": 0.4793916940689087,
+   "hog_top": 0.562,
+   "attack": 0.046701978892087936,
+   "hog_at_bridge_or_beyond": 0.994
+  },
+  {
+   "e_opp": 10,
+   "p_play": 0.0987241119146347,
+   "above_tau": 0.2748,
+   "P_hog": 0.49603915214538574,
+   "hog_top": 0.584,
+   "attack": 0.04903608560562134,
+   "hog_at_bridge_or_beyond": 0.9936
+  }
+ ],
+ "A4_diff_attack_2_vs_10": {
+  "mean": -0.009123386815190315,
+  "ci": [
+   -0.009804285131394863,
+   -0.008425178937613964
+  ],
+  "dp_play": 0.007441737223416567
+ },
+ "A5_insert_big_back": {
+  "baseline": {
+   "p_play": 0.1012282744050026,
+   "P_hog": 0.4740903377532959,
+   "attack": 0.0467686802148819
+  },
+  "rows": [
+   {
+    "card": "golem",
+    "elixir_input_lowered": true,
+    "p_play": 0.11076682060956955,
+    "P_hog": 0.5749011337757111,
+    "attack": 0.06347335129976273,
+    "hog_opposite_lane": 0.5680000000000001
+   },
+   {
+    "card": "golem",
+    "elixir_input_lowered": false,
+    "p_play": 0.10953021794557571,
+    "P_hog": 0.6167631149291992,
+    "attack": 0.07021524384617805,
+    "hog_opposite_lane": 0.5854
+   },
+   {
+    "card": "pekka",
+    "elixir_input_lowered": true,
+    "p_play": 0.09279758110642433,
+    "P_hog": 0.550863116979599,
+    "attack": 0.0495164655148983,
+    "hog_opposite_lane": 0.6000000000000001
+   },
+   {
+    "card": "pekka",
+    "elixir_input_lowered": false,
+    "p_play": 0.09178712964057922,
+    "P_hog": 0.5854517221450806,
+    "attack": 0.0549845639616251,
+    "hog_opposite_lane": 0.6344000000000001
+   }
+  ]
+ },
+ "B1_by_own_elixir": [
+  {
+   "e_own": [
+    0,
+    2
+   ],
+   "n": 5493,
+   "human_play": 0.04478427089022392,
+   "model_p_play": 0.04394649714231491,
+   "model_above_tau": 0.1103222282905516
+  },
+  {
+   "e_own": [
+    2,
+    4
+   ],
+   "n": 11391,
+   "human_play": 0.07953647616539374,
+   "model_p_play": 0.08634847402572632,
+   "model_above_tau": 0.23562461592485295
+  },
+  {
+   "e_own": [
+    4,
+    6
+   ],
+   "n": 12711,
+   "human_play": 0.11375973566202502,
+   "model_p_play": 0.12125224620103836,
+   "model_above_tau": 0.3345920855951538
+  },
+  {
+   "e_own": [
+    6,
+    8
+   ],
+   "n": 10037,
+   "human_play": 0.12742851449636344,
+   "model_p_play": 0.1385677605867386,
+   "model_above_tau": 0.3956361462588423
+  },
+  {
+   "e_own": [
+    8,
+    9
+   ],
+   "n": 3131,
+   "human_play": 0.1778984350047908,
+   "model_p_play": 0.18589183688163757,
+   "model_above_tau": 0.5701053976365379
+  },
+  {
+   "e_own": [
+    9,
+    9.9
+   ],
+   "n": 1557,
+   "human_play": 0.2466281310211946,
+   "model_p_play": 0.24601759016513824,
+   "model_above_tau": 0.8105330764290302
+  },
+  {
+   "e_own": [
+    9.9,
+    10.1
+   ],
+   "n": 986,
+   "human_play": 0.2748478701825558,
+   "model_p_play": 0.2674116790294647,
+   "model_above_tau": 0.8113590263691683
+  }
+ ],
+ "B2_full_quiet": {
+  "n_states": 963,
+  "n_plays": 181,
+  "human_play": 0.18795430944963656,
+  "model_p_play": 0.20554842054843903,
+  "model_above_tau": 0.7476635514018691,
+  "human_zone": {
+   "enemy": 0.049723756906077346,
+   "front": 0.3701657458563536,
+   "mid": 0.30939226519337015,
+   "back": 0.27071823204419887
+  },
+  "model_zone": {
+   "back": 0.32044198895027626,
+   "front": 0.40331491712707185,
+   "mid": 0.2430939226519337,
+   "enemy": 0.03314917127071823
+  },
+  "human_card": {
+   "musketeer": 0.238,
+   "ice-golem": 0.155,
+   "cannon": 0.149,
+   "hog-rider": 0.144,
+   "ice-spirit": 0.116,
+   "skeletons": 0.083,
+   "the-log": 0.077,
+   "fireball": 0.039
+  },
+  "model_card": {
+   "musketeer": 0.265,
+   "ice-golem": 0.199,
+   "hog-rider": 0.166,
+   "ice-spirit": 0.127,
+   "cannon": 0.099,
+   "skeletons": 0.083,
+   "fireball": 0.033,
+   "the-log": 0.028
+  },
+  "same_card": 0.5966850828729282,
+  "same_zone": 0.6132596685082873
+ },
+ "B2_ref_mid_elixir_quiet": {
+  "n_plays": 596,
+  "human_zone": {
+   "front": 0.6040268456375839,
+   "mid": 0.29194630872483224,
+   "enemy": 0.04865771812080537,
+   "back": 0.05536912751677853
+  },
+  "model_zone": {
+   "front": 0.7046979865771812,
+   "mid": 0.22651006711409397,
+   "back": 0.03523489932885906,
+   "enemy": 0.03355704697986577
+  },
+  "human_card": {
+   "hog-rider": 0.238,
+   "ice-golem": 0.176,
+   "skeletons": 0.154,
+   "ice-spirit": 0.144,
+   "musketeer": 0.114,
+   "the-log": 0.081,
+   "cannon": 0.05,
+   "fireball": 0.042
+  },
+  "model_card": {
+   "hog-rider": 0.23,
+   "ice-golem": 0.22,
+   "ice-spirit": 0.183,
+   "skeletons": 0.154,
+   "the-log": 0.077,
+   "musketeer": 0.064,
+   "cannon": 0.052,
+   "fireball": 0.02
+  }
+ },
+ "B3_sweep_e_own": [
+  {
+   "e_own": 4,
+   "p_play": 0.062288325279951096,
+   "above_tau": 0.1448,
+   "top_zone": {
+    "front": 0.614,
+    "mid": 0.196,
+    "back": 0.151,
+    "enemy": 0.038
+   },
+   "top_card": {
+    "hog-rider": 0.21,
+    "ice-golem": 0.2,
+    "ice-spirit": 0.188,
+    "skeletons": 0.18,
+    "the-log": 0.093,
+    "musketeer": 0.06,
+    "cannon": 0.051,
+    "fireball": 0.02
+   }
+  },
+  {
+   "e_own": 6,
+   "p_play": 0.07838182151317596,
+   "above_tau": 0.2184,
+   "top_zone": {
+    "front": 0.601,
+    "back": 0.186,
+    "mid": 0.173,
+    "enemy": 0.039
+   },
+   "top_card": {
+    "hog-rider": 0.24,
+    "ice-golem": 0.206,
+    "ice-spirit": 0.166,
+    "skeletons": 0.159,
+    "musketeer": 0.1,
+    "the-log": 0.069,
+    "cannon": 0.036,
+    "fireball": 0.025
+   }
+  },
+  {
+   "e_own": 8,
+   "p_play": 0.106541708111763,
+   "above_tau": 0.3312,
+   "top_zone": {
+    "front": 0.57,
+    "back": 0.226,
+    "mid": 0.169,
+    "enemy": 0.035
+   },
+   "top_card": {
+    "ice-golem": 0.226,
+    "hog-rider": 0.224,
+    "ice-spirit": 0.163,
+    "skeletons": 0.15,
+    "musketeer": 0.119,
+    "the-log": 0.058,
+    "cannon": 0.037,
+    "fireball": 0.023
+   }
+  },
+  {
+   "e_own": 9,
+   "p_play": 0.14161361753940582,
+   "above_tau": 0.4772,
+   "top_zone": {
+    "front": 0.555,
+    "back": 0.247,
+    "mid": 0.168,
+    "enemy": 0.03
+   },
+   "top_card": {
+    "hog-rider": 0.223,
+    "ice-golem": 0.222,
+    "ice-spirit": 0.162,
+    "skeletons": 0.145,
+    "musketeer": 0.136,
+    "the-log": 0.052,
+    "cannon": 0.038,
+    "fireball": 0.022
+   }
+  },
+  {
+   "e_own": 10,
+   "p_play": 0.1791994571685791,
+   "above_tau": 0.6572,
+   "top_zone": {
+    "front": 0.536,
+    "back": 0.266,
+    "mid": 0.17,
+    "enemy": 0.028
+   },
+   "top_card": {
+    "ice-golem": 0.227,
+    "hog-rider": 0.223,
+    "ice-spirit": 0.157,
+    "musketeer": 0.15,
+    "skeletons": 0.136,
+    "the-log": 0.046,
+    "cannon": 0.043,
+    "fireball": 0.02
+   }
+  }
+ ]
+}

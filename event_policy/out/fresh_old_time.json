@@ -1,0 +1,73 @@
+{
+ "n": 119101,
+ "battles": 284,
+ "play_rate": 0.1212,
+ "all": {
+  "n": 119101,
+  "play_rate": 0.1212,
+  "auc": [
+   0.7542,
+   0.7494,
+   0.7586
+  ],
+  "ap": [
+   0.3073,
+   0.2984,
+   0.3162
+  ],
+  "logloss": [
+   0.3241,
+   0.3204,
+   0.3272
+  ]
+ },
+ "resp": {
+  "n": 65581,
+  "play_rate": 0.149,
+  "auc": [
+   0.7496,
+   0.7446,
+   0.7546
+  ],
+  "ap": [
+   0.3487,
+   0.3379,
+   0.3594
+  ],
+  "logloss": [
+   0.3692,
+   0.3645,
+   0.3733
+  ]
+ },
+ "idle": {
+  "n": 53520,
+  "play_rate": 0.0872,
+  "auc": [
+   0.7352,
+   0.7262,
+   0.744
+  ],
+  "ap": [
+   0.2095,
+   0.1975,
+   0.2211
+  ],
+  "logloss": [
+   0.2689,
+   0.2631,
+   0.2739
+  ]
+ },
+ "args": {
+  "mode": "run",
+  "hf": "/home/leyanw2/katacr-reproduction/data/hf_cochon/battles.jsonl.gz",
+  "card": "out/old_card_all.pt",
+  "timing": "out/t_old_all.pt",
+  "tau": 0.1582,
+  "name": "old",
+  "own_vars": true,
+  "boot": 1000
+ },
+ "seconds": 13
+}

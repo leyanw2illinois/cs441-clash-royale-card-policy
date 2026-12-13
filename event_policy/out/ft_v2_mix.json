@@ -1,0 +1,59 @@
+{
+ "n": 20679,
+ "n_groups": 483,
+ "card_top1": {
+  "mean": 0.6417,
+  "lo": 0.6333,
+  "hi": 0.6495
+ },
+ "card_nll": {
+  "mean": 0.8769,
+  "lo": 0.8609,
+  "hi": 0.8945
+ },
+ "pos_within1_given_card": {
+  "mean": 0.5531,
+  "lo": 0.5443,
+  "hi": 0.5621
+ },
+ "pos_exact_given_card": {
+  "mean": 0.2749,
+  "lo": 0.2674,
+  "hi": 0.2824
+ },
+ "pos_nll_given_card": {
+  "mean": 3.3489,
+  "lo": 3.3108,
+  "hi": 3.3871
+ },
+ "card_and_within1": {
+  "mean": 0.364,
+  "lo": 0.3555,
+  "hi": 0.3725
+ },
+ "args": {
+  "mode": "finetune",
+  "name": "ft_v2_mix",
+  "cache": "/home/leyanw2/katacr-reproduction/event_policy/cache",
+  "d": 256,
+  "layers": 5,
+  "heads": 8,
+  "drop": 0.1,
+  "ls": 0.05,
+  "sigma": 0.7,
+  "batch": 256,
+  "lr": 0.0002,
+  "wd": 0.05,
+  "steps": 40000,
+  "hog_share": 0.2,
+  "init": "out/pre_v2.pt",
+  "epochs": 8,
+  "other_weight": 0.5,
+  "hf_hog_mix": 0.25,
+  "by": "battle",
+  "seed": 0,
+  "device": "cuda",
+  "amp": false,
+  "eval_every": 2500
+ }
+}

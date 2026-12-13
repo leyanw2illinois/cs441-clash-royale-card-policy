@@ -1,0 +1,89 @@
+{
+ "n": 181685,
+ "battles": 483,
+ "play_rate": 0.1128,
+ "all": {
+  "n": 181685,
+  "play_rate": 0.1128,
+  "auc": [
+   0.7401,
+   0.7367,
+   0.7449
+  ],
+  "ap": [
+   0.2677,
+   0.2602,
+   0.2767
+  ],
+  "logloss": [
+   0.3202,
+   0.3172,
+   0.3231
+  ]
+ },
+ "resp": {
+  "n": 93050,
+  "play_rate": 0.1385,
+  "auc": [
+   0.7427,
+   0.7385,
+   0.7477
+  ],
+  "ap": [
+   0.3119,
+   0.3039,
+   0.3219
+  ],
+  "logloss": [
+   0.3607,
+   0.3565,
+   0.3653
+  ]
+ },
+ "idle": {
+  "n": 88635,
+  "play_rate": 0.0858,
+  "auc": [
+   0.7162,
+   0.7104,
+   0.7229
+  ],
+  "ap": [
+   0.1816,
+   0.1737,
+   0.1898
+  ],
+  "logloss": [
+   0.2778,
+   0.274,
+   0.281
+  ]
+ },
+ "args": {
+  "mode": "cv",
+  "name": "t_cv_surv",
+  "cache": "/home/leyanw2/katacr-reproduction/event_policy/cache",
+  "d": 128,
+  "layers": 3,
+  "heads": 4,
+  "drop": 0.15,
+  "batch": 256,
+  "lr": 0.001,
+  "wd": 0.05,
+  "steps": 12000,
+  "epochs": 6,
+  "hog_share": 0.15,
+  "train_decks": "hog",
+  "kin": false,
+  "binary": false,
+  "aux_card": 0.0,
+  "init": "",
+  "init_t": "",
+  "fold_list": "",
+  "seed": 0,
+  "device": "cuda",
+  "amp": false,
+  "eval_every": 1000
+ },
+ "seconds": 700
+}

@@ -1,0 +1,43 @@
+path: /home/leyanw2/katacr-reproduction/detector_addon/data/images/part2
+train:
+- train
+- gen
+- phone_train
+val: val
+test: null
+names:
+  0: goblin
+  1: bat-evolution
+  2: ice-golem
+  3: barbarian-evolution
+  4: knight
+  5: knight-evolution
+  6: minion
+  7: skeleton-barrel
+  8: firecracker-evolution
+  9: tombstone
+  10: dart-goblin
+  11: ice-wizard
+  12: royal-ghost
+  13: mini-pekka
+  14: musketeer
+  15: valkyrie
+  16: furnace
+  17: baby-dragon
+  18: hunter
+  19: goblin-drill
+  20: inferno-dragon
+  21: magic-archer
+  22: wizard
+  23: witch
+  24: electro-dragon
+  25: bowler
+  26: executioner
+  27: royal-giant-evolution
+  28: goblin-giant
+  29: mega-knight
+  30: archer-evolution
+  31: valkyrie-evolution
+  32: bomber-evolution
+  33: tesla-evolution
+  34: padding_belong

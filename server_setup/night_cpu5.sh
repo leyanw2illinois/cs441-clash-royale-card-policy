@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Decoding-study evals, part 2: only after the s05 fold-B user eval (which decides the user share) has finished.
+set -u
+cd "$HOME/katacr-reproduction"
+log() { echo "$(date -u +%H:%M:%S) $*"; }
+wait_file() { while [ ! -f "$1" ]; do sleep 20; done; }
+idle() { while pgrep -f "setup/eval_heldout.py" > /dev/null; do sleep 10; done; }
+dA=$(ls -td KataCR/logs/StARformer_3L_v0.8_fasthog_ft2a_delayall_* | head -1)
+fA=$(ls -td KataCR/logs/StARformer_3L_v0.8_fasthog_ft3u_foldA_* | head -1)
+fB=$(ls -td KataCR/logs/StARformer_3L_v0.8_fasthog_ft3u_foldB_* | head -1)
+log "cpu5: ft2a=$dA foldA=$fA foldB=$fB"
+wait_file logs/eval_user_ft6_s05_foldB.ft6_s05_foldB.rows.json
+idle; setup/eval_queue.sh "ft3u_foldA=$PWD/$fA/ckpt:1" data/compact_user_n50 logs/evalpd_user_ft3u_foldA --max-anchors 70
+idle; setup/eval_queue.sh "ft3u_foldB=$PWD/$fB/ckpt:1" data/compact_user_n50 logs/evalpd_user_ft3u_foldB --max-anchors 70
+idle; setup/eval_queue.sh "ft2a_e2=$PWD/$dA/ckpt:2" data/compact_val_n50 logs/evalpd_ft2a_e2
+log "cpu5 finished"

@@ -1,0 +1,8 @@
+{
+ "ckpt": "out/t_pre_bin_kin_init.pt",
+ "val_steps": 12954,
+ "plays": 1496,
+ "logloss": 0.2932,
+ "tau": 0.1256,
+ "on_time@1.0": 0.3215
+}

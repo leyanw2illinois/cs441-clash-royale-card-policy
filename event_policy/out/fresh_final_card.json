@@ -1,0 +1,44 @@
+{
+ "n": 14556,
+ "n_groups": 284,
+ "card_top1": {
+  "mean": 0.6422,
+  "lo": 0.6337,
+  "hi": 0.6515
+ },
+ "card_nll": {
+  "mean": 0.852,
+  "lo": 0.8346,
+  "hi": 0.8688
+ },
+ "pos_within1_given_card": {
+  "mean": 0.5212,
+  "lo": 0.5114,
+  "hi": 0.5318
+ },
+ "pos_exact_given_card": {
+  "mean": 0.2522,
+  "lo": 0.2434,
+  "hi": 0.2616
+ },
+ "pos_nll_given_card": {
+  "mean": 3.3792,
+  "lo": 3.3454,
+  "hi": 3.4101
+ },
+ "card_and_within1": {
+  "mean": 0.337,
+  "lo": 0.3281,
+  "hi": 0.347
+ },
+ "args": {
+  "mode": "run",
+  "hf": "/home/leyanw2/katacr-reproduction/data/hf_cochon/battles.jsonl.gz",
+  "card": "out/pre_v3.pt",
+  "timing": "out/t_pre_bin_kin_init.pt",
+  "tau": 0.1256,
+  "name": "final",
+  "own_vars": false,
+  "boot": 1000
+ }
+}

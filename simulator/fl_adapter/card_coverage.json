@@ -1,0 +1,400 @@
+{
+ "decks": [
+  {
+   "id": 0,
+   "name": "hog26",
+   "cards": [
+    "HogRider",
+    "Musketeer",
+    "Cannon",
+    "IceGolemite",
+    "IceSpirits",
+    "Skeletons",
+    "Fireball",
+    "Log"
+   ],
+   "flags": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fl_ids": [
+    26000021,
+    26000014,
+    27000000,
+    26000038,
+    26000030,
+    26000010,
+    28000000,
+    28000011
+   ],
+   "missing": [],
+   "flagged": []
+  },
+  {
+   "id": 1,
+   "name": "d0_bridge_spam",
+   "cards": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "FirespiritHut",
+    "GiantSkeleton",
+    "Heal",
+    "RageBarbarian"
+   ],
+   "flags": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    1
+   ],
+   "fl_ids": [
+    28000001,
+    26000046,
+    26000036,
+    26000042,
+    27000010,
+    26000020,
+    28000016,
+    26000035
+   ],
+   "missing": [],
+   "flagged": [
+    "BattleRam",
+    "ElectroWizard",
+    "RageBarbarian"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "d2_other",
+   "cards": [
+    "ArcherQueen",
+    "Cannon",
+    "Earthquake",
+    "IceSpirits",
+    "RoyalDelivery",
+    "RoyalHogs",
+    "Skeletons",
+    "Log"
+   ],
+   "flags": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "fl_ids": [
+    26000072,
+    27000000,
+    28000014,
+    26000030,
+    28000018,
+    26000059,
+    26000010,
+    28000011
+   ],
+   "missing": [],
+   "flagged": [
+    "Cannon",
+    "RoyalHogs"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "d6_beatdown",
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Snowball",
+    "Graveyard",
+    "SkeletonWarriors",
+    "Witch",
+    "MiniSparkys"
+   ],
+   "flags": [
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "fl_ids": [
+    28000001,
+    26000034,
+    26000003,
+    28000017,
+    28000010,
+    26000025,
+    26000007,
+    26000052
+   ],
+   "missing": [],
+   "flagged": [
+    "Bowler",
+    "Snowball",
+    "Witch"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "d8_beatdown",
+   "cards": [
+    "ElectroWizard",
+    "AngryBarbarians",
+    "Giant",
+    "Heal",
+    "MiniPekka",
+    "Rage",
+    "ZapMachine",
+    "Zap"
+   ],
+   "flags": [
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "fl_ids": [
+    26000042,
+    26000043,
+    26000003,
+    28000016,
+    26000018,
+    28000002,
+    26000033,
+    28000008
+   ],
+   "missing": [],
+   "flagged": [
+    "AngryBarbarians",
+    "Giant",
+    "Zap"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "d9_bait",
+   "cards": [
+    "BarbLog",
+    "FirespiritHut",
+    "GoblinHut",
+    "Graveyard",
+    "IceWizard",
+    "Knight",
+    "Poison",
+    "Skeletons"
+   ],
+   "flags": [
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "fl_ids": [
+    28000015,
+    27000010,
+    27000001,
+    28000010,
+    26000023,
+    26000000,
+    28000009,
+    26000010
+   ],
+   "missing": [],
+   "flagged": [
+    "FirespiritHut",
+    "IceWizard",
+    "Skeletons"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "d10_other",
+   "cards": [
+    "BabyDragon",
+    "Balloon",
+    "BarbLog",
+    "Bowler",
+    "Freeze",
+    "InfernoDragon",
+    "Knight",
+    "Tornado"
+   ],
+   "flags": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "fl_ids": [
+    26000015,
+    26000006,
+    28000015,
+    26000034,
+    28000005,
+    26000037,
+    26000000,
+    28000012
+   ],
+   "missing": [],
+   "flagged": [
+    "BabyDragon",
+    "InfernoDragon",
+    "Knight"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "d12_siege",
+   "cards": [
+    "Archer",
+    "ElectroSpirit",
+    "Fireball",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "Log",
+    "Xbow"
+   ],
+   "flags": [
+    1,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   "fl_ids": [
+    26000001,
+    26000084,
+    28000000,
+    26000000,
+    26000010,
+    27000006,
+    28000011,
+    27000008
+   ],
+   "missing": [],
+   "flagged": [
+    "Archer",
+    "Knight",
+    "Tesla"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "user_gy_gobhut",
+   "cards": [
+    "FirespiritHut",
+    "IceWizard",
+    "Knight",
+    "Graveyard",
+    "Poison",
+    "GoblinHut",
+    "Skeletons",
+    "BarbLog"
+   ],
+   "flags": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fl_ids": [
+    27000010,
+    26000023,
+    26000000,
+    28000010,
+    28000009,
+    27000001,
+    26000010,
+    28000015
+   ],
+   "missing": [],
+   "flagged": [
+    "FirespiritHut",
+    "IceWizard",
+    "Knight"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "user_evolj_gs_zappies",
+   "cards": [
+    "RageBarbarian",
+    "Goblins",
+    "Knight",
+    "GiantSkeleton",
+    "WitchMother",
+    "Assassin",
+    "MiniSparkys",
+    "Arrows"
+   ],
+   "flags": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fl_ids": [
+    26000035,
+    26000002,
+    26000000,
+    26000020,
+    26000083,
+    26000046,
+    26000052,
+    28000001
+   ],
+   "missing": [],
+   "flagged": [
+    "RageBarbarian",
+    "Goblins",
+    "Knight"
+   ]
+  }
+ ],
+ "missing_all": {}
+}

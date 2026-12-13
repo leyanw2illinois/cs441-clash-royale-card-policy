@@ -1,0 +1,102 @@
+dissect part 2 (2026-12-11, server): input-blanking probe on FL General. Local copy of out/dissect/probe_summary.txt,
+probe_extra.txt and control_summary.txt; the per-state rows are in out/dissect/probe_rows.jsonl and control_rows.jsonl.
+
+SETUP
+Games: FL General (Hog 2.6, fl_seat2 v1 fixes, argmax) vs xi_r1 (flt_run defaults), 20 games on seeds 298000-298019,
+  one process with 20 envs, 519 s wall. FL won 20/20. Mean FL plays 59.0, xi_r1 55.5, mean game end 240 s.
+  Control run: 6 games on seeds 298100-298105, 133 s. Total GPU time about 11 min.
+States: FL's own seat. Before every FL decision the FL game (tensorizer, tracker, LSTM state, adapter seat) is copied with
+  rs3_fast.clone_fast. A decision is probed if FL played a card (all of them) or waited (7% random sample).
+  2,323 states: 1,179 plays and 1,144 waits. Game-tick quartiles 95 / 1437 / 2750 / 3945 / 6140 (20 ticks/s), so the
+  sample covers the opening through overtime.
+Per state, the same observation is tensorized on 8 separate copies: full, plus one group neutralised at a time. All 8 go
+  through one forward from the same pre-decision LSTM state.
+  Sanity checks: the copied full variant reproduces FL's real action in 2,323/2,323 states. A no-op re-construction of the
+  observation (control) changes nothing in 688/688 states (TV 0.000).
+Action: argmax, as FL plays. The distribution is the first micro action, {wait} + {(card, cell)}, at temperature 1 (what the
+  argmax uses), computed from FL's own gate / candidate / location heads.
+
+GROUPING OF FL'S OBSERVATION FIELDS AND HOW EACH IS NEUTRALISED (at the ObservationV1 level, before FL's tensorizer)
+enemy_units  every entity with the enemy owner removed: what an empty enemy board looks like to FL (groups, children,
+             relation edges and spatial planes are all rebuilt without them).
+own_units    every entity with FL's own owner removed (same, own side).
+tower_hp     every tower at hitpoints = max_hitpoints, crowns 0 for both players: an undamaged board.
+events       observation.events = (): no recent events (event slots masked, event-count scalar 0).
+enemy_info   opponent belief None; enemy hand / next / cycle / revealed cards / elixir cleared; the copy's set of revealed
+             opponent cards emptied; opponent card tokens set to "nothing revealed" (8 empty + unknown slot); match
+             scalars 15-16 set to the tensorizer's own no-tracker encoding (enemy elixir upper bound 1.0, uncertainty 1.0).
+own_elixir   own elixir_exact / visible = 5.0 (fixed middle value).
+clock        remaining 240 s (60 s into regulation), elixir multiplier 1.0, phase "normal": an early single-elixir clock.
+Not blanked: own hand / cards, candidates and their legality, previous action, LSTM state.
+
+TOKENS FL ACTUALLY SEES AT A DECISION (valid entries, mean / median / max over the 2,323 states)
+own cards 8 / 8 / 8; opponent card slots 7.5 / 8 / 8; towers 5.9 / 6 / 6; battle groups 5.4 / 5 / 15;
+unit entities 6.5 / 6 / 19; events 2.3 / 2 / 12; relation edges 25.9 / 25 / 52; action candidates 3.3 / 4 / 4.
+Plus the 18x32 spatial map and the recurrent state.
+
+RESULTS. Columns:
+  changed  gate differs, or both play and the card, cell or micro-action count differs
+  w->p, p->w  shares of all states in the split
+  card     share of both-play states with a different card
+  cell     share of both-play, same-card states with a different cell
+  shift    mean cell shift in tiles over both-play, same-card states (zeros included)
+  TV, KL   KL(full || blanked) over the first micro action
+  |dPact|  |P(act) full - P(act) blanked|
+
+all states (n 2,323)
+group         changed  w->p   p->w   card   cell   shift   TV     KL     |dPact|
+enemy_units   0.376    0.006  0.217  0.256  0.364  2.88    0.226  1.252  0.072
+own_units     0.315    0.012  0.187  0.063  0.321  1.34    0.163  0.458  0.065
+tower_hp      0.099    0.000  0.086  0.005  0.026  0.15    0.018  0.003  0.011
+events        0.154    0.000  0.146  0.010  0.013  0.10    0.022  0.003  0.018
+enemy_info    0.343    0.000  0.316  0.043  0.103  0.42    0.081  0.038  0.059
+own_elixir    0.260    0.004  0.254  0.002  0.008  0.09    0.077  0.035  0.076
+clock         0.261    0.001  0.254  0.003  0.020  0.10    0.053  0.016  0.051
+
+FL's original action = wait (n 1,144)
+group         changed  w->p   TV     KL     |dPact|
+enemy_units   0.012    0.012  0.095  0.367  0.034
+own_units     0.024    0.024  0.095  0.253  0.055
+tower_hp      0.001    0.001  0.010  0.002  0.008
+events        0.001    0.001  0.011  0.001  0.010
+enemy_info    0.001    0.001  0.046  0.022  0.037
+own_elixir    0.009    0.009  0.043  0.017  0.042
+clock         0.002    0.002  0.031  0.009  0.030
+
+FL's original action = play (n 1,179)
+group         changed  p->w   card   cell   shift   TV     KL     |dPact|  P(act) after   still clearly playing? (P(act) blanked < 0.3)
+enemy_units   0.729    0.427  0.256  0.364  2.88    0.354  2.111  0.108    0.570->0.479   0.129
+own_units     0.598    0.368  0.063  0.321  1.34    0.229  0.657  0.074    0.570->0.542   0.034
+tower_hp      0.194    0.169  0.005  0.026  0.15    0.025  0.005  0.014    0.570->0.558   0.000
+events        0.303    0.287  0.010  0.013  0.10    0.031  0.004  0.025    0.570->0.545   0.000
+enemy_info    0.675    0.622  0.043  0.103  0.42    0.114  0.054  0.081    0.570->0.489   0.004
+own_elixir    0.505    0.500  0.002  0.008  0.09    0.110  0.051  0.108    0.570->0.486   0.115
+clock         0.513    0.501  0.003  0.020  0.10    0.075  0.023  0.070    0.570->0.502   0.004
+Mean cell shift among states whose cell changed (same card): enemy_units about 7.9 tiles, own_units 4.2, enemy_info 4.1,
+clock 5.0, tower_hp 5.8, events 7.7, own_elixir about 11 (the last four rest on 1-3% of states).
+
+KEY CAVEAT FOR READING p->w: FL's gate sits on the threshold when it plays. Full-observation P(act) at FL's play states has
+  quartiles 0.500 / 0.519 / 0.547 / 0.603 / 0.816; 73.6% of plays have P(act) in [0.5, 0.6), and only 0.4% are at 0.8 or
+  above. Under argmax over a 0.25 s cadence, FL plays at the first decision where P(act) crosses 0.5, so any small push
+  flips the tick (mostly a short delay, not a different plan).
+  At waits, P(act) median is 0.142 and only 10% are at 0.4 or above.
+  Restricted to confident plays (P(act) >= 0.7, n 66), the play->wait share is:
+    enemy_units 0.515, own_units 0.030, every other group 0.000.
+  The TV / KL columns are the threshold-free measure.
+Clock control (688 states): remaining time alone p->w at plays 0.217 (TV 0.023); elixir multiplier + phase alone
+  p->w 0.378 (TV 0.043). Most of the clock effect is the double / triple elixir flag, not the remaining time.
+
+READING
+1. Enemy units on the board carry the decision. They have the largest distribution shift by far (TV 0.35 and KL 2.1 at
+   plays; KL 0.37 even at waits). They are the only group that changes the card (26% of both-play states) and moves the
+   cell far (37% of same-card plays, about 8 tiles when it moves). They are also the only group that turns confident
+   plays into waits (52%). These are exactly the inputs our event model does not have (it sees only card plays and their
+   positions at play time, no unit positions afterwards).
+2. Own units come second (TV 0.23 at plays, card change 6%, cell change 32%, about 4 tiles): support and placement
+   relative to its own troops.
+3. Enemy elixir / revealed cards, own elixir and the elixir-rate clock mainly shift the timing of a play (P(act) about
+   -0.07 to -0.08) and almost never the card or cell (card 0.2-4%). Our model has these, or approximations: own and
+   opponent elixir estimates, time and phase bins, the opponent's revealed plays in its history.
+4. Towers' HP and the event stream barely matter: TV 0.02-0.03, card / cell almost unchanged, no confident play flipped.
+   FL's 32-slot event encoder is not where its decisions come from, so an event-sequence model is not copying FL's main
+   input.

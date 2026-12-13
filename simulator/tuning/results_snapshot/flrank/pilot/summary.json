@@ -1,0 +1,224 @@
+{
+ "pilot_general_spec2": {
+  "A": "general",
+  "B": "spec2",
+  "n": 4,
+  "seeds": [
+   299000,
+   299003
+  ],
+  "faults": 0,
+  "truncated": 0,
+  "wins_A": 1,
+  "draws": 0,
+  "wins_B": 3,
+  "score_A": [
+   0.25,
+   -0.24,
+   0.74
+  ],
+  "G_A": [
+   -2.3815,
+   -5.751029265263424,
+   0.9880292652634237
+  ],
+  "score_A_seat0": [
+   0.5,
+   -0.48,
+   1.48
+  ],
+  "score_A_seat1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "len_mean_s": 307.5875,
+  "len_median_s": 309.45,
+  "overtime_share": 1.0,
+  "side": {
+   "general": {
+    "plays_per_game": 65.75,
+    "dead_games_no_play": 0,
+    "leak_per_game": 46.7275,
+    "leak_median": 46.0265,
+    "hog_plays_per_game": 1.75,
+    "hog_units_tracked": 7,
+    "hog_reach_share": 0.7142857142857143,
+    "games_with_hog": 3,
+    "first_hog_mean_s": 211.33333333333334,
+    "first_hog_median_s": 199.75,
+    "refused_per_game": 0.0,
+    "requests_per_game": 65.75,
+    "decisions_per_game": 1212.75,
+    "adapter_errors": 0,
+    "crowns_per_game": 0.25
+   },
+   "spec2": {
+    "plays_per_game": 61.25,
+    "dead_games_no_play": 0,
+    "leak_per_game": 45.99525,
+    "leak_median": 41.5265,
+    "hog_plays_per_game": 6.0,
+    "hog_units_tracked": 24,
+    "hog_reach_share": 0.6666666666666666,
+    "games_with_hog": 4,
+    "first_hog_mean_s": 136.1875,
+    "first_hog_median_s": 122.875,
+    "refused_per_game": 0.0,
+    "requests_per_game": 61.25,
+    "decisions_per_game": 1212.75,
+    "adapter_errors": 0,
+    "crowns_per_game": 0.75
+   }
+  },
+  "ci_contains_half": true
+ },
+ "pilot_general_everlight": {
+  "A": "general",
+  "B": "everlight",
+  "n": 4,
+  "seeds": [
+   299100,
+   299103
+  ],
+  "faults": 0,
+  "truncated": 0,
+  "wins_A": 1,
+  "draws": 0,
+  "wins_B": 3,
+  "score_A": [
+   0.25,
+   -0.24,
+   0.74
+  ],
+  "G_A": [
+   -1.3792499999999999,
+   -6.530621367195988,
+   3.7721213671959886
+  ],
+  "score_A_seat0": [
+   0.5,
+   -0.48,
+   1.48
+  ],
+  "score_A_seat1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "len_mean_s": 275.375,
+  "len_median_s": 275.475,
+  "overtime_share": 1.0,
+  "side": {
+   "general": {
+    "plays_per_game": 55.5,
+    "dead_games_no_play": 0,
+    "leak_per_game": 38.45075,
+    "leak_median": 15.732,
+    "hog_plays_per_game": 2.25,
+    "hog_units_tracked": 9,
+    "hog_reach_share": 0.4444444444444444,
+    "games_with_hog": 3,
+    "first_hog_mean_s": 170.66666666666666,
+    "first_hog_median_s": 152.75,
+    "refused_per_game": 0.0,
+    "requests_per_game": 55.5,
+    "decisions_per_game": 1083.75,
+    "adapter_errors": 0,
+    "crowns_per_game": 0.25
+   },
+   "everlight": {
+    "plays_per_game": 52.0,
+    "dead_games_no_play": 1,
+    "leak_per_game": 39.058,
+    "leak_median": 2.3125,
+    "hog_plays_per_game": 5.75,
+    "hog_units_tracked": 23,
+    "hog_reach_share": 0.8260869565217391,
+    "games_with_hog": 3,
+    "first_hog_mean_s": 10.05,
+    "first_hog_median_s": 10.05,
+    "refused_per_game": 0.0,
+    "requests_per_game": 51.25,
+    "decisions_per_game": 1083.75,
+    "adapter_errors": 0,
+    "crowns_per_game": 0.75
+   }
+  },
+  "ci_contains_half": true
+ },
+ "pilot_spec2_everlight": {
+  "A": "spec2",
+  "B": "everlight",
+  "n": 4,
+  "seeds": [
+   299200,
+   299203
+  ],
+  "faults": 0,
+  "truncated": 0,
+  "wins_A": 0,
+  "draws": 0,
+  "wins_B": 4,
+  "score_A": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "G_A": [
+   -3.57375,
+   -5.287385367077839,
+   -1.860114632922161
+  ],
+  "score_A_seat0": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "score_A_seat1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "len_mean_s": 241.3875,
+  "len_median_s": 236.525,
+  "overtime_share": 1.0,
+  "side": {
+   "spec2": {
+    "plays_per_game": 52.75,
+    "dead_games_no_play": 0,
+    "leak_per_game": 8.714500000000001,
+    "leak_median": 9.2145,
+    "hog_plays_per_game": 4.0,
+    "hog_units_tracked": 16,
+    "hog_reach_share": 0.6875,
+    "games_with_hog": 4,
+    "first_hog_mean_s": 74.875,
+    "first_hog_median_s": 63.5,
+    "refused_per_game": 0.0,
+    "requests_per_game": 52.75,
+    "decisions_per_game": 948.0,
+    "adapter_errors": 0,
+    "crowns_per_game": 0.0
+   },
+   "everlight": {
+    "plays_per_game": 51.5,
+    "dead_games_no_play": 0,
+    "leak_per_game": 7.1205,
+    "leak_median": 0.259,
+    "hog_plays_per_game": 9.25,
+    "hog_units_tracked": 37,
+    "hog_reach_share": 0.6216216216216216,
+    "games_with_hog": 4,
+    "first_hog_mean_s": 11.299999999999999,
+    "first_hog_median_s": 10.7,
+    "refused_per_game": 0.0,
+    "requests_per_game": 50.75,
+    "decisions_per_game": 948.0,
+    "adapter_errors": 0,
+    "crowns_per_game": 1.0
+   }
+  },
+  "ci_contains_half": false
+ }
+}

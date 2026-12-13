@@ -1,0 +1,21 @@
+everlight_v2: n 60  ours W/L/D 0/60/0  win 0% [95% -0, 6]  crowns for/against 0.00/1.12  mean t 190s  errors 0 faults 0
+  ours plays/min 11.88  hog share 13.8%  leak/game 0.60  own-half share 93%
+  fl   plays/min 11.80  hog share 12.4%  leak/game 0.80  own-half share 93%
+  our seat 0: n 30 W/L/D 0/30/0
+  our seat 1: n 30 W/L/D 0/30/0
+== exh_everlight_v2: games 60 decisions 44566  act rate 4.9%  plays/min(req) 11.5
+  wait at full elixir: 89.3% of 169 full-elixir decisions (0.4% of decisions at full)
+  P(act) mean by effective elixir: 0:0.07 1:0.11 2:0.13 3:0.12 4:0.18 5:0.18 6:0.19 7:0.19 8:0.22 9:0.39 10:0.58
+  requests: {'skel': 346, 'spirit': 341, 'golem': 303, 'cannon': 280, 'hog': 270, 'musk': 253, 'log': 228, 'fireball': 157}  own-half requested 92%
+  executed != requested cell 0, card mismatch 0, refused/closed 5 of 2178
+  hog requested 270 (12.4%), at bridge rows 12-14 208, executed there 208
+  decisions with own play waiting 18.6%  scalar means: mult/3 0.459  elixir/10 0.687  reserved/10 0.050
+  forced-ACT preference while waiting: {'log': 8154, 'spirit': 7099, 'skel': 6622, 'golem': 6382, 'hog': 5945, 'musk': 2995, 'fireball': 2897, 'cannon': 462}
+  adapter counters: {'card_grouped': 185280, 'diff_events': 83354, 'bin0': 2236, 'multi_play_decisions': 69, 'offset_ignored': 2242, 'touch_late_ticks': 69, 'obs_pending': 8187, 'near_no_mask': 435, 'near_cached_mask': 495, 'near_open': 496, 'skip_unknown:IceGolemiteDeathArea': 112, 'cf_closed_affordable': 3460, 'cf_closed:Log': 721, 'cf_closed:HogRider': 279, 'cf_closed:Fireball': 459, 'cf_closed:Skeletons': 487, 'cf_closed:Cannon': 481, 'cf_closed:IceSpirits': 283, 'cf_closed:Musketeer': 469, 'late_tick': 50, 'late_drop': 5, 'cf_closed:IceGolemite': 281, 'bin4': 2, 'bin3': 2, 'bin2': 6, 'bin1': 1}
+== exh_everlight_v2 (Everlight extras): decisions 44566, play decisions 2178
+  delay bins of planned plays: {0: 2236, 1: 1, 2: 6, 3: 2, 4: 2}
+  decisions with a near-miss slot open 1.5%; plays planned at bin>=1 11
+  decision->crforge touch ticks: mean 2.51 dist {1: 541, 2: 520, 3: 578, 4: 528, 5: 3, 6: 1, 8: 2}
+  decisions showing own pending_actions 18.4%
+  not accepted (dropped or refused): 5 of 2178
+  adapter: near_open 496 near_cached_mask 495 near_no_mask 435 cf_closed_affordable 3460 late_tick 50 late_drop 5 cf_refused 0 multi_play_decisions 69 touch_late_ticks 69 obs_pending 8187

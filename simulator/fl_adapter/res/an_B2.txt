@@ -1,0 +1,70 @@
+== E_all: games 5 decisions 4505  act rate 6.1%  plays/min(req) 14.5
+  wait at full elixir: 80.8% of 73 full-elixir decisions (1.6% of decisions at full)
+  P(act) mean by effective elixir: 0:0.02 1:0.10 2:0.17 3:0.13 4:0.24 5:0.20 6:0.17 7:0.21 8:0.20 9:0.29 10:0.40
+  requests: {'skel': 54, 'spirit': 51, 'musk': 40, 'log': 40, 'golem': 37, 'cannon': 36, 'hog': 12, 'fireball': 7}  own-half requested 96%
+  executed != requested cell 0, card mismatch 0, refused/closed 0 of 277
+  hog requested 12 (4.3%), at bridge rows 12-14 10, executed there 10
+  decisions with own play waiting 23.0%  scalar means: mult/3 0.509  elixir/10 0.569  reserved/10 0.000
+  forced-ACT preference while waiting: {'golem': 1151, 'skel': 673, 'musk': 493, 'spirit': 444, 'log': 391, 'fireball': 305, 'hog': 165, 'cannon': 162}
+  adapter counters: {'card_grouped': 21521, 'diff_events': 8799, 'offset_ignored': 277, 'obs_pending': 1036, 'skip_unknown:IceGolemiteDeathArea': 19}
+== G_alls: games 5 decisions 4014  act rate 5.9%  plays/min(req) 13.9
+  wait at full elixir: 78.6% of 14 full-elixir decisions (0.3% of decisions at full)
+  P(act) mean by effective elixir: 0:0.06 1:0.12 2:0.17 3:0.12 4:0.22 5:0.17 6:0.18 7:0.17 8:0.21 9:0.31 10:0.34
+  requests: {'skel': 43, 'spirit': 42, 'golem': 33, 'log': 31, 'cannon': 30, 'musk': 30, 'hog': 16, 'fireball': 12}  own-half requested 90%
+  executed != requested cell 0, card mismatch 0, refused/closed 0 of 237
+  hog requested 16 (6.8%), at bridge rows 12-14 16, executed there 16
+  decisions with own play waiting 22.4%  scalar means: mult/3 0.491  elixir/10 0.480  reserved/10 0.000
+  forced-ACT preference while waiting: {'golem': 676, 'skel': 618, 'musk': 459, 'log': 441, 'spirit': 402, 'fireball': 228, 'cannon': 153, 'hog': 143}
+  adapter counters: {'card_grouped': 17245, 'diff_events': 7791, 'offset_ignored': 237, 'obs_pending': 901, 'skip_unknown:IceGolemiteDeathArea': 10, 'dropped_second_play': 1}
+== I_v0s: games 5 decisions 4325  act rate 6.8%  plays/min(req) 15.9
+  wait at full elixir: 0.0% of 0 full-elixir decisions (0.0% of decisions at full)
+  P(act) mean by effective elixir: 0:0.05 1:0.10 2:0.12 3:0.08 4:0.12 5:0.08 6:0.10 7:0.08 8:0.12 9:0.13
+  requests: {'spirit': 57, 'skel': 57, 'log': 49, 'golem': 48, 'cannon': 37, 'hog': 18, 'musk': 15, 'fireball': 11}  own-half requested 95%
+  executed != requested cell 0, card mismatch 0, refused/closed 0 of 292
+  hog requested 18 (6.2%), at bridge rows 12-14 18, executed there 18
+  decisions with own play waiting 26.2%  scalar means: mult/3 0.051  elixir/10 0.312  reserved/10 0.055
+  forced-ACT preference while waiting: {'golem': 434, 'hog': 332, 'skel': 318, 'log': 307, 'spirit': 278, 'cannon': 196, 'fireball': 67, 'musk': 34}
+  adapter counters: {'offset_ignored': 292, 'skip_unknown:IceGolemiteDeathArea': 10}
+== I_alls: games 5 decisions 4097  act rate 7.0%  plays/min(req) 16.3
+  wait at full elixir: 0.0% of 0 full-elixir decisions (0.0% of decisions at full)
+  P(act) mean by effective elixir: 0:0.05 1:0.15 2:0.17 3:0.11 4:0.14 5:0.09 6:0.07 7:0.09 8:0.12
+  requests: {'spirit': 57, 'skel': 57, 'log': 54, 'golem': 50, 'cannon': 38, 'hog': 17, 'fireball': 7, 'musk': 5}  own-half requested 98%
+  executed != requested cell 0, card mismatch 0, refused/closed 0 of 285
+  hog requested 17 (6.0%), at bridge rows 12-14 17, executed there 17
+  decisions with own play waiting 28.2%  scalar means: mult/3 0.490  elixir/10 0.221  reserved/10 0.000
+  forced-ACT preference while waiting: {'golem': 540, 'spirit': 278, 'skel': 236, 'cannon': 164, 'log': 129, 'hog': 114, 'fireball': 42, 'musk': 23}
+  adapter counters: {'card_grouped': 20727, 'offset_ignored': 285, 'obs_pending': 1155, 'diff_events': 10658, 'skip_unknown:IceGolemiteDeathArea': 13}
+== S_all: games 5 decisions 3747  act rate 4.6%  plays/min(req) 10.9
+  wait at full elixir: 95.0% of 318 full-elixir decisions (8.5% of decisions at full)
+  P(act) mean by effective elixir: 0:0.03 1:0.11 2:0.10 3:0.11 4:0.22 5:0.19 6:0.18 7:0.20 8:0.22 9:0.26 10:0.35
+  requests: {'skel': 31, 'spirit': 29, 'cannon': 25, 'musk': 24, 'hog': 23, 'log': 19, 'fireball': 12, 'golem': 11}  own-half requested 91%
+  executed != requested cell 0, card mismatch 0, refused/closed 0 of 174
+  hog requested 23 (13.2%), at bridge rows 12-14 21, executed there 21
+  decisions with own play waiting 17.2%  scalar means: mult/3 0.461  elixir/10 0.578  reserved/10 0.000
+  forced-ACT preference while waiting: {'skel': 714, 'hog': 638, 'musk': 554, 'spirit': 414, 'golem': 382, 'log': 339, 'fireball': 106, 'cannon': 64}
+  adapter counters: {'card_grouped': 15253, 'diff_events': 7189, 'offset_ignored': 174, 'obs_pending': 645, 'skip_unknown:IceGolemiteDeathArea': 7}
+E_all: n 5  ours W/L/D 0/5/0  win 0% [95% -0, 43]  crowns for/against 0.00/1.00  mean t 230s  errors 0 faults 0
+  ours plays/min 12.59  hog share 15.8%  leak/game 3.35  own-half share 89%
+  fl   plays/min 14.48  hog share 4.3%  leak/game 2.36  own-half share 96%
+  our seat 0: n 3 W/L/D 0/3/0
+  our seat 1: n 2 W/L/D 0/2/0
+G_alls: n 5  ours W/L/D 0/5/0  win 0% [95% -0, 43]  crowns for/against 0.00/1.00  mean t 205s  errors 0 faults 0
+  ours plays/min 12.11  hog share 15.5%  leak/game 2.17  own-half share 91%
+  fl   plays/min 13.87  hog share 6.8%  leak/game 0.71  own-half share 90%
+  our seat 0: n 3 W/L/D 0/3/0
+  our seat 1: n 2 W/L/D 0/2/0
+I_v0s: n 5  ours W/L/D 3/2/0  win 60% [95% 23, 88]  crowns for/against 0.80/0.60  mean t 221s  errors 0 faults 0
+  ours plays/min 13.17  hog share 15.3%  leak/game 1.17  own-half share 93%
+  fl   plays/min 15.89  hog share 6.2%  leak/game 0.00  own-half share 95%
+  our seat 0: n 3 W/L/D 1/2/0
+  our seat 1: n 2 W/L/D 2/0/0
+I_alls: n 5  ours W/L/D 5/0/0  win 100% [95% 57, 100]  crowns for/against 1.00/0.00  mean t 209s  errors 0 faults 0
+  ours plays/min 12.27  hog share 15.0%  leak/game 4.28  own-half share 93%
+  fl   plays/min 16.35  hog share 6.0%  leak/game 0.00  own-half share 98%
+  our seat 0: n 3 W/L/D 3/0/0
+  our seat 1: n 2 W/L/D 2/0/0
+S_all: n 5  ours W/L/D 0/5/0  win 0% [95% -0, 43]  crowns for/against 0.00/1.00  mean t 192s  errors 0 faults 0
+  ours plays/min 12.27  hog share 15.8%  leak/game 0.66  own-half share 93%
+  fl   plays/min 10.89  hog share 13.2%  leak/game 6.67  own-half share 91%
+  our seat 0: n 3 W/L/D 0/3/0
+  our seat 1: n 2 W/L/D 0/2/0

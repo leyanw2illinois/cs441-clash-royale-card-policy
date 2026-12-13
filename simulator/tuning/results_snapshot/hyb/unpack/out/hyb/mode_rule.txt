@@ -1,0 +1,49 @@
+hyb mode rule -- written 2026-12-11 BEFORE any hybrid game was run or any result was looked at.
+
+Frame: the controlled seat's own crforge observation at the current tick (no latency; the same observation FirstLight
+gets). crforge seat frame: own king at Y = 3000, own princess towers at (3500, 6500) and (14500, 6500), enemy side at
+high Y; units are milli-tiles; the river occupies Y in [15000, 17000) (crforge nav rows 30-33 of 64); the centre line
+is Y = 16000.
+
+Enemy troop = an entity row of the seat's observation with
+  side == 1 (enemy), kind == 1 (character; excludes kind 2 towers, kind 3 projectiles, kind 4 areas = spells),
+  flags & 32 == 0 (not a building: Cannon, Tesla, tombstone etc. are characters with the building flag),
+  flags & 1 != 0 (alive).
+  Troops still deploying (deploy_ms > 0), air, underground, spawned and clone units all count.
+
+PRIMARY rule D0: the seat is in DEFENCE mode at tick t iff at least one enemy troop satisfies
+  (a) Y < 16000 (on our side of the river: past the river's centre line, i.e. in our half), or
+  (b) its centre is within reach of one of our live towers: centre-to-centre distance <= 7.5 tiles from a live
+      princess tower (hp > 0) or <= 7.0 tiles from our king tower.
+  Otherwise the seat is in ATTACK mode.
+  Note: with the tower positions above, (b) reaches at most Y = 14000 (princess) / 10000 (king), so (b) is implied
+  by (a) in this arena; it is kept for the record and implemented as written.
+
+SENSITIVITY variant D2 (the only one): as D0 with (a) replaced by Y < 19000 (a margin of two tiles beyond the river's
+  far bank at 17000: Hogs / troops dropped at or walking to the bridge on the enemy side already trigger defence).
+  D2 is run only for agent A (both opponents) and is reported as a sensitivity row; the pre-registered decision uses
+  D0 only.
+
+Control (agents):
+  X: ours (xi_r1 + fixed timing model, tau 0.055) in both modes.  F: FirstLight Hog 2.6 specialist 2 in both modes.
+  A: DEFENCE -> FL spec2 decides (its own gate, card, cell); ATTACK -> ours decides.
+  B: DEFENCE -> ours decides; ATTACK -> FL spec2 decides.
+  In A / B both policies observe every tick: FL runs as a dg shadow on the seat (dg_fl.DGBatch.step_shadow every 5
+  ticks); every play executed on the seat (by either controller) is written into FL's executed-play window (recorded
+  into FL's own-play history / LSTM stream at its next step, exactly as the dg shadow runs) and into our model's
+  history (S.hist, own play at its submit time, in our cell frame).
+  The controller in charge is chosen per action at execution time: an FL play is executed iff the seat is in FL's
+  mode at FL's decision tick; our model's committed play is submitted iff the seat is in our mode at the submit tick,
+  otherwise it is dropped (counted). Our model's looks in FL's mode are still computed (logged, not committed). Our
+  scheduler lock is not touched by FL's plays.
+  X and F ignore the mode for control; the mode is still computed on their seat for the statistics.
+
+Statistics fixed in advance (all agents, same definitions):
+  mode share = share of ticks (t >= 4.5 s, FL's first decision tick) in defence;
+  plays and controller decisions split by mode (decision = our model's free look / FL's act turn);
+  defence onset = attack -> defence transition; conflicts:
+    pre_spend = an executed attack-mode play in the 2.0 s before a defence onset (share of onsets, elixir spent),
+    elixir at defence onset (mean; share < 3),
+    dropped = our committed command dropped because the seat had switched to FL's mode before submit (A / B only).
+  Hog share reaching a tower: a hog-rider unit of ours "reached" if some enemy tower's HP when it disappears is below
+  that tower's HP when it was first seen (rs3_run.HogRouter proxy, here evaluated every tick).

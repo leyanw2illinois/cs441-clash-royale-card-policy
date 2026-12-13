@@ -1,0 +1,179 @@
+FirstLight (FL) vs our event policy: static dissection (A) and why imitation fell short (B). 2026-12-11, Mac only.
+
+Tags: [M] measured, [D] from the repo's docs or checkpoint README, [I] inferred (from reading code or our own results).
+Sources:
+  FL code   = fl_ref/fl_src.tgz, unpacked read-only into the scratchpad; nothing from it was run.
+              native_runner/training/v4/{config,model,components,tensorizer}.py
+  FL docs   = fl_ref/{README.md, ckpt_README.md, docs/architecture.md, docs/training.md, docs/training_history.md}
+  ours      = event_policy/{model.py, data.py, kin.py, train_t.py, live_policy.py}, sim_tuning/harness.py,
+              out/xi_r1.pt and frozen/{pre_v3,t_pre_bin_kin_init}.pt (shapes read with a stub unpickler)
+  counts    = dissect/param_counts.json
+
+A1. Architecture
+                     FL General (UniversalCardPolicyV4)                       ours: xi_r1 (card) + t_pre_bin_kin_init (timing)
+  type               recurrent actor-critic [D architecture.md; code]         two separate feed-forward nets, no recurrence [code]
+  trunk              per-entity encoders -> 4-layer sparse relation           5-layer pre-norm TransformerEncoder over play events,
+                     transformer (token 256, 8 heads, FFN 1024,               d 256, 8 heads, FFN 1024 [M args/shapes]
+                     relation + spatial-pair attention biases)
+                     + spatial ResNet on a 32x18 grid (3 blocks, 64 ch)
+                     + event-set, scalar, previous-action and candidate encoders [code config.py]
+  memory             LSTMCell 512 over the whole episode; input =             none. Each decision is rebuilt from the last 40 plays
+                     concat of 6 summaries (896 -> 512) [code]                (K_HIST 40) [code data.py]
+  tokens per step    1 state + 6 towers + 8 own cards + 9 opponent cards      1 context + 40 history + 4 hand + 1 next = 46 [code]
+                     + up to 48 battle groups (up to 160 child entities
+                     pooled into them) [code]
+  heads              gate (act / wait), candidate pointer (4 hand + 2         card: pointer over 4 hand cards;
+                     ability slots), cell grid 18x32 via FiLM on the spatial  cell: joint 576-way (18x32) head given the card [code];
+                     map, delay offset 0..200 ms (5 bins), "continue" for a   timing net: one "play within the next 0.5 s" logit
+                     second micro-action, value head [code model.py]          (binary mode) [M args]
+  variants           IL, Active IL, General, specialists 1-2: same            pre_v3 = xi_r1 architecture [M identical shapes].
+                     architecture [I: General was initialised from IL         The timing net is the same trunk + kin
+                     weights (D training_history); the same loader serves     dead-reckoning inputs + a 2-layer head [M]
+                     IL, General and spec2 (NOTES_orig)].
+                     Everlight: LSTM 768, spatial 128, decoder 512,
+                     card runtime features 21, native 1 s delay
+                     [M checkpoint config, NOTES_v2_section l.16]
+
+A2. Parameters
+  FL Everlight                 17.42 M [M, server 12-09]
+  FL General (and IL, spec2)   about 11.8 M [I]. This is my own count from the code dimensions.
+                               The same counter gives 15.9 M for the Everlight config, so it undercounts by about 9 %:
+                               read General as about 12-13 M. The exact count waits for Part C.
+    FL by module [I]: relation transformer 3.16 M (27 %); input projection + LSTM 2.56 M (22 %);
+      decoder + cross-attention 1.25 M; delay/action/continue heads 0.97 M; candidate encoder 0.79 M;
+      skips 0.60 M; location head 0.48 M; group encoder 0.35 M; spatial ResNet 0.29 M;
+      the rest under 0.27 M each (dissect/param_counts.json).
+  xi_r1 = pre_v3               4,832,577 [M]
+    transformer 3,948,800 (82 %); placement head 558,144; card head 131,585;
+    context MLP 69,120; affordability MLP 66,560; embeddings 58,912 (card vocab 125)
+  t_pre_bin_kin_init           5,112,386 [M]
+    the same trunk + kin 82,688 + timing head 197,121
+  Ours in play                 two nets, 9.94 M total, but each decision passes through two 4.8-5.1 M nets
+                               that do not share state.
+
+A3. Inputs at one decision
+  FL [code tensorizer.py/config.py; D architecture.md "FAIR visibility contract"]:
+    - Board units:
+        up to 48 groups and 160 entities, own and enemy, each with:
+          archetype, owner, cell position, velocity;
+          HP ratio and absolute, shield, age;
+          attack phase (windup / cooldown / charge), target known, deployment remaining;
+          visibility (hidden, burrowed, targetable), projectile damage and target;
+          active effects / buffs.
+        Rendered also as 14 explicit spatial planes:
+          per side: occupancy by category, HP, shield, threat;
+        plus 32 learned scatter channels.
+    - Towers (6): HP ratio, shield, active / king activated, attack state, tower troop type.
+    - Cards:
+        own 8 (in hand, next card, evolution state and cycle, ability state);
+        opponent 9 (revealed, public availability, cycle distance, unknown fraction);
+        static stats and mechanic profiles of every card (catalog).
+    - Scalars: remaining time, elixir multiplier, overtime, tiebreak, own elixir (exact),
+      own and enemy crowns, enemy elixir upper bound and uncertainty, reserved elixir, overflow counters.
+    - Events since the previous decision, 39 kinds, up to 32 groups:
+      spawn, death, damage, heal, shield, effect, target acquire/change, attack start/release/hit,
+      projectile spawn/impact, ability, evolution, tower damage / destroyed, ...
+    - Previous own action; legal-candidate features (effective cost, legal cell fraction).
+    - History: unbounded, through the LSTM state carried across the episode (decision every 5 ticks).
+  Ours [code data.py, model.py, kin.py]:
+    - Play history: last 40 plays of both sides: card, side, variant, age bucket and age, cell (18x32), rank.
+      The plays only: no units, no HP, no positions after deployment.
+    - Hand (4) + next card; per hand card, an affordability feature from estimated own elixir.
+    - 12 context scalars:
+        t/300 and 4 phase flags;
+        own and opponent elixir ESTIMATED by simulating regeneration minus the cost of each play;
+        time since the last own / opponent play; own / opponent play counts.
+    - Timing net only: kin.py dead reckoning. It estimates each history troop's position / arrival time from
+      its card, cell and age (18 features, an arrival bucket and an estimated y); it is not observed.
+  Diff, what FL sees and ours does not:
+    - every unit on the board, its HP, position, movement, attack state and target;
+    - tower HP and crowns (the data.py docstring: "crowns are NOT available");
+    - exact own elixir;
+    - spells' and buildings' effects;
+    - combat events;
+    - card mechanics catalogs;
+    - recurrent memory beyond 40 plays;
+    - legal-cell information inside the net (ours applies crforge's mask only after the net).
+  Diff, what ours sees and FL does not:
+    - an explicit list of the opponent's past plays with exact cells and ages (FL sees their consequences
+      as units, events and revealed cards);
+    - the play count / time-since-play context.
+  So, concretely: xi_r1 receives NO board state at all, only the sequence of card plays, the hand and estimated
+    elixir [code data.py docstring: "Nothing else is recorded (no unit positions / HP / elixir)"].
+    The timing net adds only positions extrapolated from the plays.
+
+A4. Outputs and run time
+  FL:
+    - every 5 native ticks (250 ms) [D, config decision_ticks 5];
+    - factorised: gate -> candidate (card or ability) -> cell (18x32) -> delay offset (0-200 ms) -> optional
+      second micro-action [code];
+    - argmax by default in the evaluator ("default uses deterministic decoding", ckpt_README) and in our adapter [D, NOTES].
+  Ours:
+    - harness step 2 ticks (0.1 s), with a look/lock scheduler, lock 1.0 s in the FL runs [code harness.py, RESULTS 3.33+];
+    - timing net P(play within 0.5 s) >= threshold (0.055 greedy in batches, 0.08 in exhibitions);
+    - then the card is argmax over affordable cards and the cell is argmax of a 3x3-window score under
+      crforge's legal mask [code live_policy.py];
+    - no abilities (abilities off in the FL runs).
+
+A5. Training as stated
+  FL:
+    - IL data: IL_Replay dataset, 252,238 replays / 17,836,160 actions [D training.md]. Which subset trained
+      the released IL: not stated (tag file).
+      IL steps: checkpoint name step 29396 [D ckpt_README]; epochs not stated.
+    - PPO infrastructure: 1,528 concurrent matches, 40-game-second segments, 8 GPUs [D training_history].
+      General = checkpoint step 460 [D]. Total PPO games or env steps: not stated.
+    - General's opponents: 50 % self-play; 50 % fixed, original IL for deck cost <= 3 and Active IL for > 3
+      [D training_history 4].
+    - Reward: terminal outcome, tower-health shaping, elixir-overflow penalties [D training_history 6, stated for
+      spec2]. For General, overflow grace/timers are named; the exact terms are not stated.
+    - Specialists: General init; demonstrations + PPO + Hog shaping (spec1); then shaping removed, 40 % IL /
+      60 % General opponents (spec2) [D].
+    - Everlight: not in these docs. Checkpoint name v15-general-il100-kl5e-2-v80 [M name only; I: IL-regularised
+      PPO, update 80].
+  Ours:
+    - pre_v3: 63,825 public battles (Cochon), 2.62 M decisions, 8,000 steps x 1,024 [RESULTS 3.6, M args].
+    - xi_r1: pre_v3 + 261 steps on 17,765 search-labelled rows, 50 % human rows [M args].
+    - Timing net: init from pre_v3, 12,000 steps, Hog-deck grid samples [M args].
+    - No RL on the network itself.
+
+A6. Does FL's own IL reach General? No [D training_history "Results"].
+  General wins 73.30 % against original IL: 382 mirrored games, mixed decks, argmax both. IL got one forced
+    first action at 15 s, without which it can stay passive.
+  General wins 60.21 % against Active IL (an IL + PPO model).
+  The docs call IL "modest overall strength". The fixed-IL detour showed IL can be exploited by waiting
+    (296 of 306 wins against an IL that made <= 3 plays).
+  So FL's own supervised checkpoint, with FL's full inputs and architecture and 252 k replays, is clearly
+    weaker than General. General's strength comes from PPO on top of IL [D].
+
+B. Why our imitation of FL did not reproduce FL (existing results only)
+  1. Offline agreement does not buy closed-loop strength [M, RESULTS 3.37, 3.42].
+     - fli students: card agreement with FL 0.85-0.88 and cell 0.78-0.81 on held-out FL rows (pre_v3 0.65 / 0.54-0.68).
+       Score vs FL General 0.052-0.062 (pre_v3 0.016). Mirror no better than pre_v3.
+     - DAgger: closed-loop disagreement 0.257 -> 0.191 -> 0.081 while the score vs FL stayed 0.021
+       (xi_r1 0.102).
+     - The FL timing clone: AUC on FL rows 0.794 -> 0.936, but dG -0.66 and mirror -0.164.
+  2. The disagreement is mostly WHEN, not WHICH [M, 3.42 dg round 1, xi_r1 on its own states]. Of 0.257:
+       we play / FL waits      0.185
+       we wait / FL plays      0.023
+       different card          0.026
+       different cell          0.014
+     By phase: 0-30 s 0.184, 30-60 s 0.127, 60-120 s 0.130, 120-180 s 0.367, overtime 0.459.
+     The fli students cloned only WHICH; the timing net stayed human-trained [3.37].
+  3. Copying FL's WHEN produces FL's passivity without FL's defence.
+     dg_r2 plays no card before 120 s, where FL's shadow agrees 100 %. It leaks 132 elixir per game and still
+     loses: score 0.021 [M 3.42].
+     FL is reactive: it waits while the opponent waits [I 3.42]. Its strength is in how it answers what is on the
+     board. That needs unit positions / HP / attack state, which our nets do not receive (A3).
+     The loss anatomy shows FL's edge is supported pushes: own Ice Golem / Musketeer within 6 tiles at the Hog's
+     crossing 0.99 / 0.71 vs ours 0.48 / 0.19; 83 % of FL Hogs reach a tower vs 16 % [M 3.35]. These are board-state
+     decisions.
+  4. FL's own IL lacks General's strength even with full inputs (A6).
+     So behaviour cloning of a PPO policy into a weaker-input student has two ceilings:
+       - the input gap (A3);
+       - the gap between IL-type training and PPO [D + I].
+     Mapping loss is a third, smaller factor: 90.9 % of FL General plays mapped into our 4-card rows [M 3.37].
+  5. Where the remaining 12-15 % card disagreements sit (open loop): the logs on the Mac have only aggregates.
+     A breakdown by situation (e.g. reaction to units crossing the bridge) needs the fli held-out predictions on
+     the server; deferred to Part C.
+     The closed-loop breakdown (item 2) is the best cheap evidence: card/cell disagreements are about 0.04 of
+     0.257; timing is the bulk.

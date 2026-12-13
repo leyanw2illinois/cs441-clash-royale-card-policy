@@ -1,0 +1,25 @@
+import sys
+def rep(s, a, b, cnt=1):
+    assert s.count(a) == cnt, (a, s.count(a))
+    return s.replace(a, b)
+s = open("xi_train.py").read()
+s = rep(s, '    p.add_argument("--report_dir", default=str(HERE / "out" / "xi"))\n',
+        '    p.add_argument("--report_dir", default=str(HERE / "out" / "xi"))\n    p.add_argument("--ckpt_dir", default=str(EP / "out"))\n')
+s = rep(s, '    out_pt = EP / "out" / (a.out + ".pt")\n', '    out_pt = Path(a.ckpt_dir) / (a.out + ".pt")\n    init_pt = Path(a.init) if a.init.endswith(".pt") else EP / "out" / (a.init + ".pt")\n')
+s = rep(s, '    ck = torch.load(EP / "out" / (a.init + ".pt"), map_location="cpu", weights_only=False)\n', '    ck = torch.load(init_pt, map_location="cpu", weights_only=False)\n')
+s = rep(s, '    model, _ = load_model(str(EP / "out" / (a.init + ".pt")), dev)\n', '    model, _ = load_model(str(init_pt), dev)\n')
+s = rep(s, 'Saves event_policy/out/OUT.pt (refuses', 'Saves CKPT_DIR/OUT.pt (default event_policy/out; --init may be a .pt path) (refuses')
+open("xi_train.py", "w").write(s)
+g = open("xi_go.sh").read()
+g = rep(g, 'L=$O/logs\n', 'L=$O/logs\nCKD=$EP; [ "$MODE" = smoke ] && CKD=$PWD/$O/ckpt\nmkdir -p $CKD\ncardp() { if [ "$1" = pre_v3 ]; then echo pre_v3; else echo $CKD/$1.pt; fi; }   # checkpoint argument (smoke: own dir)\n')
+g = rep(g, '    $PY -u flt_gate.py --cand $C --dir', '    $PY -u flt_gate.py --cand $(cardp $C) --dir')
+g = rep(g, '--opp vs --card $C --card1 $P --deck0 0', '--opp vs --card $(cardp $C) --card1 $(cardp $P) --deck0 0')
+g = rep(g, '--kind mirror --card $CUR --decks', '--kind mirror --card $(cardp $CUR) --decks')
+g = rep(g, '--kind fl --card $CUR --games', '--kind fl --card $(cardp $CUR) --games')
+g = rep(g, '  if [ ! -f $EP/$NAME.pt ]; then\n', '  if [ ! -f $CKD/$NAME.pt ]; then\n')
+g = rep(g, '--init $CUR --out $NAME --steps $STEPS \\\n      --report_dir $O >', '--init $(cardp $CUR) --out $NAME --steps $STEPS \\\n      --report_dir $O --ckpt_dir $CKD >')
+g = rep(g, '  [ -f $EP/$NAME.pt ] || fail training', '  [ -f $CKD/$NAME.pt ] || fail training')
+g = rep(g, '# Markers: gen dir done with xi_done.json (else deleted and rerun); training skipped when event_policy/out/<name>.pt exists;',
+        '# Checkpoints: full event_policy/out/xi_r<R>.pt, smoke OUT/ckpt/xi_smoke_r<R>.pt.\n# Markers: gen dir done with xi_done.json (else deleted and rerun); training skipped when the checkpoint exists;')
+open("xi_go.sh", "w").write(g)
+print("xpatch1 ok")

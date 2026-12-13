@@ -1,0 +1,2 @@
+import os
+# fix5: see rs3_prof2.py (done flag renamed _p2done; _prof exceptions reported instead of swallowed by the harness fallback)

@@ -1,0 +1,274 @@
+{
+ "base_uniform__card_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.2513,
+   "lo": 0.2453,
+   "hi": 0.2573
+  },
+  "card_nll": {
+   "mean": 1.3933,
+   "lo": 1.3917,
+   "hi": 1.3949
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2563,
+   "lo": 0.2458,
+   "hi": 0.2671
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1031,
+   "lo": 0.0945,
+   "hi": 0.1117
+  },
+  "pos_nll_given_card": {
+   "mean": 4.2657,
+   "lo": 4.2241,
+   "hi": 4.3082
+  },
+  "card_and_within1": {
+   "mean": 0.0675,
+   "lo": 0.0632,
+   "hi": 0.0714
+  }
+ },
+ "base_uniform__card_situation_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.2513,
+   "lo": 0.2453,
+   "hi": 0.2573
+  },
+  "card_nll": {
+   "mean": 1.3933,
+   "lo": 1.3917,
+   "hi": 1.3949
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2637,
+   "lo": 0.2529,
+   "hi": 0.2735
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1063,
+   "lo": 0.0975,
+   "hi": 0.115
+  },
+  "pos_nll_given_card": {
+   "mean": 4.6251,
+   "lo": 4.5704,
+   "hi": 4.6834
+  },
+  "card_and_within1": {
+   "mean": 0.0681,
+   "lo": 0.0638,
+   "hi": 0.0721
+  }
+ },
+ "base_prior__card_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.4109,
+   "lo": 0.4018,
+   "hi": 0.4205
+  },
+  "card_nll": {
+   "mean": 1.3168,
+   "lo": 1.3127,
+   "hi": 1.3209
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2563,
+   "lo": 0.2458,
+   "hi": 0.2671
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1031,
+   "lo": 0.0945,
+   "hi": 0.1117
+  },
+  "pos_nll_given_card": {
+   "mean": 4.2657,
+   "lo": 4.2241,
+   "hi": 4.3082
+  },
+  "card_and_within1": {
+   "mean": 0.0694,
+   "lo": 0.0645,
+   "hi": 0.0745
+  }
+ },
+ "base_prior__card_situation_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.4109,
+   "lo": 0.4018,
+   "hi": 0.4205
+  },
+  "card_nll": {
+   "mean": 1.3168,
+   "lo": 1.3127,
+   "hi": 1.3209
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2637,
+   "lo": 0.2529,
+   "hi": 0.2735
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1063,
+   "lo": 0.0975,
+   "hi": 0.115
+  },
+  "pos_nll_given_card": {
+   "mean": 4.6251,
+   "lo": 4.5704,
+   "hi": 4.6834
+  },
+  "card_and_within1": {
+   "mean": 0.0723,
+   "lo": 0.0674,
+   "hi": 0.0773
+  }
+ },
+ "base_linear__card_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.4981,
+   "lo": 0.4891,
+   "hi": 0.5065
+  },
+  "card_nll": {
+   "mean": 1.1207,
+   "lo": 1.109,
+   "hi": 1.1328
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2563,
+   "lo": 0.2458,
+   "hi": 0.2671
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1031,
+   "lo": 0.0945,
+   "hi": 0.1117
+  },
+  "pos_nll_given_card": {
+   "mean": 4.2657,
+   "lo": 4.2241,
+   "hi": 4.3082
+  },
+  "card_and_within1": {
+   "mean": 0.1165,
+   "lo": 0.1103,
+   "hi": 0.1227
+  }
+ },
+ "base_linear__card_situation_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.4981,
+   "lo": 0.4891,
+   "hi": 0.5065
+  },
+  "card_nll": {
+   "mean": 1.1207,
+   "lo": 1.109,
+   "hi": 1.1328
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2637,
+   "lo": 0.2529,
+   "hi": 0.2735
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1063,
+   "lo": 0.0975,
+   "hi": 0.115
+  },
+  "pos_nll_given_card": {
+   "mean": 4.6251,
+   "lo": 4.5704,
+   "hi": 4.6834
+  },
+  "card_and_within1": {
+   "mean": 0.1205,
+   "lo": 0.1144,
+   "hi": 0.127
+  }
+ },
+ "base_gbm__card_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.514,
+   "lo": 0.5058,
+   "hi": 0.5225
+  },
+  "card_nll": {
+   "mean": 1.1015,
+   "lo": 1.0862,
+   "hi": 1.117
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2563,
+   "lo": 0.2458,
+   "hi": 0.2671
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1031,
+   "lo": 0.0945,
+   "hi": 0.1117
+  },
+  "pos_nll_given_card": {
+   "mean": 4.2657,
+   "lo": 4.2241,
+   "hi": 4.3082
+  },
+  "card_and_within1": {
+   "mean": 0.1246,
+   "lo": 0.1181,
+   "hi": 0.1315
+  }
+ },
+ "base_gbm__card_situation_hist": {
+  "n": 20679,
+  "n_groups": 483,
+  "card_top1": {
+   "mean": 0.514,
+   "lo": 0.5058,
+   "hi": 0.5225
+  },
+  "card_nll": {
+   "mean": 1.1015,
+   "lo": 1.0862,
+   "hi": 1.117
+  },
+  "pos_within1_given_card": {
+   "mean": 0.2637,
+   "lo": 0.2529,
+   "hi": 0.2735
+  },
+  "pos_exact_given_card": {
+   "mean": 0.1063,
+   "lo": 0.0975,
+   "hi": 0.115
+  },
+  "pos_nll_given_card": {
+   "mean": 4.6251,
+   "lo": 4.5704,
+   "hi": 4.6834
+  },
+  "card_and_within1": {
+   "mean": 0.1301,
+   "lo": 0.1237,
+   "hi": 0.137
+  }
+ }
+}

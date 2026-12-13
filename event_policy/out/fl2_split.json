@@ -1,0 +1,91 @@
+{
+ "pre_v3_zeroshot": {
+  "winner": {
+   "n": 13631,
+   "card_top1": 0.6479,
+   "pos_within1_given_card": 0.5633,
+   "card_and_within1": 0.3704
+  },
+  "loser": {
+   "n": 7048,
+   "card_top1": 0.653,
+   "pos_within1_given_card": 0.5421,
+   "card_and_within1": 0.3598
+  }
+ },
+ "fl_b16_zeroshot": {
+  "winner": {
+   "n": 13631,
+   "card_top1": 0.6569,
+   "pos_within1_given_card": 0.5779,
+   "card_and_within1": 0.3845
+  },
+  "loser": {
+   "n": 7048,
+   "card_top1": 0.6626,
+   "pos_within1_given_card": 0.5521,
+   "card_and_within1": 0.3712
+  }
+ },
+ "fl2_win_zeroshot": {
+  "winner": {
+   "n": 13631,
+   "card_top1": 0.6572,
+   "pos_within1_given_card": 0.5817,
+   "card_and_within1": 0.3876
+  },
+  "loser": {
+   "n": 7048,
+   "card_top1": 0.6608,
+   "pos_within1_given_card": 0.546,
+   "card_and_within1": 0.3645
+  }
+ },
+ "fl2_win_zeroshot - fl_b16_zeroshot": {
+  "card_top1:winner": [
+   0.0003,
+   -0.0044,
+   0.0049
+  ],
+  "card_top1:loser": [
+   -0.0018,
+   -0.0079,
+   0.0042
+  ],
+  "card_top1:winner-loser": [
+   0.0021,
+   -0.0053,
+   0.0096
+  ],
+  "pos_within1_given_card:winner": [
+   0.0037,
+   -0.0011,
+   0.0083
+  ],
+  "pos_within1_given_card:loser": [
+   -0.0061,
+   -0.0131,
+   0.0009
+  ],
+  "pos_within1_given_card:winner-loser": [
+   0.0098,
+   0.0012,
+   0.0184
+  ],
+  "card_and_within1:winner": [
+   0.0031,
+   -0.0019,
+   0.008
+  ],
+  "card_and_within1:loser": [
+   -0.0067,
+   -0.0136,
+   0.0
+  ],
+  "card_and_within1:winner-loser": [
+   0.0098,
+   0.0011,
+   0.0184
+  ]
+ }
+}

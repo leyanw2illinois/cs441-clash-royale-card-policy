@@ -1,0 +1,98 @@
+{
+ "A": "general",
+ "B": "everlight",
+ "seed0": 299100,
+ "games": 4,
+ "played_now": 4,
+ "n_envs": 2,
+ "wall_s": 329.7,
+ "steps": 11573,
+ "split_s": {
+  "workers": 325.2,
+  "sim": 2.6
+ },
+ "workers": {
+  "general": {
+   "ready": "general",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/General/checkpoint-step-00000460.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 5240,
+   "branch": "",
+   "jitter_env": null,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.067,
+     "tensorize": 1.242,
+     "model": 72.035,
+     "decode": 0.129
+    },
+    "acts": 4335,
+    "calls": 2297,
+    "mean_batch": 1.9
+   },
+   "t_fl": 323.2
+  },
+  "everlight": {
+   "ready": "everlight",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR_yes_delay/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/fl_everlight/v15-general-il100-kl5e-2-v80.pt",
+   "adapter": "fl_seat_ev:FLSeatEv",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 5382,
+   "branch": "everlight",
+   "jitter_env": null,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.002,
+     "tensorize": 1.058,
+     "model": 64.78,
+     "decode": 0.126
+    },
+    "acts": 4335,
+    "calls": 2297,
+    "mean_batch": 1.9
+   },
+   "t_fl": 290.7
+  }
+ },
+ "deck": [
+  "HogRider",
+  "Musketeer",
+  "Cannon",
+  "IceGolemite",
+  "IceSpirits",
+  "Skeletons",
+  "Fireball",
+  "Log"
+ ],
+ "flags": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "config": "LadderConfig(decision_ticks=1, max_ticks=8000) defaults: mask version 2, level 11"
+}

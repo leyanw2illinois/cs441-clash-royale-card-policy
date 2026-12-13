@@ -1,0 +1,457 @@
+{
+ "decks": [
+  {
+   "id": 0,
+   "name": "hog26",
+   "i": null,
+   "count": null,
+   "archetype": "hog",
+   "cards": null,
+   "cf": [
+    "HogRider",
+    "Musketeer",
+    "Cannon",
+    "IceGolemite",
+    "IceSpirits",
+    "Skeletons",
+    "Fireball",
+    "Log"
+   ],
+   "flags": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "name": "d0_bridge_spam",
+   "i": 0,
+   "count": 28,
+   "archetype": "bridge_spam",
+   "cards": [
+    "arrows",
+    "bandit",
+    "battle-ram-ev1",
+    "electro-wizard-hero",
+    "furnace",
+    "giant-skeleton",
+    "heal-spirit",
+    "lumberjack-ev1"
+   ],
+   "cf": [
+    "Arrows",
+    "Assassin",
+    "BattleRam",
+    "ElectroWizard",
+    "FirespiritHut",
+    "GiantSkeleton",
+    "Heal",
+    "RageBarbarian"
+   ],
+   "flags": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "name": "d2_other",
+   "i": 2,
+   "count": 9,
+   "archetype": "other",
+   "cards": [
+    "archer-queen",
+    "cannon-ev1",
+    "earthquake",
+    "ice-spirit",
+    "royal-delivery",
+    "royal-hogs-ev1",
+    "skeletons",
+    "the-log"
+   ],
+   "cf": [
+    "ArcherQueen",
+    "Cannon",
+    "Earthquake",
+    "IceSpirits",
+    "RoyalDelivery",
+    "RoyalHogs",
+    "Skeletons",
+    "Log"
+   ],
+   "flags": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 3,
+   "name": "d6_beatdown",
+   "i": 6,
+   "count": 7,
+   "archetype": "beatdown",
+   "cards": [
+    "arrows",
+    "bowler-hero",
+    "giant",
+    "giant-snowball-ev1",
+    "graveyard",
+    "guards",
+    "witch-ev1",
+    "zappies"
+   ],
+   "cf": [
+    "Arrows",
+    "Bowler",
+    "Giant",
+    "Snowball",
+    "Graveyard",
+    "SkeletonWarriors",
+    "Witch",
+    "MiniSparkys"
+   ],
+   "flags": [
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": 4,
+   "name": "d8_beatdown",
+   "i": 8,
+   "count": 5,
+   "archetype": "beatdown",
+   "cards": [
+    "electro-wizard",
+    "elite-barbarians-ev1",
+    "giant-hero",
+    "heal-spirit",
+    "mini-pekka",
+    "rage",
+    "sparky",
+    "zap-ev1"
+   ],
+   "cf": [
+    "ElectroWizard",
+    "AngryBarbarians",
+    "Giant",
+    "Heal",
+    "MiniPekka",
+    "Rage",
+    "ZapMachine",
+    "Zap"
+   ],
+   "flags": [
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 5,
+   "name": "d9_bait",
+   "i": 9,
+   "count": 5,
+   "archetype": "bait",
+   "cards": [
+    "barbarian-barrel",
+    "furnace-ev1",
+    "goblin-hut",
+    "graveyard",
+    "ice-wizard-hero",
+    "knight",
+    "poison",
+    "skeletons-ev1"
+   ],
+   "cf": [
+    "BarbLog",
+    "FirespiritHut",
+    "GoblinHut",
+    "Graveyard",
+    "IceWizard",
+    "Knight",
+    "Poison",
+    "Skeletons"
+   ],
+   "flags": [
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 6,
+   "name": "d10_other",
+   "i": 10,
+   "count": 5,
+   "archetype": "other",
+   "cards": [
+    "baby-dragon-ev1",
+    "balloon",
+    "barbarian-barrel",
+    "bowler",
+    "freeze",
+    "inferno-dragon-ev1",
+    "knight-hero",
+    "tornado"
+   ],
+   "cf": [
+    "BabyDragon",
+    "Balloon",
+    "BarbLog",
+    "Bowler",
+    "Freeze",
+    "InfernoDragon",
+    "Knight",
+    "Tornado"
+   ],
+   "flags": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "id": 7,
+   "name": "d12_siege",
+   "i": 12,
+   "count": 5,
+   "archetype": "siege",
+   "cards": [
+    "archers-ev1",
+    "electro-spirit",
+    "fireball",
+    "knight-hero",
+    "skeletons",
+    "tesla-ev1",
+    "the-log",
+    "x-bow"
+   ],
+   "cf": [
+    "Archer",
+    "ElectroSpirit",
+    "Fireball",
+    "Knight",
+    "Skeletons",
+    "Tesla",
+    "Log",
+    "Xbow"
+   ],
+   "flags": [
+    1,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 8,
+   "name": "user_gy_gobhut",
+   "i": null,
+   "count": null,
+   "archetype": "bait",
+   "cards": [
+    "furnace-ev1",
+    "ice-wizard-hero",
+    "knight-ev1",
+    "graveyard",
+    "poison",
+    "goblin-hut",
+    "skeletons",
+    "barbarian-barrel"
+   ],
+   "cf": [
+    "FirespiritHut",
+    "IceWizard",
+    "Knight",
+    "Graveyard",
+    "Poison",
+    "GoblinHut",
+    "Skeletons",
+    "BarbLog"
+   ],
+   "flags": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "user request 2026-12-07"
+  },
+  {
+   "id": 9,
+   "name": "user_evolj_gs_zappies",
+   "i": null,
+   "count": null,
+   "archetype": "bridge_spam",
+   "cards": [
+    "lumberjack-ev1",
+    "goblins-hero",
+    "knight-ev1",
+    "giant-skeleton",
+    "mother-witch",
+    "bandit",
+    "zappies",
+    "arrows"
+   ],
+   "cf": [
+    "RageBarbarian",
+    "Goblins",
+    "Knight",
+    "GiantSkeleton",
+    "WitchMother",
+    "Assassin",
+    "MiniSparkys",
+    "Arrows"
+   ],
+   "flags": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "user request 2026-12-07"
+  }
+ ],
+ "skipped": [
+  {
+   "i": 1,
+   "count": 18,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 14,
+   "count": 5,
+   "why": "tie at count 5 beyond 7 (tie broken by lower deck index)"
+  },
+  {
+   "i": 15,
+   "count": 5,
+   "why": "tie at count 5 beyond 7 (tie broken by lower deck index)"
+  },
+  {
+   "i": 18,
+   "count": 4,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 22,
+   "count": 4,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 30,
+   "count": 2,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 31,
+   "count": 2,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 91,
+   "count": 1,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 179,
+   "count": 1,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 180,
+   "count": 1,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 343,
+   "count": 1,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 555,
+   "count": 1,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  },
+  {
+   "i": 600,
+   "count": 1,
+   "why": "is Hog 2.6 (already in D as our Hog 2.6, no evo flags)"
+  }
+ ],
+ "excluded_unsupported_tune": [
+  17,
+  88,
+  101,
+  161,
+  177,
+  181,
+  203,
+  207,
+  267,
+  270,
+  272,
+  279,
+  297,
+  303,
+  306,
+  321,
+  438,
+  543,
+  570,
+  611
+ ],
+ "rule": "Hog 2.6 + the 7 most frequent TUNE decks (count) that are usable with no unmapped / not-in-vocab / never-played / refused / fault / not-modelled cards; ties by lower deck index; plus the user's deck user_gy_gobhut (validated by bsd_validate_deck.py); plus the user's deck user_evolj_gs_zappies (validated by bsd_validate_deck.py)"
+}

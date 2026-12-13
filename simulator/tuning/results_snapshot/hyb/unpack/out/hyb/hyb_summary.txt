@@ -1,0 +1,29 @@
+hyb results (hyb_report.py). Agents: X ours both modes, F FL spec2 both modes, A FL defends / ours attacks,
+B FL attacks / ours defends, A2 = A with rule D2 (sensitivity). Mode rule: out/hyb/mode_rule.txt.
+
+gen vs FL General, seeds 236000-236191, agent seat 0 (dealt / taken: tower HP / 1000)
+ag     n   score [95% CI]      mean G [CI]  paired dG vs X [CI]  dealt  taken  hogs  reach  plays  leak |  defT playD  plFL | decisions ours_D/ours_A/fl_D/fl_A
+X    192   0.102 +-0.043  -3.464 +-0.285                    -   2.45   4.32  5.43  0.308   62.9  1.62 |  0.28  0.34  0.00 | 11574/37712/0/0
+F    192   0.990 +-0.014   3.574 +-0.143       +7.038 +-0.313   5.62   4.00  6.18  0.789   62.7 40.63 |  0.15  0.31  1.00 | 0/0/36034/197498
+A    192   0.411 +-0.070  -0.856 +-0.423       +2.608 +-0.503   4.72   5.23  7.90  0.403   76.7  3.92 |  0.28  0.33  0.33 | 18318/42289/64294/165088
+B    192   0.714 +-0.064   1.535 +-0.434       +4.998 +-0.510   5.00   4.32  6.70  0.768   58.1 44.18 |  0.16  0.27  0.73 | 6709/71335/37106/194034
+  conflicts per agent: onsets/game, share of onsets with an attack-mode play in the 2 s before, elixir spent
+  there per onset, elixir at onset (mean, share < 3), dropped our commands/game, FL plays suppressed/game,
+  our would-be plays suppressed/game, clashes
+  X   onsets 15.9 pre 0.468 pre_el 1.24 el_onset 5.36 (<3 0.090) dropped 0.00 fl_sup 0.00 our_sup 0.00 clash 0.00 fl_err 0.00
+  F   onsets 14.3 pre 0.550 pre_el 1.56 el_onset 6.32 (<3 0.078) dropped 0.00 fl_sup 0.00 our_sup 0.00 clash 0.00 fl_err 0.00
+  A   onsets 18.5 pre 0.481 pre_el 1.26 el_onset 5.89 (<3 0.058) dropped 5.31 fl_sup 56.91 our_sup 56.05 clash 0.00 fl_err 0.00
+  B   onsets 13.1 pre 0.548 pre_el 1.55 el_onset 6.70 (<3 0.048) dropped 3.40 fl_sup 69.78 our_sup 272.98 clash 0.00 fl_err 0.00
+
+mir vs xi_r1 (Hog mirror), seeds 299500-299599, both seats (200 games / agent)
+ag     n   score [95% CI]      mean G [CI]  paired dG vs X [CI]  dealt  taken  hogs  reach  plays  leak |  defT playD  plFL | decisions ours_D/ours_A/fl_D/fl_A
+X    200   0.500 +-0.069  -0.000 +-0.461                    -   3.46   3.46  4.76  0.637   52.7  1.08 |  0.33  0.42  0.00 | 12181/34077/0/0
+A    200   0.825 +-0.053   3.076 +-0.359       +3.076 +-0.580   4.02   2.24  5.96  0.695   54.4  1.05 |  0.33  0.41  0.41 | 17481/35748/60610/125557
+  conflicts per agent: onsets/game, share of onsets with an attack-mode play in the 2 s before, elixir spent
+  there per onset, elixir at onset (mean, share < 3), dropped our commands/game, FL plays suppressed/game,
+  our would-be plays suppressed/game, clashes
+  X   onsets 14.1 pre 0.436 pre_el 1.12 el_onset 5.27 (<3 0.102) dropped 0.00 fl_sup 0.00 our_sup 0.00 clash 0.00 fl_err 0.00
+  A   onsets 15.4 pre 0.460 pre_el 1.23 el_onset 5.61 (<3 0.074) dropped 4.70 fl_sup 45.89 our_sup 44.79 clash 0.00 fl_err 0.00
+
+PRE-REGISTERED DEV RULE for A: paired dG(A-X) vs General +2.608 [+2.104, +3.111] CI excludes 0 above: True;
+  score vs xi_r1 0.825 [0.772, 0.878] CI above 0.5: True  ->  DEV PASS

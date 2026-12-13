@@ -1,0 +1,7 @@
+arm    n   win  draw cr_for cr_ag     1stTow med[IQR] cens  ownHP oppPrDmg t_end med   ppm spent% leak/g lock%  <tau  rej
+a    400 0.138 0.000   1.08  2.55    74.4 [ 50.1, 101.7] 0.03  14454     5265     162.3  8.59  0.740   9.25  0.59 0.812 6.08
+paired_vs_a
+paired_vs_d
+opponent (arm a): {"n": 400, "first_troop_cmd_s": [26.0, 15.5, 27.5], "first_push8_start_s": [27.5, 26.5, 28.0], "first_push8_reach8_s": [29.0, 28.0, 30.5], "push_ge8_elixir": [11.0, 9.0, 12.0], "episodes_ge3_elixir": [8.0, 4.0, 11.0], "spend_single_per_min": [20.0, 18.06020066889632, 20.5], "spend_single_per_min_from_first_play": [24.25531914893617, 22.82776349614396, 25.671641791044774], "plays_per_min": 6.476822994786305, "plays_by_kind_per_game": {"defend": 2.83, "open": 4.36, "support": 9.89}, "first_push_right": 0.705, "RRRR": 0.335, "LLLL": 0.0975, "cards_per_game": {"bats": 3.06, "firecracker": 3.03, "dark-prince": 2.74, "night-witch": 2.35, "electro-wizard": 2.28, "giant": 2.22, "balloon": 1.12, "arrows": 0.27}, "first_seen_y_median": {"night-witch": 2.0, "balloon": 13.0, "electro-wizard": 13.0, "giant": 11.0}, "note": "times are the play command; the unit appears 1.0 s later. y in our cell frame (0 = its king, ~14 = its bridge edge)"}
+cards a: {'ice-spirit': 4.1, 'hog-rider': 4.01, 'ice-golem': 3.9, 'skeletons': 3.54, 'musketeer': 3.43, 'cannon': 1.96, 'fireball': 0.83, 'the-log': 0.58} shield {}
+invalid: {"arm_a_v1": {"n_total": 400, "fault": 0, "truncated": 0, "fault_texts": {}}}

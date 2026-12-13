@@ -1,0 +1,95 @@
+FirstLight round-robin in crforge (2026-12-11, server; simulator only; dev seeds 299000-299299)
+================================================================================================
+Setting: crforge @ a8faf6fe, Hog 2.6 mirror (bsd deck 0, plain cards on both sides), level 11, LadderConfig defaults
+(1.0 s play delay, placement mask version 2, abilities never requested), both policies argmax, policy A in seat g % 2.
+General and spec2: adapter v1 fl_seat2.FLSeat2 with fixes mult,pend,events,cards,phase. Everlight: the yes-delay
+tree with fl_seat_ev.FLSeatEv, fixes mult,events,cards,phase, jitter 0..3 (same as 3.34's exh_everlight_v2).
+Each policy runs in its own worker process (flr_worker.py; the two FL trees both define native_runner) and gets padded
+multi-game FL calls on the GPU. The game process (flr_run.py) imports no FL code.
+100 games per pair: General-spec2 299000-299099, General-Everlight 299100-299199, spec2-Everlight 299200-299299.
+No faults, no truncated games. CI = 95 % normal approximation over games.
+
+Per pair (score and G from the first-named side; Hog reach uses the rs3_run rule: a Hog unit counts as reaching a tower
+when the enemy tower HP sum is lower when it disappears than when it first appeared; first Hog = command time of the
+first Hog play, over games that have one)
+
+| | General vs spec2 | General vs Everlight | spec2 vs Everlight |
+|---|---|---|---|
+| score (first side) [95 %] | 0.040 [0.001, 0.079] | 0.440 [0.343, 0.537] (contains 0.5) | 0.350 [0.256, 0.444] |
+| W/D/L (first side) | 4/0/96 | 43/2/55 | 35/0/65 |
+| score, first side in seat 0 / seat 1 | 0.06 / 0.02 | 0.50 / 0.38 | 0.26 / 0.44 |
+| mean G (first side) [95 %] | -3.535 [-3.780, -3.291] | +0.320 [-0.567, +1.208] | +3.208 [+1.261, +5.156] |
+| crowns per game | 0.04 : 0.96 | 0.43 : 0.55 | 1.03 : 0.65 |
+| game length mean / median, overtime share | 308.7 / 310.1 s, 100 % | 288.6 / 288.4 s, 100 % | 217.3 / 205.1 s, 66 % |
+| plays per game | 67.0 : 62.8 | 46.0 : 41.8 | 37.5 : 34.6 |
+| games with no play at all | 0 : 0 | 2 : 44 | 0 : 32 |
+| elixir leaked per game, mean (median) | 44.8 (42.6) : 40.9 (40.6) | 74.4 (23.6) : 76.6 (6.4) | 25.8 (26.5) : 29.2 (17.5) |
+| Hog plays per game | 1.89 : 6.01 | 1.49 : 4.76 | 3.79 : 5.14 |
+| share of Hogs reaching a tower (units) | 0.729 (188) : 0.781 (599) | 0.378 (148) : 0.672 (476) | 0.458 (373) : 0.706 (513) |
+| first Hog, mean / median s (games with a Hog) | 235.6 / 243.0 (89) : 131.5 / 122.0 (100) | 187.2 / 242.0 (70) : 23.7 / 10.2 (56) | 96.7 / 120.8 (99) : 35.9 / 10.3 (66) |
+
+Everlight's dead games. In 44 of 100 games against General and 32 of 100 against spec2, Everlight never requests a play:
+its gate stays shut at every decision (about 600-1,200 per game). These games are not adapter refusals (requests = 0).
+- Against spec2, every dead game is a 3-crown loss for Everlight by 150-163 s.
+- Against General, Everlight loses nearly all of its dead games (General's score in them is 0.977; they end at
+  184-312 s). In 2 games
+  neither side ever played, and those were draws.
+- 3.34 saw the same pathology in Everlight-vs-Everlight games (about 20 % dead). Against our policies it evidently
+  does not occur, since a dead Everlight would lose (pre_v3 0/60, xi_r1 1/59).
+
+The same pairs restricted to games where both sides play (summary_alive.txt):
+- General vs Everlight, 56 games: General 0.018 [-0.017, 0.053] (W/L 1/55), G -3.50; crowns 0.02 : 0.98. Everlight
+  leaks 2.6 elixir per game, plays 8.5 Hogs per game, 0.67 of them reach a tower, first Hog at a median of 10 s.
+- spec2 vs Everlight, 68 games: spec2 0.044 [-0.005, 0.093] (W/L 3/65), G -3.25; crowns 0.10 : 0.96. Everlight leaks
+  12.8 elixir per game (median 0.8) and plays 7.6 Hogs per game, 0.71 reaching a tower.
+
+Ranking.
+- spec2 > General is certain: 0.96 [0.92, 1.00] over 100 games, and spec2 wins in both seats.
+- Everlight > spec2 on raw score (0.65 [0.56, 0.74]). Everlight vs General is inside noise on raw score (0.56 [0.46, 0.66]).
+- Whenever Everlight plays at all, it beats both of the others in about 97 % of games (120 of 124).
+- Strength order: Everlight > spec2 >> General. The Everlight position is conditional, because in our adapter it is
+  inert in a third to almost half of its games against FL opponents (0 % against our bots).
+
+Existing records against xi_r1 / pre_v3: existing_records.txt (RESULTS.md only, no reruns).
+
+Validation of the two-process harness (validate_summary.txt)
+- The round-robin runs themselves, 4 lowest seeds of each pair, every seat replayed by the single-game in-process FL
+  runner (flt_fl.FLBatch, GPU) with the opponent's logged commands: 24 of 24 seat-games identical tick for tick to the
+  end. That is 131,896 seat-ticks and 1,349 of 1,349 commands.
+- Pilot with one FL call per game: 16 of 16 seat-games identical (89,922 seat-ticks, 971 commands).
+- First pilot (2-game padded calls): 8 of 9 identical against the same reference. Against FL's own PolicyService on
+  CPU (the fl_exhibition sequence), 21 of 23 were identical.
+- Both differences are single argmax near-ties in overtime:
+  - Seed 299001, seat 0 (spec2), tick 5060: CPU differs from GPU, and CPU FLBatch reproduces the PolicyService answer.
+  - Seed 299003, seat 1 (General), tick 5095: the single-game GPU reference itself gave 1905 in two replays and 1888 in
+    a third on the identical history.
+- So the harness reproduces the single-FL runner's logic exactly, and FL's argmax is not bit-reproducible at rare ties
+  (2 flips in about 80,000 compared FL decision ticks), the same as in every batched FL run of ours.
+
+Asymmetries that could bias the comparison
+1. Deploy delay. General and spec2 were trained with instant deploys. In crforge every command lands 1.0 s later, and
+   adapter v1's "pend" fix shows the card as already spent at the decision, but the unit still appears 1 s late.
+   Everlight was trained with the 1 s delay: crforge's delay is native to it, and it schedules its own touch tick
+   (earliest affordable bin, plus PPO-training jitter 0-3 ticks). This favours Everlight.
+2. Inputs filled by only one code path.
+   - Everlight sees its own in-flight commands as pending-card features (tensorizer features 16-20). These are filled
+     only on the yes-delay path. The v1 seats see a rewritten hand and elixir instead.
+   - Everlight's legality is delay-aware: near-affordable cards reuse cached landing tiles, and 44 % of those
+     near-misses are closed by the adapter (3.34). This is a handicap for Everlight.
+   - Inputs missing on both paths: attack state, movement runtime, slow effects, visibility, attack and projectile
+     events.
+   - All three were trained on card data 15.535, while crforge plays 16.635.8.
+3. Deck forms. spec2 was trained on its deck with hero Musketeer, evolved Cannon and evolved Skeletons. Here both sides
+   play plain cards (the standard setting), which may handicap spec2 more than the general models.
+4. Passivity. All three FL policies are reactive; General waits longest (first Hog at a median of 243 s against spec2,
+   leak 45 per game). FL-vs-FL games therefore drift into overtime (100 % in both General pairs). Everlight's dead games
+   are the extreme case. Head-to-head scores between FL checkpoints measure who breaks a mutual wait, not only who plays
+   better once both play.
+5. Seat. The seat effect is visible (General 0.50 / 0.38 by seat against Everlight; Everlight dead 21 times in seat 0 vs
+   11 in seat 1 against spec2). Alternating seats balances it within each pair.
+6. Inference. Padded batched GPU inference can flip rare argmax ties (see validation), and it does so for all three
+   policies alike.
+
+Files (server sim/tuning/out/flrank/, local sim_tuning/_server_snapshot_20261208/flrank/): rr_<pair>/games.jsonl, acts.jsonl, meta.json;
+summary.txt / summary.json (flr_report.py); summary_alive.txt; dead_games.txt (flr_dead.py); validate_summary.txt/.json
+(flr_valsum.py); validate*/ (per-replay JSON); pilot*/; existing_records.txt; scripts in sim/tuning/flrank/.

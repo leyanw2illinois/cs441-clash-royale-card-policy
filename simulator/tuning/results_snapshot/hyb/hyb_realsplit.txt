@@ -1,0 +1,63 @@
+hyb add-on: the user's 47 plays of battle 00YYYJLGPQRC split by the hybrid mode rule (no new games)
+mode at the state before the play (last replay frame at or before the play tick, frames every 2 ticks), seat-0 frame;
+enemy troop = side 1, kind character, not Cannon / Tesla / Tesla_EV1 (buildings), hp != 0; D0: some enemy troop at
+y < 16000 or within 7.5 tiles of a live own princess tower / 7.0 of the king; D2: y < 19000. card ok = user's card is
+the model's top card; dist = Euclidean tiles from the user's cell to the model's top cell for the user's card
+(match_table.txt PER PLAY rows). Before 166 s only (31 plays).
+
+rule D0: before 166 s defence 13 / attack 18 plays (all 47: 24 / 23)
+  model        mode        n        card ok    median dist  mean dist
+  fl_general   defence    13        6/13               2.0       2.32
+  fl_general   attack     18       14/18               2.1       4.10
+  fl_general   all        31       20/31               2.0       3.35
+  fl_spec2     defence    13        9/13               2.2       2.49
+  fl_spec2     attack     18       15/18               0.5       3.14
+  fl_spec2     all        31       24/31               1.0       2.87
+  ours_xi_r1   defence    13        5/13               1.4       1.90
+  ours_xi_r1   attack     18       16/18               0.0       3.14
+  ours_xi_r1   all        31       21/31               1.0       2.62
+
+rule D2: before 166 s defence 20 / attack 11 plays (all 47: 34 / 13)
+  model        mode        n        card ok    median dist  mean dist
+  fl_general   defence    20       11/20               2.1       2.99
+  fl_general   attack     11        9/11               0.0       4.02
+  fl_general   all        31       20/31               2.0       3.35
+  fl_spec2     defence    20       15/20               1.2       2.57
+  fl_spec2     attack     11        9/11               0.0       3.42
+  fl_spec2     all        31       24/31               1.0       2.87
+  ours_xi_r1   defence    20       11/20               1.7       2.94
+  ours_xi_r1   attack     11       10/11               0.0       2.05
+  ours_xi_r1   all        31       21/31               1.0       2.62
+
+PER PLAY before 166 s: t card cell | D0 D2 | enemy troops on our side (D0) | top card (ok) dist: General / spec2 / ours
+    9.70 ice-spirit (8,31)  | A A |                                    | ice-spirit* 0.0 / hog-rider 0.0 / hog-rider 0.0
+   14.10 musketeer  (8,31)  | A A |                                    | musketeer* 0.0 / musketeer* 0.0 / musketeer* 0.0
+   21.20 ice-golem  (6,21)  | A D |                                    | ice-golem* 6.3 / ice-golem* 1.0 / ice-golem* 1.0
+   24.70 skeletons  (5,18)  | D D | Assassin,Ghost                     | skeletons* 2.0 / skeletons* 3.2 / skeletons* 2.0
+   31.85 hog-rider  (1,17)  | D D | Ghost                              | the-log 0.0 / hog-rider* 0.0 / hog-rider* 0.0
+   37.75 ice-spirit (8,31)  | A A |                                    | ice-spirit* 0.0 / ice-spirit* 0.0 / ice-spirit* 0.0
+   45.15 musketeer  (0,30)  | A A |                                    | musketeer* 8.1 / musketeer* 12.0 / musketeer* 8.1
+   53.60 ice-golem  (7,17)  | A A |                                    | ice-golem* 7.6 / ice-golem* 6.4 / ice-golem* 4.0
+   60.75 skeletons  (5,19)  | A D |                                    | skeletons* 5.1 / skeletons* 3.0 / skeletons* 2.8
+   63.30 cannon     (9,21)  | D D | Assassin                           | cannon* 1.4 / cannon* 1.4 / cannon* 1.4
+   68.35 hog-rider  (1,17)  | D D | GiantBuffer                        | ice-spirit 0.0 / hog-rider* 0.0 / ice-spirit 0.0
+   84.35 ice-spirit (8,31)  | A A |                                    | ice-spirit* 0.0 / ice-spirit* 0.0 / ice-spirit* 0.0
+   87.05 ice-golem  (3,17)  | A A |                                    | ice-golem* 14.9 / ice-golem* 1.0 / ice-golem* 0.0
+   93.45 fireball   (5,8)   | A A |                                    | musketeer 0.0 / fireball* 0.0 / fireball* 0.0
+  102.80 skeletons  (7,23)  | A D |                                    | the-log 1.0 / the-log 0.0 / skeletons* 6.4
+  103.60 the-log    (4,19)  | D D | Assassin                           | the-log* 2.2 / the-log* 2.2 / musketeer 2.0
+  105.60 hog-rider  (5,21)  | D D | Assassin                           | ice-spirit 4.1 / ice-spirit 5.7 / ice-spirit 5.7
+  116.10 cannon     (8,22)  | A D |                                    | cannon* 0.0 / cannon* 0.0 / cannon* 0.0
+  121.25 musketeer  (0,25)  | D D | Ghost_EV1_Summon_Right,GiantBuffer | musketeer* 1.0 / musketeer* 1.0 / ice-golem 1.0
+  123.10 ice-golem  (5,22)  | D D | Ghost_EV1,Ghost_EV1_Summon_Right,G | ice-spirit 5.4 / ice-golem* 5.4 / ice-golem* 1.0
+  125.60 skeletons  (3,22)  | D D | Ghost_EV1,Ghost_EV1_Summon_Left,Gh | the-log 7.1 / the-log 7.1 / ice-spirit 4.0
+  126.85 the-log    (4,23)  | D D | Ghost_EV1,Ghost_EV1_Summon_Left,Gh | the-log* 1.0 / the-log* 0.0 / ice-spirit 1.0
+  131.10 ice-spirit (5,23)  | D D | Ram,RamRider                       | ice-spirit* 2.2 / ice-spirit* 3.6 / ice-spirit* 3.0
+  135.40 hog-rider  (1,17)  | A A |                                    | hog-rider* 0.0 / hog-rider* 0.0 / hog-rider* 0.0
+  145.10 ice-golem  (7,23)  | A A |                                    | musketeer 3.2 / musketeer 7.8 / ice-golem* 0.0
+  146.85 musketeer  (7,23)  | D D | Assassin                           | skeletons 1.0 / skeletons 0.0 / skeletons 1.4
+  151.85 skeletons  (5,21)  | A A |                                    | skeletons* 10.4 / skeletons* 10.4 / skeletons* 10.4
+  154.25 ice-spirit (7,17)  | A D |                                    | ice-spirit* 14.0 / ice-spirit* 14.0 / ice-spirit* 14.0
+  156.30 cannon     (8,21)  | A D |                                    | cannon* 3.2 / cannon* 1.0 / cannon* 0.0
+  158.60 the-log    (6,19)  | D D | GiantBuffer                        | ice-golem 2.8 / ice-golem 2.8 / ice-golem 2.2
+  164.10 musketeer  (8,31)  | A D |                                    | ice-golem 0.0 / musketeer* 0.0 / ice-golem 9.9

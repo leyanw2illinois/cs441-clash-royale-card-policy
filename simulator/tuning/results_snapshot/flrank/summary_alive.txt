@@ -1,0 +1,7 @@
+Same table restricted to games in which both sides play at least one card (Everlight dead games removed).
+== general vs everlight, 56 games: score general 0.018 [-0.017, 0.053], mean G -3.499 [-3.761, -3.237], length mean 293.2 s, overtime 100 %
+  general    crowns 0.02 plays 76.8 leak 10.67 (median 6.62) Hogs/g 2.04 units 113 reach 0.478 first Hog mean 161.7 median 183.2 (games with Hog 49)
+  everlight  crowns 0.98 plays 74.6 leak 2.61 (median 1.04) Hogs/g 8.50 units 476 reach 0.672 first Hog mean 23.7 median 10.2 (games with Hog 56)
+== spec2 vs everlight, 68 games: score spec2 0.044 [-0.005, 0.093], mean G -3.248 [-4.127, -2.370], length mean 246.7 s, overtime 97 %
+  spec2      crowns 0.10 plays 49.4 leak 18.91 (median 11.53) Hogs/g 4.47 units 302 reach 0.507 first Hog mean 83.4 median 107.2 (games with Hog 67)
+  everlight  crowns 0.96 plays 50.8 leak 12.84 (median 0.77) Hogs/g 7.56 units 513 reach 0.706 first Hog mean 35.9 median 10.3 (games with Hog 66)

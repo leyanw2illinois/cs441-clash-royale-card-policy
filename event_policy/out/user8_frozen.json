@@ -1,0 +1,45 @@
+{
+ "card": "/Users/leyanwang/Library/CloudStorage/GoogleDrive-REDACTED/My Drive/CR re/event_policy/frozen/pre_v3.pt",
+ "timing": "/Users/leyanwang/Library/CloudStorage/GoogleDrive-REDACTED/My Drive/CR re/event_policy/frozen/t_pre_bin_kin_init.pt",
+ "games": 8,
+ "oracle": {
+  "decisions": 313,
+  "card": 0.6134,
+  "pos_given_card": 0.5112,
+  "card_and_pos": 0.3035,
+  "grid_steps": 2900,
+  "timing_auc": 0.7889,
+  "timing_ap": 0.3285,
+  "timing_logloss": 0.2881
+ },
+ "detected": {
+  "decisions": 313,
+  "card": 0.5144,
+  "pos_given_card": 0.3898,
+  "card_and_pos": 0.2013,
+  "grid_steps": 2900,
+  "timing_auc": 0.7096,
+  "timing_ap": 0.212,
+  "timing_logloss": 0.3302
+ },
+ "detected+presence": {
+  "decisions": 313,
+  "card": 0.5304,
+  "pos_given_card": 0.3706,
+  "card_and_pos": 0.1757,
+  "grid_steps": 2900,
+  "timing_auc": 0.6747,
+  "timing_ap": 0.1961,
+  "timing_logloss": 0.3473
+ },
+ "none": {
+  "decisions": 313,
+  "card": 0.492,
+  "pos_given_card": 0.3131,
+  "card_and_pos": 0.1502,
+  "grid_steps": 2900,
+  "timing_auc": 0.6951,
+  "timing_ap": 0.2093,
+  "timing_logloss": 0.3406
+ }
+}

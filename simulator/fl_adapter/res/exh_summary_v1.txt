@@ -1,0 +1,28 @@
+general_v1: n 60  ours W/L/D 1/59/0  win 2% [95% 0, 9]  crowns for/against 0.02/1.03  mean t 235s  errors 0 faults 0
+  ours plays/min 13.27  hog share 14.4%  leak/game 2.66  own-half share 89%
+  fl   plays/min 14.36  hog share 5.2%  leak/game 2.86  own-half share 95%
+  our seat 0: n 30 W/L/D 1/29/0
+  our seat 1: n 30 W/L/D 0/30/0
+spec2_v1: n 60  ours W/L/D 2/58/0  win 3% [95% 1, 11]  crowns for/against 0.03/0.97  mean t 200s  errors 0 faults 0
+  ours plays/min 12.23  hog share 15.1%  leak/game 0.99  own-half share 92%
+  fl   plays/min 11.66  hog share 11.2%  leak/game 4.28  own-half share 93%
+  our seat 0: n 30 W/L/D 1/29/0
+  our seat 1: n 30 W/L/D 1/29/0
+== exh_general_v1: games 60 decisions 55337  act rate 6.1%  plays/min(req) 14.4
+  wait at full elixir: 86.4% of 971 full-elixir decisions (1.8% of decisions at full)
+  P(act) mean by effective elixir: 0:0.06 1:0.14 2:0.17 3:0.14 4:0.24 5:0.20 6:0.20 7:0.22 8:0.22 9:0.26 10:0.34
+  requests: {'skel': 622, 'spirit': 613, 'musk': 507, 'golem': 489, 'cannon': 420, 'log': 418, 'hog': 177, 'fireball': 127}  own-half requested 95%
+  executed != requested cell 0, card mismatch 0, refused/closed 0 of 3373
+  hog requested 177 (5.2%), at bridge rows 12-14 156, executed there 156
+  decisions with own play waiting 23.2%  scalar means: mult/3 0.523  elixir/10 0.541  reserved/10 0.000
+  forced-ACT preference while waiting: {'golem': 9532, 'skel': 9206, 'spirit': 7628, 'log': 5791, 'musk': 5689, 'hog': 3259, 'fireball': 2613, 'cannon': 1793}
+  adapter counters: {'card_grouped': 243537, 'diff_events': 108452, 'offset_ignored': 3373, 'obs_pending': 12823, 'skip_unknown:IceGolemiteDeathArea': 223}
+== exh_spec2_v1: games 60 decisions 46913  act rate 5.0%  plays/min(req) 11.7
+  wait at full elixir: 93.5% of 2282 full-elixir decisions (4.9% of decisions at full)
+  P(act) mean by effective elixir: 0:0.05 1:0.12 2:0.10 3:0.10 4:0.22 5:0.19 6:0.19 7:0.21 8:0.22 9:0.27 10:0.34
+  requests: {'skel': 408, 'spirit': 378, 'musk': 347, 'cannon': 325, 'log': 286, 'hog': 260, 'golem': 181, 'fireball': 145}  own-half requested 93%
+  executed != requested cell 0, card mismatch 0, refused/closed 0 of 2330
+  hog requested 260 (11.2%), at bridge rows 12-14 229, executed there 229
+  decisions with own play waiting 18.5%  scalar means: mult/3 0.470  elixir/10 0.537  reserved/10 0.000
+  forced-ACT preference while waiting: {'skel': 8779, 'hog': 7985, 'spirit': 6384, 'musk': 5197, 'golem': 4518, 'log': 3567, 'fireball': 1720, 'cannon': 1467}
+  adapter counters: {'card_grouped': 175023, 'diff_events': 88164, 'offset_ignored': 2330, 'obs_pending': 8659, 'skip_unknown:IceGolemiteDeathArea': 100}

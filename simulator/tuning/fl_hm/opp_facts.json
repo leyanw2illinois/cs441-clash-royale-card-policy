@@ -1,0 +1,576 @@
+{
+ "catalogue": {
+  "Tesla": 27000006,
+  "Ghost": 26000050,
+  "Vines": 28000026,
+  "GiantBuffer": 26000101,
+  "ArcherQueen": 26000072,
+  "RamRider": 26000051,
+  "Assassin": 26000046,
+  "Zap": 28000008
+ },
+ "form_availability": {
+  "Tesla": 1,
+  "Ghost": 1,
+  "Vines": 0,
+  "GiantBuffer": 0,
+  "ArcherQueen": 2,
+  "RamRider": 0,
+  "Assassin": 0,
+  "Zap": 1
+ },
+ "episode_tags": {
+  "deck0_form_availability": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "deck1_form_availability": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "episode_deck1": [
+  26000101,
+  26000072,
+  26000046,
+  28000008,
+  26000051,
+  28000026,
+  27000006,
+  26000050
+ ],
+ "opp_seen": {
+  "Ghost": [
+   [
+    [
+     "26000050",
+     "34000046",
+     "troop"
+    ],
+    185
+   ]
+  ],
+  "Assassin": [
+   [
+    [
+     "26000046",
+     "34000044",
+     "troop"
+    ],
+    187
+   ]
+  ],
+  "Vines_AeO": [
+   [
+    [
+     "None",
+     "2189061934",
+     "area"
+    ],
+    22
+   ]
+  ],
+  "TowerPrincessProjectile": [
+   [
+    [
+     "None",
+     "10000003",
+     "projectile"
+    ],
+    117
+   ]
+  ],
+  "Tesla": [
+   [
+    [
+     "27000006",
+     "35000008",
+     "building"
+    ],
+    164
+   ]
+  ],
+  "GiantBuffer": [
+   [
+    [
+     "26000101",
+     "3682963355",
+     "troop"
+    ],
+    164
+   ]
+  ],
+  "GiantBuffProjectile": [
+   [
+    [
+     "None",
+     "2999627205",
+     "projectile"
+    ],
+    8
+   ]
+  ],
+  "ArcherQueen": [
+   [
+    [
+     "26000072",
+     "34000093",
+     "troop"
+    ],
+    221
+   ]
+  ],
+  "ArcherQueenArrow": [
+   [
+    [
+     "None",
+     "10000073",
+     "projectile"
+    ],
+    27
+   ]
+  ],
+  "Ghost_EV1": [
+   [
+    [
+     "None",
+     "139000050",
+     "troop"
+    ],
+    60
+   ]
+  ],
+  "Ghost_EV1_Summon_Spawn_Area": [
+   [
+    [
+     "None",
+     "4069928583",
+     "area"
+    ],
+    20
+   ]
+  ],
+  "Ghost_EV1_Summon_Left": [
+   [
+    [
+     "None",
+     "4273504452",
+     "troop"
+    ],
+    56
+   ]
+  ],
+  "Ghost_EV1_Summon_Right": [
+   [
+    [
+     "None",
+     "1301624497",
+     "troop"
+    ],
+    48
+   ]
+  ],
+  "Ghost_EV1_Summon_Damage_Area": [
+   [
+    [
+     "None",
+     "2197291401",
+     "area"
+    ],
+    2
+   ]
+  ],
+  "RamRider": [
+   [
+    [
+     "26000051",
+     "34000065",
+     "troop"
+    ],
+    91
+   ]
+  ],
+  "Ram": [
+   [
+    [
+     "None",
+     "34000064",
+     "troop"
+    ],
+    91
+   ]
+  ],
+  "RamRiderBola": [
+   [
+    [
+     "None",
+     "10000050",
+     "projectile"
+    ],
+    14
+   ]
+  ],
+  "Tesla_EV1": [
+   [
+    [
+     "None",
+     "140000006",
+     "building"
+    ],
+    13
+   ]
+  ],
+  "Tesla_EV1_AppearStun": [
+   [
+    [
+     "None",
+     "1534679551",
+     "area"
+    ],
+    6
+   ]
+  ]
+ },
+ "opp_action_executed_card_ids": {
+  "26000050": 4,
+  "26000046": 5,
+  "28000026": 4,
+  "28000008": 5,
+  "27000006": 5,
+  "26000101": 4,
+  "26000072": 3,
+  "26000051": 3
+ },
+ "adapter_stats": {
+  "card_grouped": 2712,
+  "obs_pending": 187,
+  "diff_events": 1847,
+  "skip_unknown:IceGolemiteDeathArea": 3
+ },
+ "archer_queen_in_seat0_obs_3230_3355": {
+  "3230": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    732
+   ]
+  ],
+  "3235": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    732
+   ]
+  ],
+  "3240": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    732
+   ],
+   [
+    "ArcherQueenArrow",
+    4566,
+    14537,
+    0
+   ]
+  ],
+  "3245": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    515
+   ]
+  ],
+  "3250": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    515
+   ]
+  ],
+  "3255": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    515
+   ]
+  ],
+  "3260": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    515
+   ]
+  ],
+  "3265": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    298
+   ]
+  ],
+  "3270": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    298
+   ]
+  ],
+  "3275": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    298
+   ]
+  ],
+  "3280": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    298
+   ]
+  ],
+  "3285": [
+   [
+    "ArcherQueen",
+    4202,
+    16655,
+    298
+   ],
+   [
+    "ArcherQueenArrow",
+    4462,
+    13717,
+    0
+   ]
+  ],
+  "3290": [
+   [
+    "ArcherQueen",
+    4150,
+    16585,
+    298
+   ]
+  ],
+  "3295": [
+   [
+    "ArcherQueen",
+    4088,
+    16370,
+    298
+   ]
+  ],
+  "3300": [
+   [
+    "ArcherQueen",
+    4029,
+    16154,
+    298
+   ]
+  ],
+  "3305": [
+   [
+    "ArcherQueen",
+    3983,
+    15936,
+    298
+   ]
+  ],
+  "3310": [
+   [
+    "ArcherQueen",
+    3943,
+    15716,
+    298
+   ]
+  ],
+  "3315": [
+   [
+    "ArcherQueen",
+    3918,
+    15496,
+    298
+   ]
+  ],
+  "3320": [
+   [
+    "ArcherQueen",
+    3892,
+    15276,
+    298
+   ]
+  ],
+  "3325": [
+   [
+    "ArcherQueen",
+    3970,
+    15090,
+    298
+   ]
+  ],
+  "3330": [
+   [
+    "ArcherQueen",
+    4120,
+    14930,
+    298
+   ]
+  ],
+  "3335": [
+   [
+    "ArcherQueen",
+    4210,
+    14834,
+    298
+   ]
+  ],
+  "3340": [
+   [
+    "ArcherQueen",
+    4210,
+    14834,
+    298
+   ],
+   [
+    "ArcherQueenArrow",
+    7408,
+    11603,
+    0
+   ]
+  ],
+  "3345": [
+   [
+    "ArcherQueen",
+    4210,
+    14834,
+    298
+   ]
+  ],
+  "3350": [
+   [
+    "ArcherQueen",
+    4202,
+    14877,
+    298
+   ]
+  ],
+  "3355": [
+   [
+    "ArcherQueen",
+    4083,
+    14996,
+    298
+   ]
+  ]
+ },
+ "opp_rows_in_seat0_obs_first_last_tick": {
+  "KingTower": [
+   400,
+   4400
+  ],
+  "PrincessTower": [
+   400,
+   4400
+  ],
+  "Ghost": [
+   400,
+   3850
+  ],
+  "Assassin": [
+   400,
+   3607
+  ],
+  "Vines_AeO": [
+   477,
+   4183
+  ],
+  "TowerPrincessProjectile": [
+   708,
+   4019
+  ],
+  "Tesla": [
+   712,
+   4400
+  ],
+  "GiantBuffer": [
+   1227,
+   4115
+  ],
+  "GiantBuffProjectile": [
+   1254,
+   4079
+  ],
+  "ArcherQueen": [
+   1816,
+   4358
+  ],
+  "ArcherQueenArrow": [
+   1872,
+   4361
+  ],
+  "Ghost_EV1": [
+   2279,
+   2577
+  ],
+  "Ghost_EV1_Summon_Spawn_Area": [
+   2310,
+   2527
+  ],
+  "Ghost_EV1_Summon_Left": [
+   2311,
+   2560
+  ],
+  "Ghost_EV1_Summon_Right": [
+   2311,
+   2537
+  ],
+  "Ghost_EV1_Summon_Damage_Area": [
+   2313,
+   2513
+  ],
+  "RamRider": [
+   2493,
+   4206
+  ],
+  "Ram": [
+   2493,
+   4206
+  ],
+  "RamRiderBola": [
+   2534,
+   4180
+  ],
+  "Tesla_EV1": [
+   2797,
+   2864
+  ],
+  "Tesla_EV1_AppearStun": [
+   2797,
+   2827
+  ]
+ }
+}

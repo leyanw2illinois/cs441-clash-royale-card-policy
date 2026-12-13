@@ -1,0 +1,99 @@
+{
+ "A": "general",
+ "B": "spec2",
+ "seed0": 299000,
+ "games": 4,
+ "played_now": 4,
+ "n_envs": 2,
+ "wall_s": 338.0,
+ "steps": 12393,
+ "split_s": {
+  "workers": 333.3,
+  "sim": 2.4
+ },
+ "workers": {
+  "general": {
+   "ready": "general",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/General/checkpoint-step-00000460.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 5241,
+   "branch": "",
+   "jitter_env": null,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.086,
+     "tensorize": 1.273,
+     "model": 64.839,
+     "decode": 0.126
+    },
+    "acts": 4851,
+    "calls": 2461,
+    "mean_batch": 2.0
+   },
+   "t_fl": 327.0
+  },
+  "spec2": {
+   "ready": "spec2",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/2_6hog_expert/hog26-specialist2.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 5385,
+   "branch": "",
+   "jitter_env": null,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.091,
+     "tensorize": 1.324,
+     "model": 65.109,
+     "decode": 0.127
+    },
+    "acts": 4851,
+    "calls": 2461,
+    "mean_batch": 2.0
+   },
+   "t_fl": 328.6
+  }
+ },
+ "deck": [
+  "HogRider",
+  "Musketeer",
+  "Cannon",
+  "IceGolemite",
+  "IceSpirits",
+  "Skeletons",
+  "Fireball",
+  "Log"
+ ],
+ "flags": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "config": "LadderConfig(decision_ticks=1, max_ticks=8000) defaults: mask version 2, level 11"
+}

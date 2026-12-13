@@ -1,0 +1,64 @@
+{
+ "n": 4116,
+ "n_groups": 96,
+ "card_top1": {
+  "mean": 0.5425,
+  "lo": 0.521,
+  "hi": 0.5633
+ },
+ "card_nll": {
+  "mean": 1.0494,
+  "lo": 1.0114,
+  "hi": 1.089
+ },
+ "pos_within1_given_card": {
+  "mean": 0.3069,
+  "lo": 0.2904,
+  "hi": 0.3224
+ },
+ "pos_exact_given_card": {
+  "mean": 0.138,
+  "lo": 0.1254,
+  "hi": 0.1517
+ },
+ "pos_nll_given_card": {
+  "mean": 4.5063,
+  "lo": 4.4275,
+  "hi": 4.5843
+ },
+ "card_and_within1": {
+  "mean": 0.2199,
+  "lo": 0.2048,
+  "hi": 0.2348
+ },
+ "args": {
+  "name": "abl_indep_f0",
+  "folds": 5,
+  "only_fold": 0,
+  "fold_list": "",
+  "by": "battle",
+  "train_decks": "all",
+  "other_weight": 0.5,
+  "epochs": 30,
+  "batch": 256,
+  "lr": 0.001,
+  "wd": 0.05,
+  "d": 128,
+  "layers": 3,
+  "drop": 0.15,
+  "ls": 0.05,
+  "sigma": 0.7,
+  "pos_weight": 1.0,
+  "pos_mode": "indep",
+  "no_opp": false,
+  "no_pos": false,
+  "no_hist": false,
+  "no_mirror": false,
+  "tta": false,
+  "train_frac": 1.0,
+  "seed": 0,
+  "verbose": false,
+  "device": "cpu"
+ },
+ "seconds": 3853.8
+}

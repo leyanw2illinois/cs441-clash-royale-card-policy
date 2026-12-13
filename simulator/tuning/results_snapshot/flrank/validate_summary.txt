@@ -1,0 +1,23 @@
+== the round-robin runs themselves (padded multi-game FL calls), 4 lowest seeds per pair  vs  single-game in-process FLBatch, GPU
+   seat-games identical through the game end: 24 of 24; ticks compared 131896; crforge commands equal 1349 of 1349 logged
+   everlight  8 of 8 seat-games identical, 41341 ticks, 414 commands
+   general    8 of 8 seat-games identical, 46637 ticks, 482 commands
+   spec2      8 of 8 seat-games identical, 43918 ticks, 453 commands
+== one FL call per game (b1) two-process run  vs  single-game in-process FLBatch, GPU
+   seat-games identical through the game end: 16 of 16; ticks compared 89922; crforge commands equal 971 of 971 logged
+   everlight  4 of 4 seat-games identical, 20354 ticks, 233 commands
+   general    6 of 6 seat-games identical, 35500 ticks, 391 commands
+   spec2      6 of 6 seat-games identical, 34068 ticks, 347 commands
+== padded 2-game FL calls (first pilot)  vs  single-game in-process FLBatch, GPU
+   seat-games identical through the game end: 8 of 9; ticks compared 53275; crforge commands equal 542 of 566 logged
+   everlight  1 of 1 seat-games identical, 5168 ticks, 58 commands
+   general    3 of 4 seat-games identical, 23500 ticks, 239 commands
+   spec2      4 of 4 seat-games identical, 24607 ticks, 245 commands
+   DIFF seed 299003 seat 1 general: first difference at tick 5095 (254.75 s) after 47 equal commands: ref 1905, logged 1888
+== padded 2-game FL calls (first pilot)  vs  FL PolicyService, CPU (fl_exhibition sequence)
+   seat-games identical through the game end: 21 of 23; ticks compared 123655; crforge commands equal 1239 of 1286 logged
+   everlight  7 of 7 seat-games identical, 35172 ticks, 345 commands
+   general    7 of 8 seat-games identical, 45530 ticks, 461 commands
+   spec2      7 of 8 seat-games identical, 42953 ticks, 433 commands
+   DIFF seed 299001 seat 0 spec2: first difference at tick 5060 (253.00 s) after 39 equal commands: ref 1738, logged 1737
+   DIFF seed 299003 seat 1 general: first difference at tick 5095 (254.75 s) after 47 equal commands: ref 1905, logged 1888

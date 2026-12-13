@@ -1,0 +1,33 @@
+Existing records of xi_r1 and pre_v3 against the three FirstLight checkpoints (from event_policy/RESULTS.md only; no reruns).
+All: crforge @ a8faf6fe, Hog 2.6 mirror plain, level 11, abilities off, FL argmax, adapter v1 (General, spec2) / yes-delay
+path (Everlight).  "Exhibition" = fl_exhibition.py, our seat alternating, seeds 7000000-7000059, tau 0.08, FL on CPU
+PolicyService.  "Gate" = flt_gate, learner seat 0, FL seat 1, tau 0.055, FL batched on GPU.
+
+FL General
+  pre_v3  exhibition 3.30 (v1)                 1 W / 59 L (2 %), FL leak 2.9/game
+          exhibition row of 3.41               1/59/0, crowns 0.02 : 1.03
+          gate 3.33, 192 g, 236000-236191       G -4.731, score 0.016   (re-measured 3.37: -4.750 / 0.016)
+          3.35 anatomy, 128 g, 280000-280127    G -4.754, score 0.023
+          3.36, seeds in 290000-299999          G -3.97, score 0.04
+          3.41 fresh, 200 g, 8102000-8102199    G -4.934, score 0.005
+  xi_r1   gate 3.38, 192 g                      G -3.456, score 0.102 (probably partly selection luck)
+          re-measures 3.38                      G -3.87 / 0.0625 (96 g); G -4.02 / 0.062 (64 g)
+          3.45 plain arm, 64 g, 296000-296063   G -3.56, score 0.063
+          3.41 fresh, 200 g, 8102000-8102199    G -3.615, score 0.080  (paired dG vs pre_v3 +1.32 [+0.91, +1.72])
+          exhibition 3.41                       6/54/0, win 10 % [5, 20], crowns 0.10 : 0.90
+
+FL Hog 2.6 specialist 2
+  pre_v3  exhibition 3.30 (v1)                 2 W / 58 L (3 %), FL leak 4.3/game
+          exhibition row of 3.41               2/58/0, crowns 0.03 : 0.97
+  xi_r1   exhibition 3.41                       1/59/0, win 2 % [0, 9], crowns 0.02 : 0.98
+  (no gate / G measurement against spec2 exists)
+
+FL Everlight (yes-delay branch, 1 s delay native)
+  pre_v3  3.34 dev, 40 g, 460000-460039         0-40
+          3.34 exhibition, 60 g                 0/60/0, crowns 0.00 : 1.12, Everlight leak 0.80, Hog share 12.4 %
+          3.37 (fli eval), 64 g                 G -5.514, score 0.000
+  xi_r1   exhibition 3.41                       1/59/0, win 2 % [0, 9], crowns 0.05 : 1.02
+  (3.37 students vs Everlight: fli_g -5.840, fli_e -5.100, fli_ge -5.119, all score 0.000)
+
+Note: against our policies Everlight never had a dead game (pre_v3 0/60); the dead games of the round-robin appear only
+FL-vs-FL (see dead_games.txt), as 3.34 found for Everlight-vs-Everlight (about 20 % dead on Hog 2.6).

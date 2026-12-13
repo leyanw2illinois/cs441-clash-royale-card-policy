@@ -1,0 +1,20 @@
+frozen_at_utc 2026-11-13T20:00:37Z
+7c38de5d4d3b9a014a4f9d999c1f6e93c4e7cc0a9fdc110a6f22924f3600b3bc  out/pre_v3.pt
+8eb728f6480a03531fa7f1923cb24d3b7f674f88594b60559930c3884eaf4789  out/t_pre_bin_kin_init.pt
+dfcd5f85c51a01096e397703061699b1b703d8aea65e204b9a7308bbe1e95986  out/old_card_all.pt
+7cb7edfbad4bb7dff704318e3f4d5e76521972fa1c3a3f7c560487dbe83d9141  out/t_old_all.pt
+0e2680a8d37e1fbc4d2f4030d7cc170b69e8e904e522c6ba0a36134a5b95fea8  joint_eval.py
+5e2fa4aecc1febd32530678308ad77b9dae4f98e11dcf33c65e806b018103cbd  eval_fresh.py
+b770fd3f977892bd41558eeb92c9f743fef146ec5bac1ff9610db010aa9de53d  train_t.py
+6c3e8472b63f0876183dd6b390e350daf6d0152885b93e45459f87817f448811  model.py
+9e031482ae5c14ad1be2cb7d1c352b1d41c5dc68eff6afd380bf9b4cccbf67cc  kin.py
+8a5ebec822b090437adc305fd09d0fab79d79011aaf8bf4bdd0c051b601fa0c2  tdata.py
+dfb360694ea3330b945c466b45b04e5a12c3a4e593e046fabd33238babd57840  data.py
+{
+ "ckpt": "out/t_pre_bin_kin_init.pt",
+ "val_steps": 12954,
+ "plays": 1496,
+ "logloss": 0.2932,
+ "tau": 0.1256,
+ "on_time@1.0": 0.3215
+}

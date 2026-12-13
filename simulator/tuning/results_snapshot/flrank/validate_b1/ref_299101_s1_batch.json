@@ -1,0 +1,42 @@
+{
+ "seed": 299101,
+ "seat": 1,
+ "pol": "general",
+ "engine": "batch",
+ "device": "cuda",
+ "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/native_runner/__init__.py",
+ "ticks_compared": 5168,
+ "decisions": 1016,
+ "requests": 61,
+ "commands_equal": 61,
+ "commands_logged": 61,
+ "first_diff": null,
+ "same_end": true,
+ "end": {
+  "end_tick": 5168,
+  "winner_raw": 0,
+  "crowns": [
+   1,
+   0
+  ],
+  "towers0": {
+   "own_left_hp": 2001,
+   "own_right_hp": 2884,
+   "own_king_hp": 4824,
+   "enemy_left_hp": 0,
+   "enemy_right_hp": 3052,
+   "enemy_king_hp": 4824
+  }
+ },
+ "logged_end": {
+  "end_tick": 5168,
+  "winner_raw": 0,
+  "crowns": [
+   1,
+   0
+  ]
+ },
+ "n_errors": 0,
+ "errors": [],
+ "wall_s": 121.8
+}

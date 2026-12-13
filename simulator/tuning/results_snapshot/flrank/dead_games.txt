@@ -1,0 +1,12 @@
+== general vs spec2 (100 games)
+  general plays in every game
+  spec2 plays in every game
+  games where both sides play: 100; score general 0.040 [0.001, 0.079] (W/L 4/96); mean G -3.535; crowns general:spec2 0.04:0.96
+== general vs everlight (100 games)
+  general never plays in 2 games (requests [0]); score general in them 0.500; by general seat: seat0 2, seat1 0; end s 307.4-307.4
+  everlight never plays in 44 games (requests [0]); score general in them 0.977; by everlight seat: seat0 19, seat1 25; end s 184.1-312.1
+  games where both sides play: 56; score general 0.018 [-0.017, 0.053] (W/L 1/55); mean G -3.499; crowns general:everlight 0.02:0.98
+== spec2 vs everlight (100 games)
+  spec2 plays in every game
+  everlight never plays in 32 games (requests [0]); score spec2 in them 1.000; by everlight seat: seat0 21, seat1 11; end s 150.2-163.4
+  games where both sides play: 68; score spec2 0.044 [-0.005, 0.093] (W/L 3/65); mean G -3.248; crowns spec2:everlight 0.10:0.96

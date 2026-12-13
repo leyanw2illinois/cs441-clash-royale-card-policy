@@ -1,0 +1,14 @@
+# Third-party packages imported by event_policy/ and simulator/.
+# Pins are taken from legacy_win_probability/requirements.txt where that file
+# names the package; the rest are unpinned.
+torch
+numpy>=2.0,<3
+pandas>=2.1,<4
+pyarrow
+lightgbm==4.7.0
+matplotlib>=3.8,<4
+JPype1
+Pillow        # demo_video/ renderers only
+# Not on PyPI (needed only by the simulator scripts):
+#   crforge_env, native_runner  - crforge / FirstLight simulator bindings
+#   katacr                      - KataCR perception package (event_policy/user8.py, eval_perception_gap.py)

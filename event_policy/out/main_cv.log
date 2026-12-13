@@ -1,0 +1,6 @@
+fold 0: train 26434 test 4116 card_top1 0.5517  (636s)
+fold 1: train 26274 test 4328 card_top1 0.5550  (1266s)
+fold 2: train 26506 test 4169 card_top1 0.5553  (1903s)
+fold 3: train 26492 test 4275 card_top1 0.5628  (2546s)
+fold 4: train 26970 test 3791 card_top1 0.5745  (3202s)
+{"n": 20679, "n_groups": 483, "card_top1": 0.5596, "card_nll": 1.0225, "pos_within1_given_card": 0.473, "pos_exact_given_card": 0.2314, "pos_nll_given_card": 3.6241, "card_and_within1": 0.2736, "seconds": 3202.5}

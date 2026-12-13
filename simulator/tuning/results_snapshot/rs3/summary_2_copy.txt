@@ -1,0 +1,6 @@
+rs3 step 2: xi_r1 vs FirstLight General, seeds 296000-296063 (best response to a known opponent)
+arm   n   mean G   score  | paired vs F0: dG [95% CI]   dscore [95% CI] | Hogs/game  first Hog s  Hogs reaching tower
+F0     64  -3.558  0.0625  |                                     |  5.48     16.7  0.374 (348)
+R20    64  -1.898  0.1875  | +1.661 [+0.717, +2.604]   +0.1250 [+0.0055, +0.2445] |  9.00     18.8  0.467 (574)
+best search arm R20: score 0.1875, paired dG +1.661 [+0.717, +2.604] -> pre-set rule (score >= 0.20 or dG >= +1.5 with CI > 0): MET
+(copied from server out/rs3/summary_2.txt 2026-12-11 01:17 UTC; R20 = 5127 searches, 80/game; FL adapter rejected 578 of 34550 fair-fork rollouts (1.7 %), FL passive in those)

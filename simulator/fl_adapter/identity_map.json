@@ -1,0 +1,2551 @@
+{
+ "stats": {
+  "same_gid": 182,
+  "moved_gid": 0,
+  "name_only": 240,
+  "cf_only": 809,
+  "fl_only": 5
+ },
+ "map": {
+  "AOE_goblinstein_ability": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3705606934",
+   "fl_gid": 3705606934
+  },
+  "AngryBarbarian": {
+   "table": "characters",
+   "cf_gid": 34000042,
+   "fl_key": "form:AngryBarbarian",
+   "fl_gid": 34000042
+  },
+  "AngryBarbarian_EV1": {
+   "table": "characters",
+   "cf_gid": 1043953944,
+   "fl_key": "form:AngryBarbarian_EV1",
+   "fl_gid": 1043953944
+  },
+  "AngryBarbarian_EV1_2": {
+   "table": "characters",
+   "cf_gid": -1746083115,
+   "fl_key": "form:AngryBarbarian_EV1_2",
+   "fl_gid": 2548884181
+  },
+  "AngryBarbarian_EV1_RageAEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:535181410",
+   "fl_gid": 535181410
+  },
+  "AngryBarbarian_EV1_RangedProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3772870319",
+   "fl_gid": 3772870319
+  },
+  "Archer": {
+   "table": "characters",
+   "cf_gid": 34000001,
+   "fl_key": "form:Archer",
+   "fl_gid": 34000001
+  },
+  "ArcherArrow": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000002",
+   "fl_gid": 10000002
+  },
+  "ArcherQueen": {
+   "table": "characters",
+   "cf_gid": 34000093,
+   "fl_key": "form:ArcherQueen",
+   "fl_gid": 34000093
+  },
+  "ArcherQueenArrow": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000073",
+   "fl_gid": 10000073
+  },
+  "Archer_EV1": {
+   "table": "characters",
+   "cf_gid": 139000001,
+   "fl_key": "form:Archer_EV1",
+   "fl_gid": 139000001
+  },
+  "Archer_EV1_Arrow": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3459002866",
+   "fl_gid": 3459002866
+  },
+  "Archer_EV1_ArrowDoubleDamage": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2780738542",
+   "fl_gid": 2780738542
+  },
+  "ArrowsSpell": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000004",
+   "fl_gid": 10000004
+  },
+  "Assassin": {
+   "table": "characters",
+   "cf_gid": 34000044,
+   "fl_key": "form:Assassin",
+   "fl_gid": 34000044
+  },
+  "AxeMan": {
+   "table": "characters",
+   "cf_gid": 34000043,
+   "fl_key": "form:AxeMan",
+   "fl_gid": 34000043
+  },
+  "AxeManProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000035",
+   "fl_gid": 10000035
+  },
+  "AxeMan_EV1": {
+   "table": "characters",
+   "cf_gid": 139000045,
+   "fl_key": "form:AxeMan_EV1",
+   "fl_gid": 139000045
+  },
+  "AxeMan_EV1_Projectile_Normal": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:372631755",
+   "fl_gid": 372631755
+  },
+  "AxeMan_EV1_Projectile_Strong1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3647760746",
+   "fl_gid": 3647760746
+  },
+  "AxeMan_EV1_Projectile_Strong2": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3630983127",
+   "fl_gid": 3630983127
+  },
+  "BabyDragon": {
+   "table": "characters",
+   "cf_gid": 34000015,
+   "fl_key": "form:BabyDragon",
+   "fl_gid": 34000015
+  },
+  "BabyDragonProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000015",
+   "fl_gid": 10000015
+  },
+  "BabyDragon_EV1": {
+   "table": "characters",
+   "cf_gid": 139000015,
+   "fl_key": "form:BabyDragon_EV1",
+   "fl_gid": 139000015
+  },
+  "BabyDragon_EV1_wind_aeo": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3274348158",
+   "fl_gid": 3274348158
+  },
+  "BabyDragon_evo_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3406520124",
+   "fl_gid": 3406520124
+  },
+  "Balloon": {
+   "table": "characters",
+   "cf_gid": 34000006,
+   "fl_key": "form:Balloon",
+   "fl_gid": 34000006
+  },
+  "BalloonBomb": {
+   "table": "buildings",
+   "cf_gid": 35000013,
+   "fl_key": "form:BalloonBomb",
+   "fl_gid": 35000013
+  },
+  "BalloonHero": {
+   "table": "characters",
+   "cf_gid": -1192494285,
+   "fl_key": "form:BalloonHero",
+   "fl_gid": 3102473011
+  },
+  "BalloonHero_Bomb": {
+   "table": "buildings",
+   "cf_gid": 1697746516,
+   "fl_key": "form:BalloonHero_Bomb",
+   "fl_gid": 1697746516
+  },
+  "BalloonHero_Skeletrooper_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2173465739",
+   "fl_gid": 2173465739
+  },
+  "BarbLogBarbarianHero": {
+   "table": "characters",
+   "cf_gid": 1949692961,
+   "fl_key": "form:BarbLogBarbarianHero",
+   "fl_gid": 1949692961
+  },
+  "BarbLogBarbarianHeroNaked": {
+   "table": "characters",
+   "cf_gid": -1124162444,
+   "fl_key": "form:BarbLogBarbarianHeroNaked",
+   "fl_gid": 3170804852
+  },
+  "BarbLogHeroProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:656976220",
+   "fl_gid": 656976220
+  },
+  "BarbLogHeroProjectileReRolling": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:4036124682",
+   "fl_gid": 4036124682
+  },
+  "BarbLogHeroProjectileRolling": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2534249305",
+   "fl_gid": 2534249305
+  },
+  "BarbLogProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000041",
+   "fl_gid": 10000041
+  },
+  "BarbLogProjectileRolling": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000042",
+   "fl_gid": 10000042
+  },
+  "Barbarian": {
+   "table": "characters",
+   "cf_gid": 34000009,
+   "fl_key": "form:Barbarian",
+   "fl_gid": 34000009
+  },
+  "BarbarianHut": {
+   "table": "buildings",
+   "cf_gid": 35000007,
+   "fl_key": "form:BarbarianHut",
+   "fl_gid": 35000007
+  },
+  "BarbarianRage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000005",
+   "fl_gid": 22000005
+  },
+  "BarbarianRageDamage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000046",
+   "fl_gid": 22000046
+  },
+  "BarbarianRageEvoAeO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2638261867",
+   "fl_gid": 2638261867
+  },
+  "Barbarian_EV1": {
+   "table": "characters",
+   "cf_gid": 139000008,
+   "fl_key": "form:Barbarian_EV1",
+   "fl_gid": 139000008
+  },
+  "Bat": {
+   "table": "characters",
+   "cf_gid": 34000050,
+   "fl_key": "form:Bat",
+   "fl_gid": 34000050
+  },
+  "Bat_EV1": {
+   "table": "characters",
+   "cf_gid": 139000049,
+   "fl_key": "form:Bat_EV1",
+   "fl_gid": 139000049
+  },
+  "BattleHealer": {
+   "table": "characters",
+   "cf_gid": 34000075,
+   "fl_key": "form:BattleHealer",
+   "fl_gid": 34000075
+  },
+  "BattleHealerHeal": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000031",
+   "fl_gid": 22000031
+  },
+  "BattleRam": {
+   "table": "characters",
+   "cf_gid": 34000039,
+   "fl_key": "form:BattleRam",
+   "fl_gid": 34000039
+  },
+  "BattleRam_EV1": {
+   "table": "characters",
+   "cf_gid": 139000036,
+   "fl_key": "form:BattleRam_EV1",
+   "fl_gid": 139000036
+  },
+  "Berserker": {
+   "table": "characters",
+   "cf_gid": 932239209,
+   "fl_key": "form:Berserker",
+   "fl_gid": 932239209
+  },
+  "BerserkerHero": {
+   "table": "characters",
+   "cf_gid": 1222493517,
+   "fl_key": "form:BerserkerHero",
+   "fl_gid": 1222493517
+  },
+  "BerserkerHero_BearForm": {
+   "table": "characters",
+   "cf_gid": -867343278,
+   "fl_key": "form:BerserkerHero_BearForm",
+   "fl_gid": 3427624018
+  },
+  "BlowDartPoisonAeO_baseDamage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:814942404",
+   "fl_gid": 814942404
+  },
+  "BlowDartPoisonAeO_fullDamage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:147930668",
+   "fl_gid": 147930668
+  },
+  "BlowDartPoisonAeO_midDamage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:534565307",
+   "fl_gid": 534565307
+  },
+  "BlowdartGoblin": {
+   "table": "characters",
+   "cf_gid": 34000040,
+   "fl_key": "form:BlowdartGoblin",
+   "fl_gid": 34000040
+  },
+  "BlowdartGoblinEvoProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3441905899",
+   "fl_gid": 3441905899
+  },
+  "BlowdartGoblinEvoProjectile_Special": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:4268963711",
+   "fl_gid": 4268963711
+  },
+  "BlowdartGoblinProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000034",
+   "fl_gid": 10000034
+  },
+  "BlowdartGoblin_EV1": {
+   "table": "characters",
+   "cf_gid": 139000040,
+   "fl_key": "form:BlowdartGoblin_EV1",
+   "fl_gid": 139000040
+  },
+  "BombSkeletonProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000010",
+   "fl_gid": 10000010
+  },
+  "BombSkeletonProjectile_2_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:757424318",
+   "fl_gid": 757424318
+  },
+  "BombSkeletonProjectile_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1042780819",
+   "fl_gid": 1042780819
+  },
+  "BombTower": {
+   "table": "buildings",
+   "cf_gid": 35000006,
+   "fl_key": "form:BombTower",
+   "fl_gid": 35000006
+  },
+  "BombTowerBomb": {
+   "table": "buildings",
+   "cf_gid": 35000039,
+   "fl_key": "form:BombTowerBomb",
+   "fl_gid": 35000039
+  },
+  "BombTowerProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000011",
+   "fl_gid": 10000011
+  },
+  "Bomber": {
+   "table": "characters",
+   "cf_gid": 34000013,
+   "fl_key": "form:Bomber",
+   "fl_gid": 34000013
+  },
+  "Bomber_EV1": {
+   "table": "characters",
+   "cf_gid": 139000013,
+   "fl_key": "form:Bomber_EV1",
+   "fl_gid": 139000013
+  },
+  "BossBandit": {
+   "table": "characters",
+   "cf_gid": 2145947791,
+   "fl_key": "form:BossBandit",
+   "fl_gid": 2145947791
+  },
+  "Bowler": {
+   "table": "characters",
+   "cf_gid": 34000035,
+   "fl_key": "form:Bowler",
+   "fl_gid": 34000035
+  },
+  "BowlerHero": {
+   "table": "characters",
+   "cf_gid": 744940923,
+   "fl_key": "form:BowlerHero",
+   "fl_gid": 744940923
+  },
+  "BowlerHeroProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2263508370",
+   "fl_gid": 2263508370
+  },
+  "BowlerHero_SiegeProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:21455366",
+   "fl_gid": 21455366
+  },
+  "BowlerHero_SiegeProjectile_CloseRange": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2444231278",
+   "fl_gid": 2444231278
+  },
+  "BowlerProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000029",
+   "fl_gid": 10000029
+  },
+  "BrokenCannon": {
+   "table": "characters",
+   "cf_gid": 35000062,
+   "fl_key": "form:BrokenCannon",
+   "fl_gid": 35000062
+  },
+  "BushGoblin": {
+   "table": "characters",
+   "cf_gid": 2104309777,
+   "fl_key": "form:BushGoblin",
+   "fl_gid": 2104309777
+  },
+  "CancelTauntAEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2057965344",
+   "fl_gid": 2057965344
+  },
+  "Cannon": {
+   "table": "buildings",
+   "cf_gid": 35000002,
+   "fl_key": "form:Cannon",
+   "fl_gid": 35000002
+  },
+  "Cannon_EV1": {
+   "table": "characters",
+   "cf_gid": 140000000,
+   "fl_key": "form:Cannon_EV1",
+   "fl_gid": 140000000
+  },
+  "Cannon_EV1_barrage_aeo_JULIO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:4270528830",
+   "fl_gid": 4270528830
+  },
+  "Cannon_EV1_barrage_aeo_fast": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:1364089185",
+   "fl_gid": 1364089185
+  },
+  "Cannon_EV1_barrage_aeo_slow": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:751058814",
+   "fl_gid": 751058814
+  },
+  "Cannon_EV1_barrage_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2119760969",
+   "fl_gid": 2119760969
+  },
+  "Cannon_EV1_barrage_visualizer_JULIO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:123838959",
+   "fl_gid": 123838959
+  },
+  "Cannon_EV1_barrage_visualizer_fast": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:240348318",
+   "fl_gid": 240348318
+  },
+  "Cannon_EV1_barrage_visualizer_slow": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:162430037",
+   "fl_gid": 162430037
+  },
+  "CannoneerProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1683711162",
+   "fl_gid": 1683711162
+  },
+  "ChampionGuard": {
+   "table": "characters",
+   "cf_gid": 996533940,
+   "fl_key": "form:ChampionGuard",
+   "fl_gid": 996533940
+  },
+  "ChefTower_pancake_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2736067159",
+   "fl_gid": 2736067159
+  },
+  "ChefTower_spatula_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2187740904",
+   "fl_gid": 2187740904
+  },
+  "Clone": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000009",
+   "fl_gid": 22000009
+  },
+  "DarkMagicAOE": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3618726847",
+   "fl_gid": 3618726847
+  },
+  "DarkPrince": {
+   "table": "characters",
+   "cf_gid": 34000026,
+   "fl_key": "form:DarkPrince",
+   "fl_gid": 34000026
+  },
+  "DarkPrinceHero": {
+   "table": "characters",
+   "cf_gid": -256004511,
+   "fl_key": "form:DarkPrinceHero",
+   "fl_gid": 4038962785
+  },
+  "DarkPrinceHero_Mount": {
+   "table": "characters",
+   "cf_gid": 1620608363,
+   "fl_key": "form:DarkPrinceHero_Mount",
+   "fl_gid": 1620608363
+  },
+  "DarkPrinceHero_Mount_Spawn_Damage": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:49999035",
+   "fl_gid": 49999035
+  },
+  "DarkPrinceHero_Walking": {
+   "table": "characters",
+   "cf_gid": 729590885,
+   "fl_key": "form:DarkPrinceHero_Walking",
+   "fl_gid": 729590885
+  },
+  "DarkWitch": {
+   "table": "characters",
+   "cf_gid": 34000049,
+   "fl_key": "form:DarkWitch",
+   "fl_gid": 34000049
+  },
+  "DartBarrell": {
+   "table": "characters",
+   "cf_gid": 34000057,
+   "fl_key": "form:DartBarrell",
+   "fl_gid": 34000057
+  },
+  "DartBarrellProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000039",
+   "fl_gid": 10000039
+  },
+  "Deflect": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000016",
+   "fl_gid": 22000016
+  },
+  "DeliveryRecruit": {
+   "table": "characters",
+   "cf_gid": 34000076,
+   "fl_key": "form:DeliveryRecruit",
+   "fl_gid": 34000076
+  },
+  "DummySpawnLittlePrinceGuard": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:722114660",
+   "fl_gid": 722114660
+  },
+  "DummyZap_EV1_Visual": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:4062710128",
+   "fl_gid": 4062710128
+  },
+  "EV1_Witch_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2213760010",
+   "fl_gid": 2213760010
+  },
+  "Earthquake": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000014",
+   "fl_gid": 22000014
+  },
+  "ElectroDragon": {
+   "table": "characters",
+   "cf_gid": 34000067,
+   "fl_key": "form:ElectroDragon",
+   "fl_gid": 34000067
+  },
+  "ElectroDragonProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000051",
+   "fl_gid": 10000051
+  },
+  "ElectroGiant": {
+   "table": "characters",
+   "cf_gid": 34000083,
+   "fl_key": "form:ElectroGiant",
+   "fl_gid": 34000083
+  },
+  "ElectroSpirit": {
+   "table": "characters",
+   "cf_gid": 34000084,
+   "fl_key": "form:ElectroSpirit",
+   "fl_gid": 34000084
+  },
+  "ElectroSpiritProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000084",
+   "fl_gid": 10000084
+  },
+  "ElectroWizard": {
+   "table": "characters",
+   "cf_gid": 34000041,
+   "fl_key": "form:ElectroWizard",
+   "fl_gid": 34000041
+  },
+  "ElectroWizardZap": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000026",
+   "fl_gid": 22000026
+  },
+  "EliteArcher": {
+   "table": "characters",
+   "cf_gid": 34000062,
+   "fl_key": "form:EliteArcher",
+   "fl_gid": 34000062
+  },
+  "EliteArcherArrow": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000043",
+   "fl_gid": 10000043
+  },
+  "EliteArcherHero": {
+   "table": "characters",
+   "cf_gid": -1673254980,
+   "fl_key": "form:EliteArcherHero",
+   "fl_gid": 2621712316
+  },
+  "EliteArcherHero_Ability_Power_Shot_Projectile_Middle": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3124926596",
+   "fl_gid": 3124926596
+  },
+  "EliteArcherHero_Ability_Triple_Shot_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2321330973",
+   "fl_gid": 2321330973
+  },
+  "EliteArcherHero_Dummy": {
+   "table": "characters",
+   "cf_gid": -942719769,
+   "fl_key": "form:EliteArcherHero_Dummy",
+   "fl_gid": 3352247527
+  },
+  "EliteArcherHero_arrow_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3435653442",
+   "fl_gid": 3435653442
+  },
+  "ElixirCollector": {
+   "table": "buildings",
+   "cf_gid": 35000009,
+   "fl_key": "form:ElixirCollector",
+   "fl_gid": 35000009
+  },
+  "ElixirGolem1": {
+   "table": "characters",
+   "cf_gid": 34000069,
+   "fl_key": "form:ElixirGolem1",
+   "fl_gid": 34000069
+  },
+  "ElixirGolem2": {
+   "table": "characters",
+   "cf_gid": 34000070,
+   "fl_key": "form:ElixirGolem2",
+   "fl_gid": 34000070
+  },
+  "ElixirGolem4": {
+   "table": "characters",
+   "cf_gid": 34000071,
+   "fl_key": "form:ElixirGolem4",
+   "fl_gid": 34000071
+  },
+  "EvoRoyalGiantPush_EV1": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:141000000",
+   "fl_gid": 141000000
+  },
+  "FireSpirits": {
+   "table": "characters",
+   "cf_gid": 34000032,
+   "fl_key": "form:FireSpirits",
+   "fl_gid": 34000032
+  },
+  "FireSpiritsProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000026",
+   "fl_gid": 10000026
+  },
+  "FireballSpell": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000000",
+   "fl_gid": 10000000
+  },
+  "Firecracker": {
+   "table": "characters",
+   "cf_gid": 34000074,
+   "fl_key": "form:Firecracker",
+   "fl_gid": 34000074
+  },
+  "FirecrackerExplosion": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000072",
+   "fl_gid": 10000072
+  },
+  "FirecrackerExplosion_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:142000002",
+   "fl_gid": 142000002
+  },
+  "FirecrackerFireworksBig_EV1": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:141000001",
+   "fl_gid": 141000001
+  },
+  "FirecrackerFireworksSmall_EV1": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:141000002",
+   "fl_gid": 141000002
+  },
+  "FirecrackerProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000071",
+   "fl_gid": 10000071
+  },
+  "FirecrackerProjectile_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:142000001",
+   "fl_gid": 142000001
+  },
+  "Firecracker_EV1": {
+   "table": "characters",
+   "cf_gid": 139000064,
+   "fl_key": "form:Firecracker_EV1",
+   "fl_gid": 139000064
+  },
+  "Fisherman": {
+   "table": "characters",
+   "cf_gid": 34000068,
+   "fl_key": "form:Fisherman",
+   "fl_gid": 34000068
+  },
+  "FishermanProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000064",
+   "fl_gid": 10000064
+  },
+  "Freeze": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000001",
+   "fl_gid": 22000001
+  },
+  "FreezeIceGolemite": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000007",
+   "fl_gid": 22000007
+  },
+  "Furnace_EV1": {
+   "table": "characters",
+   "cf_gid": -801503411,
+   "fl_key": "form:Furnace_EV1",
+   "fl_gid": 3493463885
+  },
+  "Furnace_EV1_Spawn_Spirit_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:700797213",
+   "fl_gid": 700797213
+  },
+  "Furnace_Evolution_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:4006524662",
+   "fl_gid": 4006524662
+  },
+  "Furnace_Rework_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3488249715",
+   "fl_gid": 3488249715
+  },
+  "Furnace_rework": {
+   "table": "characters",
+   "cf_gid": -131981167,
+   "fl_key": "form:Furnace_rework",
+   "fl_gid": 4162986129
+  },
+  "Ghost": {
+   "table": "characters",
+   "cf_gid": 34000046,
+   "fl_key": "form:Ghost",
+   "fl_gid": 34000046
+  },
+  "GhostOverlay": {
+   "table": "characters",
+   "cf_gid": 34000045,
+   "fl_key": "form:GhostOverlay",
+   "fl_gid": 34000045
+  },
+  "Ghost_EV1": {
+   "table": "characters",
+   "cf_gid": 139000050,
+   "fl_key": "form:Ghost_EV1",
+   "fl_gid": 139000050
+  },
+  "Ghost_EV1_Clone": {
+   "table": "characters",
+   "cf_gid": 1117840696,
+   "fl_key": "form:Ghost_EV1_Clone",
+   "fl_gid": 1117840696
+  },
+  "Ghost_EV1_Summon_Damage_Area": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2197291401",
+   "fl_gid": 2197291401
+  },
+  "Ghost_EV1_Summon_Left": {
+   "table": "characters",
+   "cf_gid": -21462844,
+   "fl_key": "form:Ghost_EV1_Summon_Left",
+   "fl_gid": 4273504452
+  },
+  "Ghost_EV1_Summon_Right": {
+   "table": "characters",
+   "cf_gid": 1301624497,
+   "fl_key": "form:Ghost_EV1_Summon_Right",
+   "fl_gid": 1301624497
+  },
+  "Ghost_EV1_Summon_Spawn_Area": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:4069928583",
+   "fl_gid": 4069928583
+  },
+  "Giant": {
+   "table": "characters",
+   "cf_gid": 34000003,
+   "fl_key": "form:Giant",
+   "fl_gid": 34000003
+  },
+  "GiantBuffProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2999627205",
+   "fl_gid": 2999627205
+  },
+  "GiantBuffer": {
+   "table": "characters",
+   "cf_gid": -612003941,
+   "fl_key": "form:GiantBuffer",
+   "fl_gid": 3682963355
+  },
+  "GiantHero": {
+   "table": "characters",
+   "cf_gid": 483711865,
+   "fl_key": "form:GiantHero",
+   "fl_gid": 483711865
+  },
+  "GiantHero_LandingAEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3719646313",
+   "fl_gid": 3719646313
+  },
+  "GiantSkeleton": {
+   "table": "characters",
+   "cf_gid": 34000020,
+   "fl_key": "form:GiantSkeleton",
+   "fl_gid": 34000020
+  },
+  "GiantSkeletonBomb": {
+   "table": "buildings",
+   "cf_gid": 35000012,
+   "fl_key": "form:GiantSkeletonBomb",
+   "fl_gid": 35000012
+  },
+  "Goblin": {
+   "table": "characters",
+   "cf_gid": 34000002,
+   "fl_key": "form:Goblin",
+   "fl_gid": 34000002
+  },
+  "GoblinBarrelSpell": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000013",
+   "fl_gid": 10000013
+  },
+  "GoblinBarrelSpell_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:43633144",
+   "fl_gid": 43633144
+  },
+  "GoblinBarrelSpell_EV1_Decoy": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:701259767",
+   "fl_gid": 701259767
+  },
+  "GoblinBrawler": {
+   "table": "characters",
+   "cf_gid": 34000060,
+   "fl_key": "form:GoblinBrawler",
+   "fl_gid": 34000060
+  },
+  "GoblinCage": {
+   "table": "buildings",
+   "cf_gid": 35000025,
+   "fl_key": "form:GoblinCage",
+   "fl_gid": 35000025
+  },
+  "GoblinCage_EV1_GoblinBrawler": {
+   "table": "characters",
+   "cf_gid": -1479424497,
+   "fl_key": "form:GoblinCage_EV1_GoblinBrawler",
+   "fl_gid": 2815542799
+  },
+  "GoblinCage_EV1_TEMPNAME": {
+   "table": "characters",
+   "cf_gid": -1580263754,
+   "fl_key": "form:GoblinCage_EV1_TEMPNAME",
+   "fl_gid": 2714703542
+  },
+  "GoblinCurse": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2826993136",
+   "fl_gid": 2826993136
+  },
+  "GoblinCurseBase": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:1337499829",
+   "fl_gid": 1337499829
+  },
+  "GoblinCurseGoblin": {
+   "table": "characters",
+   "cf_gid": 1756035616,
+   "fl_key": "form:GoblinCurseGoblin",
+   "fl_gid": 1756035616
+  },
+  "GoblinDemolisher": {
+   "table": "characters",
+   "cf_gid": 1613230935,
+   "fl_key": "form:GoblinDemolisher",
+   "fl_gid": 1613230935
+  },
+  "GoblinDemolisherDeathProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3653070442",
+   "fl_gid": 3653070442
+  },
+  "GoblinDemolisherProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2185747298",
+   "fl_gid": 2185747298
+  },
+  "GoblinDemolisher_kamikaze_form": {
+   "table": "characters",
+   "cf_gid": 1619157290,
+   "fl_key": "form:GoblinDemolisher_kamikaze_form",
+   "fl_gid": 1619157290
+  },
+  "GoblinDrill": {
+   "table": "buildings",
+   "cf_gid": 35000058,
+   "fl_key": "form:GoblinDrill",
+   "fl_gid": 35000058
+  },
+  "GoblinDrillDig": {
+   "table": "characters",
+   "cf_gid": 34000079,
+   "fl_key": "form:GoblinDrillDig",
+   "fl_gid": 34000079
+  },
+  "GoblinDrill_EV1": {
+   "table": "buildings",
+   "cf_gid": 140000012,
+   "fl_key": "form:GoblinDrill_EV1",
+   "fl_gid": 140000012
+  },
+  "GoblinDrill_EV1_Dig": {
+   "table": "characters",
+   "cf_gid": -1208508934,
+   "fl_key": "form:GoblinDrill_EV1_Dig",
+   "fl_gid": 3086458362
+  },
+  "GoblinDummy": {
+   "table": "characters",
+   "cf_gid": 34000097,
+   "fl_key": "form:GoblinDummy",
+   "fl_gid": 34000097
+  },
+  "GoblinGiant": {
+   "table": "characters",
+   "cf_gid": 34000061,
+   "fl_key": "form:GoblinGiant",
+   "fl_gid": 34000061
+  },
+  "GoblinGiant_EV1": {
+   "table": "characters",
+   "cf_gid": 139000060,
+   "fl_key": "form:GoblinGiant_EV1",
+   "fl_gid": 139000060
+  },
+  "GoblinHero": {
+   "table": "characters",
+   "cf_gid": 522702339,
+   "fl_key": "form:GoblinHero",
+   "fl_gid": 522702339
+  },
+  "GoblinHero_Base": {
+   "table": "characters",
+   "cf_gid": -561732415,
+   "fl_key": "form:GoblinHero_Base",
+   "fl_gid": 3733234881
+  },
+  "GoblinHero_Flag_Building": {
+   "table": "characters",
+   "cf_gid": -860481769,
+   "fl_key": "form:GoblinHero_Flag_Building",
+   "fl_gid": 3434485527
+  },
+  "GoblinHut_Rework": {
+   "table": "buildings",
+   "cf_gid": 1959820449,
+   "fl_key": "form:GoblinHut_Rework",
+   "fl_gid": 1959820449
+  },
+  "GoblinMachine": {
+   "table": "characters",
+   "cf_gid": -149251340,
+   "fl_key": "form:GoblinMachine",
+   "fl_gid": 4145715956
+  },
+  "GoblinMachineRocketProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1726133257",
+   "fl_gid": 1726133257
+  },
+  "Goblin_Stab": {
+   "table": "characters",
+   "cf_gid": -729014136,
+   "fl_key": "form:Goblin_Stab",
+   "fl_gid": 3565953160
+  },
+  "Goblin_dummy": {
+   "table": "characters",
+   "cf_gid": 1215270468,
+   "fl_key": "form:Goblin_dummy",
+   "fl_gid": 1215270468
+  },
+  "GoldenKnight": {
+   "table": "characters",
+   "cf_gid": 34000092,
+   "fl_key": "form:GoldenKnight",
+   "fl_gid": 34000092
+  },
+  "Golem": {
+   "table": "characters",
+   "cf_gid": 34000010,
+   "fl_key": "form:Golem",
+   "fl_gid": 34000010
+  },
+  "Golemite": {
+   "table": "characters",
+   "cf_gid": 34000011,
+   "fl_key": "form:Golemite",
+   "fl_gid": 34000011
+  },
+  "Graveyard_rework": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:737088471",
+   "fl_gid": 737088471
+  },
+  "Graveyard_rework_Skeleton": {
+   "table": "characters",
+   "cf_gid": 119617828,
+   "fl_key": "form:Graveyard_rework_Skeleton",
+   "fl_gid": 119617828
+  },
+  "HealSpirit": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "form:HealSpirit",
+   "fl_gid": 34000072
+  },
+  "HealSpiritProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000077",
+   "fl_gid": 10000077
+  },
+  "HogRider": {
+   "table": "characters",
+   "cf_gid": 34000021,
+   "fl_key": "form:HogRider",
+   "fl_gid": 34000021
+  },
+  "Hunter": {
+   "table": "characters",
+   "cf_gid": 34000048,
+   "fl_key": "form:Hunter",
+   "fl_gid": 34000048
+  },
+  "HunterProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000044",
+   "fl_gid": 10000044
+  },
+  "Hunter_EV1": {
+   "table": "characters",
+   "cf_gid": 139000044,
+   "fl_key": "form:Hunter_EV1",
+   "fl_gid": 139000044
+  },
+  "Hunter_EV1_bear_trap_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3393979876",
+   "fl_gid": 3393979876
+  },
+  "Hunter_EV1_shotgun_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3839283746",
+   "fl_gid": 3839283746
+  },
+  "IceGolemite": {
+   "table": "characters",
+   "cf_gid": 34000036,
+   "fl_key": "form:IceGolemite",
+   "fl_gid": 34000036
+  },
+  "IceGolemiteHero": {
+   "table": "characters",
+   "cf_gid": -1315463181,
+   "fl_key": "form:IceGolemiteHero",
+   "fl_gid": 2979504115
+  },
+  "IceGolemiteHero_Damage_AEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3888601192",
+   "fl_gid": 3888601192
+  },
+  "IceGolemiteHero_Death_Aeo": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3881926177",
+   "fl_gid": 3881926177
+  },
+  "IceGolemiteHero_Slow_AEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3113700392",
+   "fl_gid": 3113700392
+  },
+  "IceSpirits": {
+   "table": "characters",
+   "cf_gid": 34000031,
+   "fl_key": "form:IceSpirits",
+   "fl_gid": 34000031
+  },
+  "IceSpiritsAOE_EV1": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:1925389688",
+   "fl_gid": 1925389688
+  },
+  "IceSpiritsProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000030",
+   "fl_gid": 10000030
+  },
+  "IceSpiritsProjectile_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:4032081219",
+   "fl_gid": 4032081219
+  },
+  "IceSpirits_EV1": {
+   "table": "characters",
+   "cf_gid": 139000030,
+   "fl_key": "form:IceSpirits_EV1",
+   "fl_gid": 139000030
+  },
+  "IceWizard": {
+   "table": "characters",
+   "cf_gid": 34000023,
+   "fl_key": "form:IceWizard",
+   "fl_gid": 34000023
+  },
+  "IceWizardCold": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000011",
+   "fl_gid": 22000011
+  },
+  "InfernoDragon": {
+   "table": "characters",
+   "cf_gid": 34000038,
+   "fl_key": "form:InfernoDragon",
+   "fl_gid": 34000038
+  },
+  "InfernoDragon_EV1": {
+   "table": "characters",
+   "cf_gid": 139000037,
+   "fl_key": "form:InfernoDragon_EV1",
+   "fl_gid": 139000037
+  },
+  "InfernoTower": {
+   "table": "buildings",
+   "cf_gid": 35000005,
+   "fl_key": "form:InfernoTower",
+   "fl_gid": 35000005
+  },
+  "KingProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000001",
+   "fl_gid": 10000001
+  },
+  "Knight": {
+   "table": "characters",
+   "cf_gid": 34000000,
+   "fl_key": "form:Knight",
+   "fl_gid": 34000000
+  },
+  "KnightHero": {
+   "table": "characters",
+   "cf_gid": -437504191,
+   "fl_key": "form:KnightHero",
+   "fl_gid": 3857463105
+  },
+  "Knight_EV1": {
+   "table": "characters",
+   "cf_gid": 139000000,
+   "fl_key": "form:Knight_EV1",
+   "fl_gid": 139000000
+  },
+  "Knight_hero_TauntAEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:4133291585",
+   "fl_gid": 4133291585
+  },
+  "LavaHound": {
+   "table": "characters",
+   "cf_gid": 34000028,
+   "fl_key": "form:LavaHound",
+   "fl_gid": 34000028
+  },
+  "LavaHoundProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000024",
+   "fl_gid": 10000024
+  },
+  "LavaPupProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000025",
+   "fl_gid": 10000025
+  },
+  "LavaPups": {
+   "table": "characters",
+   "cf_gid": 34000029,
+   "fl_key": "form:LavaPups",
+   "fl_gid": 34000029
+  },
+  "LighningSpell": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000018",
+   "fl_gid": 10000018
+  },
+  "Lightning": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000002",
+   "fl_gid": 22000002
+  },
+  "LittlePrince": {
+   "table": "characters",
+   "cf_gid": -1945173251,
+   "fl_key": "form:LittlePrince",
+   "fl_gid": 2349794045
+  },
+  "LittlePrinceProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:212668208",
+   "fl_gid": 212668208
+  },
+  "LogProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000031",
+   "fl_gid": 10000031
+  },
+  "LogProjectileRolling": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000032",
+   "fl_gid": 10000032
+  },
+  "MegaKnight": {
+   "table": "characters",
+   "cf_gid": 34000054,
+   "fl_key": "form:MegaKnight",
+   "fl_gid": 34000054
+  },
+  "MegaKnightAppear": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000040",
+   "fl_gid": 10000040
+  },
+  "MegaKnight_EV1": {
+   "table": "characters",
+   "cf_gid": 139000055,
+   "fl_key": "form:MegaKnight_EV1",
+   "fl_gid": 139000055
+  },
+  "MegaKnight_EV1_appear": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2451055628",
+   "fl_gid": 2451055628
+  },
+  "MegaMinion": {
+   "table": "characters",
+   "cf_gid": 34000037,
+   "fl_key": "form:MegaMinion",
+   "fl_gid": 34000037
+  },
+  "MegaMinionHero": {
+   "table": "characters",
+   "cf_gid": 2124818796,
+   "fl_key": "form:MegaMinionHero",
+   "fl_gid": 2124818796
+  },
+  "MegaMinionHeroProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1966618565",
+   "fl_gid": 1966618565
+  },
+  "MegaMinionSpit": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000033",
+   "fl_gid": 10000033
+  },
+  "MegaMinionSpit_DoubleDamage": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3288326569",
+   "fl_gid": 3288326569
+  },
+  "MergeMaidenProjectile_Mounted": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2681389206",
+   "fl_gid": 2681389206
+  },
+  "MergeMaiden_Mounted": {
+   "table": "characters",
+   "cf_gid": 503243775,
+   "fl_key": "form:MergeMaiden_Mounted",
+   "fl_gid": 503243775
+  },
+  "MergeMaiden_Normal": {
+   "table": "characters",
+   "cf_gid": 410228246,
+   "fl_key": "form:MergeMaiden_Normal",
+   "fl_gid": 410228246
+  },
+  "MightyMiner": {
+   "table": "characters",
+   "cf_gid": 34000077,
+   "fl_key": "form:MightyMiner",
+   "fl_gid": 34000077
+  },
+  "MightyMinerBomb": {
+   "table": "buildings",
+   "cf_gid": 35000018,
+   "fl_key": "form:MightyMinerBomb",
+   "fl_gid": 35000018
+  },
+  "Miner": {
+   "table": "characters",
+   "cf_gid": 34000033,
+   "fl_key": "form:Miner",
+   "fl_gid": 34000033
+  },
+  "MiniPekka": {
+   "table": "characters",
+   "cf_gid": 34000016,
+   "fl_key": "form:MiniPekka",
+   "fl_gid": 34000016
+  },
+  "MiniPekkaHero": {
+   "table": "characters",
+   "cf_gid": -1168402871,
+   "fl_key": "form:MiniPekkaHero",
+   "fl_gid": 3126564425
+  },
+  "MiniZapMachine": {
+   "table": "characters",
+   "cf_gid": 34000047,
+   "fl_key": "form:MiniZapMachine",
+   "fl_gid": 34000047
+  },
+  "Minion": {
+   "table": "characters",
+   "cf_gid": 34000005,
+   "fl_key": "form:Minion",
+   "fl_gid": 34000005
+  },
+  "MinionHorde_EV1": {
+   "table": "characters",
+   "cf_gid": 139000022,
+   "fl_key": "form:MinionHorde_EV1",
+   "fl_gid": 139000022
+  },
+  "MinionHorde_EV1_spit": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2614052818",
+   "fl_gid": 2614052818
+  },
+  "MinionSpit": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000007",
+   "fl_gid": 10000007
+  },
+  "Monk": {
+   "table": "characters",
+   "cf_gid": 34000098,
+   "fl_key": "form:Monk",
+   "fl_gid": 34000098
+  },
+  "Mortar": {
+   "table": "buildings",
+   "cf_gid": 35000004,
+   "fl_key": "form:Mortar",
+   "fl_gid": 35000004
+  },
+  "MortarProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000008",
+   "fl_gid": 10000008
+  },
+  "MortarProjectile_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:142000003",
+   "fl_gid": 142000003
+  },
+  "Mortar_EV1": {
+   "table": "buildings",
+   "cf_gid": 140000002,
+   "fl_key": "form:Mortar_EV1",
+   "fl_gid": 140000002
+  },
+  "MovingCannon": {
+   "table": "characters",
+   "cf_gid": 34000053,
+   "fl_key": "form:MovingCannon",
+   "fl_gid": 34000053
+  },
+  "MovingCannonProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000038",
+   "fl_gid": 10000038
+  },
+  "Musketeer": {
+   "table": "characters",
+   "cf_gid": 34000014,
+   "fl_key": "form:Musketeer",
+   "fl_gid": 34000014
+  },
+  "MusketeerHero": {
+   "table": "characters",
+   "cf_gid": 130283371,
+   "fl_key": "form:MusketeerHero",
+   "fl_gid": 130283371
+  },
+  "MusketeerProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000014",
+   "fl_gid": 10000014
+  },
+  "MusketeerTurret": {
+   "table": "buildings",
+   "cf_gid": 459728457,
+   "fl_key": "form:MusketeerTurret",
+   "fl_gid": 459728457
+  },
+  "MusketeerTurret_KnockBack": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2303508963",
+   "fl_gid": 2303508963
+  },
+  "MusketeerTurret_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3159342803",
+   "fl_gid": 3159342803
+  },
+  "Musketeer_EV1": {
+   "table": "characters",
+   "cf_gid": 139000014,
+   "fl_key": "form:Musketeer_EV1",
+   "fl_gid": 139000014
+  },
+  "Musketeer_EV1_normal_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:860344804",
+   "fl_gid": 860344804
+  },
+  "Musketeer_EV1_snipe_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:4137782218",
+   "fl_gid": 4137782218
+  },
+  "Musketeer_hero_DummyBuilding": {
+   "table": "buildings",
+   "cf_gid": 1164891895,
+   "fl_key": "form:Musketeer_hero_DummyBuilding",
+   "fl_gid": 1164891895
+  },
+  "Pekka": {
+   "table": "characters",
+   "cf_gid": 34000004,
+   "fl_key": "form:Pekka",
+   "fl_gid": 34000004
+  },
+  "Pekka_EV1": {
+   "table": "characters",
+   "cf_gid": 139000004,
+   "fl_key": "form:Pekka_EV1",
+   "fl_gid": 139000004
+  },
+  "Phoenix": {
+   "table": "characters",
+   "cf_gid": 34000107,
+   "fl_key": "form:Phoenix",
+   "fl_gid": 34000107
+  },
+  "PhoenixEgg": {
+   "table": "characters",
+   "cf_gid": 34000109,
+   "fl_key": "form:PhoenixEgg",
+   "fl_gid": 34000109
+  },
+  "PhoenixFireball": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000054",
+   "fl_gid": 10000054
+  },
+  "PhoenixNoRespawn": {
+   "table": "characters",
+   "cf_gid": 34000108,
+   "fl_key": "form:PhoenixNoRespawn",
+   "fl_gid": 34000108
+  },
+  "Poison": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000004",
+   "fl_gid": 22000004
+  },
+  "Prince": {
+   "table": "characters",
+   "cf_gid": 34000018,
+   "fl_key": "form:Prince",
+   "fl_gid": 34000018
+  },
+  "Princess": {
+   "table": "characters",
+   "cf_gid": 34000025,
+   "fl_key": "form:Princess",
+   "fl_gid": 34000025
+  },
+  "PrincessProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000022",
+   "fl_gid": 10000022
+  },
+  "PrincessProjectileDeco": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000023",
+   "fl_gid": 10000023
+  },
+  "Princess_EV1": {
+   "table": "characters",
+   "cf_gid": 139000026,
+   "fl_key": "form:Princess_EV1",
+   "fl_gid": 139000026
+  },
+  "Princess_EV1_DeathFreeze": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:4058449089",
+   "fl_gid": 4058449089
+  },
+  "Princess_EV1_DeathFreeze_Damage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2961610551",
+   "fl_gid": 2961610551
+  },
+  "Princess_EV1_FreezeProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:455200077",
+   "fl_gid": 455200077
+  },
+  "Princess_EV1_FreezeProjectileDeco": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:947461228",
+   "fl_gid": 947461228
+  },
+  "Princess_EV1_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3926731502",
+   "fl_gid": 3926731502
+  },
+  "Princess_EV1_ProjectileDeco": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2696413867",
+   "fl_gid": 2696413867
+  },
+  "Princess_EV1_projectile_aeo": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3649227639",
+   "fl_gid": 3649227639
+  },
+  "Rage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000000",
+   "fl_gid": 22000000
+  },
+  "RageBarbarian": {
+   "table": "characters",
+   "cf_gid": 34000030,
+   "fl_key": "form:RageBarbarian",
+   "fl_gid": 34000030
+  },
+  "RageBarbarianBottle": {
+   "table": "buildings",
+   "cf_gid": 35000015,
+   "fl_key": "form:RageBarbarianBottle",
+   "fl_gid": 35000015
+  },
+  "RageBarbarianBottleEvo": {
+   "table": "characters",
+   "cf_gid": -1072469637,
+   "fl_key": "form:RageBarbarianBottleEvo",
+   "fl_gid": 3222497659
+  },
+  "RageBarbarianDummyForSpawn": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3777384408",
+   "fl_gid": 3777384408
+  },
+  "RageBarbarianEvoDummyForSpawn": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2897836904",
+   "fl_gid": 2897836904
+  },
+  "RageBarbarianEvoGhost": {
+   "table": "characters",
+   "cf_gid": -2132109502,
+   "fl_key": "form:RageBarbarianEvoGhost",
+   "fl_gid": 2162857794
+  },
+  "RageBarbarian_EV1": {
+   "table": "characters",
+   "cf_gid": 139000035,
+   "fl_key": "form:RageBarbarian_EV1",
+   "fl_gid": 139000035
+  },
+  "RageBottle": {
+   "table": "buildings",
+   "cf_gid": 35000064,
+   "fl_key": "form:RageBottle",
+   "fl_gid": 35000064
+  },
+  "RageDamage": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000045",
+   "fl_gid": 22000045
+  },
+  "Ram": {
+   "table": "characters",
+   "cf_gid": 34000064,
+   "fl_key": "form:Ram",
+   "fl_gid": 34000064
+  },
+  "RamRider": {
+   "table": "characters",
+   "cf_gid": 34000065,
+   "fl_key": "form:RamRider",
+   "fl_gid": 34000065
+  },
+  "RamRiderBola": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000050",
+   "fl_gid": 10000050
+  },
+  "RascalBoy": {
+   "table": "characters",
+   "cf_gid": 34000052,
+   "fl_key": "form:RascalBoy",
+   "fl_gid": 34000052
+  },
+  "RascalGirl": {
+   "table": "characters",
+   "cf_gid": 34000055,
+   "fl_key": "form:RascalGirl",
+   "fl_gid": 34000055
+  },
+  "RascalGirlProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000048",
+   "fl_gid": 10000048
+  },
+  "Recruit": {
+   "table": "characters",
+   "cf_gid": 34000051,
+   "fl_key": "form:Recruit",
+   "fl_gid": 34000051
+  },
+  "Recruit_EV1": {
+   "table": "characters",
+   "cf_gid": 139000047,
+   "fl_key": "form:Recruit_EV1",
+   "fl_gid": 139000047
+  },
+  "RocketSpell": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000012",
+   "fl_gid": 10000012
+  },
+  "Ronin": {
+   "table": "characters",
+   "cf_gid": -850720092,
+   "fl_key": "form:Ronin",
+   "fl_gid": 3444247204
+  },
+  "RoyalDeliveryArea": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000034",
+   "fl_gid": 22000034
+  },
+  "RoyalDeliveryProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000081",
+   "fl_gid": 10000081
+  },
+  "RoyalGiant": {
+   "table": "characters",
+   "cf_gid": 34000024,
+   "fl_key": "form:RoyalGiant",
+   "fl_gid": 34000024
+  },
+  "RoyalGiantProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000021",
+   "fl_gid": 10000021
+  },
+  "RoyalGiantProjectile_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:142000000",
+   "fl_gid": 142000000
+  },
+  "RoyalGiant_EV1": {
+   "table": "characters",
+   "cf_gid": 139000024,
+   "fl_key": "form:RoyalGiant_EV1",
+   "fl_gid": 139000024
+  },
+  "RoyalHog": {
+   "table": "characters",
+   "cf_gid": 34000059,
+   "fl_key": "form:RoyalHog",
+   "fl_gid": 34000059
+  },
+  "RoyalHog_EV1": {
+   "table": "characters",
+   "cf_gid": 1788377982,
+   "fl_key": "form:RoyalHog_EV1",
+   "fl_gid": 1788377982
+  },
+  "RoyalHog_EV1_Grounded": {
+   "table": "characters",
+   "cf_gid": -1692539635,
+   "fl_key": "form:RoyalHog_EV1_Grounded",
+   "fl_gid": 2602427661
+  },
+  "RoyalHog_EV1_Landing_Damage_Area": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:610376843",
+   "fl_gid": 610376843
+  },
+  "Skeleton": {
+   "table": "characters",
+   "cf_gid": 34000008,
+   "fl_key": "form:Skeleton",
+   "fl_gid": 34000008
+  },
+  "SkeletonArmy_EV1_General": {
+   "table": "characters",
+   "cf_gid": -1266177676,
+   "fl_key": "form:SkeletonArmy_EV1_General",
+   "fl_gid": 3028789620
+  },
+  "SkeletonArmy_EV1_General_Base": {
+   "table": "characters",
+   "cf_gid": 2021803420,
+   "fl_key": "form:SkeletonArmy_EV1_General_Base",
+   "fl_gid": 2021803420
+  },
+  "SkeletonArmy_EV1_Soldier": {
+   "table": "characters",
+   "cf_gid": -382131162,
+   "fl_key": "form:SkeletonArmy_EV1_Soldier",
+   "fl_gid": 3912836134
+  },
+  "SkeletonArmy_EV1_Spectral": {
+   "table": "characters",
+   "cf_gid": -1600853732,
+   "fl_key": "form:SkeletonArmy_EV1_Spectral",
+   "fl_gid": 2694113564
+  },
+  "SkeletonBalloon": {
+   "table": "characters",
+   "cf_gid": 34000056,
+   "fl_key": "form:SkeletonBalloon",
+   "fl_gid": 34000056
+  },
+  "SkeletonBalloonEvoDummyAeO_DEATH": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3223142161",
+   "fl_gid": 3223142161
+  },
+  "SkeletonBalloonEvoDummyAeO_EXTRA": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3417761189",
+   "fl_gid": 3417761189
+  },
+  "SkeletonBalloon_EV1": {
+   "table": "characters",
+   "cf_gid": 139000056,
+   "fl_key": "form:SkeletonBalloon_EV1",
+   "fl_gid": 139000056
+  },
+  "SkeletonContainerNew": {
+   "table": "buildings",
+   "cf_gid": -1610965668,
+   "fl_key": "form:SkeletonContainerNew",
+   "fl_gid": 2684001628
+  },
+  "SkeletonDragon": {
+   "table": "characters",
+   "cf_gid": 34000082,
+   "fl_key": "form:SkeletonDragon",
+   "fl_gid": 34000082
+  },
+  "SkeletonDragonProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000082",
+   "fl_gid": 10000082
+  },
+  "SkeletonKing": {
+   "table": "characters",
+   "cf_gid": 34000086,
+   "fl_key": "form:SkeletonKing",
+   "fl_gid": 34000086
+  },
+  "SkeletonKingGraveyard": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000015",
+   "fl_gid": 22000015
+  },
+  "SkeletonKingSkeleton": {
+   "table": "characters",
+   "cf_gid": 34000089,
+   "fl_key": "form:SkeletonKingSkeleton",
+   "fl_gid": 34000089
+  },
+  "SkeletonTrooper": {
+   "table": "characters",
+   "cf_gid": 751554542,
+   "fl_key": "form:SkeletonTrooper",
+   "fl_gid": 751554542
+  },
+  "SkeletonTrooper_Landing_AEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:856278373",
+   "fl_gid": 856278373
+  },
+  "SkeletonWarrior": {
+   "table": "characters",
+   "cf_gid": 34000027,
+   "fl_key": "form:SkeletonWarrior",
+   "fl_gid": 34000027
+  },
+  "Skeleton_EV1": {
+   "table": "characters",
+   "cf_gid": 139000010,
+   "fl_key": "form:Skeleton_EV1",
+   "fl_gid": 139000010
+  },
+  "SnowballSpell": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000049",
+   "fl_gid": 10000049
+  },
+  "SnowballSpell_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2027482167",
+   "fl_gid": 2027482167
+  },
+  "SnowballSpell_EV1_Rolling": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:283318005",
+   "fl_gid": 283318005
+  },
+  "SnowballSpell_EV1_Rolling_after_first_capture": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3547637804",
+   "fl_gid": 3547637804
+  },
+  "SpearGoblin": {
+   "table": "characters",
+   "cf_gid": 34000019,
+   "fl_key": "form:SpearGoblin",
+   "fl_gid": 34000019
+  },
+  "SpearGoblinGiant": {
+   "table": "characters",
+   "cf_gid": 34000063,
+   "fl_key": "form:SpearGoblinGiant",
+   "fl_gid": 34000063
+  },
+  "SpearGoblinGiantProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3308507826",
+   "fl_gid": 3308507826
+  },
+  "SpearGoblinGiant_EV1": {
+   "table": "characters",
+   "cf_gid": 1717212458,
+   "fl_key": "form:SpearGoblinGiant_EV1",
+   "fl_gid": 1717212458
+  },
+  "SpearGoblinProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000019",
+   "fl_gid": 10000019
+  },
+  "SpearGoblin_Dummy": {
+   "table": "characters",
+   "cf_gid": -482151439,
+   "fl_key": "form:SpearGoblin_Dummy",
+   "fl_gid": 3812815857
+  },
+  "SuspiciousBush": {
+   "table": "characters",
+   "cf_gid": -705354351,
+   "fl_key": "form:SuspiciousBush",
+   "fl_gid": 3589612945
+  },
+  "SuspiciousBush_DummyAEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2322560014",
+   "fl_gid": 2322560014
+  },
+  "Tesla": {
+   "table": "buildings",
+   "cf_gid": 35000008,
+   "fl_key": "form:Tesla",
+   "fl_gid": 35000008
+  },
+  "Tesla_EV1": {
+   "table": "buildings",
+   "cf_gid": 140000006,
+   "fl_key": "form:Tesla_EV1",
+   "fl_gid": 140000006
+  },
+  "Tesla_EV1_AppearStun": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:1534679551",
+   "fl_gid": 1534679551
+  },
+  "ThreeMusketeer_Rework_Character_1": {
+   "table": "characters",
+   "cf_gid": 2006608168,
+   "fl_key": "form:ThreeMusketeer_Rework_Character_1",
+   "fl_gid": 2006608168
+  },
+  "ThreeMusketeer_Rework_Character_2": {
+   "table": "characters",
+   "cf_gid": 2056941025,
+   "fl_key": "form:ThreeMusketeer_Rework_Character_2",
+   "fl_gid": 2056941025
+  },
+  "ThreeMusketeer_Rework_Character_3": {
+   "table": "characters",
+   "cf_gid": 2040163406,
+   "fl_key": "form:ThreeMusketeer_Rework_Character_3",
+   "fl_gid": 2040163406
+  },
+  "ThreeMusketeer_Rework_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3180875468",
+   "fl_gid": 3180875468
+  },
+  "Tombstone": {
+   "table": "buildings",
+   "cf_gid": 35000011,
+   "fl_key": "form:Tombstone",
+   "fl_gid": 35000011
+  },
+  "TombstoneHero": {
+   "table": "buildings",
+   "cf_gid": -925984077,
+   "fl_key": "form:TombstoneHero",
+   "fl_gid": 3368983219
+  },
+  "TombstoneHeroSkeleton": {
+   "table": "characters",
+   "cf_gid": 1545925260,
+   "fl_key": "form:TombstoneHeroSkeleton",
+   "fl_gid": 1545925260
+  },
+  "TombstoneHero_Monster_Active": {
+   "table": "characters",
+   "cf_gid": 990069281,
+   "fl_key": "form:TombstoneHero_Monster_Active",
+   "fl_gid": 990069281
+  },
+  "TombstoneHero_Monster_Death_AEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:26479060",
+   "fl_gid": 26479060
+  },
+  "TombstoneHero_Monster_Passive": {
+   "table": "characters",
+   "cf_gid": -1585144384,
+   "fl_key": "form:TombstoneHero_Monster_Passive",
+   "fl_gid": 2709822912
+  },
+  "TombstoneHero_broken_visual_dummy": {
+   "table": "characters",
+   "cf_gid": -707657619,
+   "fl_key": "form:TombstoneHero_broken_visual_dummy",
+   "fl_gid": 3587309677
+  },
+  "TombstoneHero_visual_dummy": {
+   "table": "characters",
+   "cf_gid": -1721528693,
+   "fl_key": "form:TombstoneHero_visual_dummy",
+   "fl_gid": 2573438603
+  },
+  "Tornado": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000008",
+   "fl_gid": 22000008
+  },
+  "TowerCannonball": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000006",
+   "fl_gid": 10000006
+  },
+  "TowerKnifeThrowerProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:129331152",
+   "fl_gid": 129331152
+  },
+  "TowerPrincessProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000003",
+   "fl_gid": 10000003
+  },
+  "Valkyrie": {
+   "table": "characters",
+   "cf_gid": 34000012,
+   "fl_key": "form:Valkyrie",
+   "fl_gid": 34000012
+  },
+  "ValkyrieHero": {
+   "table": "characters",
+   "cf_gid": 2057776225,
+   "fl_key": "form:ValkyrieHero",
+   "fl_gid": 2057776225
+  },
+  "ValkyrieHero_AEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2734152640",
+   "fl_gid": 2734152640
+  },
+  "Valkyrie_EV1": {
+   "table": "characters",
+   "cf_gid": 139000011,
+   "fl_key": "form:Valkyrie_EV1",
+   "fl_gid": 139000011
+  },
+  "Valkyrie_MiniTornado_EV1": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3655708142",
+   "fl_gid": 3655708142
+  },
+  "Vines_AeO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2189061934",
+   "fl_gid": 2189061934
+  },
+  "VoodooHog": {
+   "table": "characters",
+   "cf_gid": 34000081,
+   "fl_key": "form:VoodooHog",
+   "fl_gid": 34000081
+  },
+  "VoodooProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000080",
+   "fl_gid": 10000080
+  },
+  "Wallbreaker": {
+   "table": "characters",
+   "cf_gid": 34000058,
+   "fl_key": "form:Wallbreaker",
+   "fl_gid": 34000058
+  },
+  "WallbreakerBarrelExplosion_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1271009044",
+   "fl_gid": 1271009044
+  },
+  "WallbreakerMiniProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:2945040626",
+   "fl_gid": 2945040626
+  },
+  "WallbreakerProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000065",
+   "fl_gid": 10000065
+  },
+  "WallbreakerProjectile_EV1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1398066136",
+   "fl_gid": 1398066136
+  },
+  "Wallbreaker_EV1": {
+   "table": "characters",
+   "cf_gid": 139000058,
+   "fl_key": "form:Wallbreaker_EV1",
+   "fl_gid": 139000058
+  },
+  "Wallbreaker_mini": {
+   "table": "characters",
+   "cf_gid": 302764578,
+   "fl_key": "form:Wallbreaker_mini",
+   "fl_gid": 302764578
+  },
+  "Witch": {
+   "table": "characters",
+   "cf_gid": 34000007,
+   "fl_key": "form:Witch",
+   "fl_gid": 34000007
+  },
+  "WitchMother": {
+   "table": "characters",
+   "cf_gid": 34000080,
+   "fl_key": "form:WitchMother",
+   "fl_gid": 34000080
+  },
+  "WitchProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000009",
+   "fl_gid": 10000009
+  },
+  "Witch_EV1": {
+   "table": "characters",
+   "cf_gid": 139000007,
+   "fl_key": "form:Witch_EV1",
+   "fl_gid": 139000007
+  },
+  "Witch_EV1_Healing_Skeleton": {
+   "table": "characters",
+   "cf_gid": 220810267,
+   "fl_key": "form:Witch_EV1_Healing_Skeleton",
+   "fl_gid": 220810267
+  },
+  "Witch_EV1_Skeleton_Interval": {
+   "table": "characters",
+   "cf_gid": -1316024664,
+   "fl_key": "form:Witch_EV1_Skeleton_Interval",
+   "fl_gid": 2978942632
+  },
+  "Wizard": {
+   "table": "characters",
+   "cf_gid": 34000017,
+   "fl_key": "form:Wizard",
+   "fl_gid": 34000017
+  },
+  "WizardHero": {
+   "table": "characters",
+   "cf_gid": -1553892285,
+   "fl_key": "form:WizardHero",
+   "fl_gid": 2741075011
+  },
+  "WizardHeroAbilityProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3106490674",
+   "fl_gid": 3106490674
+  },
+  "WizardHero_DamageAEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3570584125",
+   "fl_gid": 3570584125
+  },
+  "WizardHero_MiniTornadoAEO": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3633635148",
+   "fl_gid": 3633635148
+  },
+  "WizardHero_air": {
+   "table": "characters",
+   "cf_gid": 964110016,
+   "fl_key": "form:WizardHero_air",
+   "fl_gid": 964110016
+  },
+  "Wizard_EV1": {
+   "table": "characters",
+   "cf_gid": 139000017,
+   "fl_key": "form:Wizard_EV1",
+   "fl_gid": 139000017
+  },
+  "Wizard_EV1_Projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:3765135846",
+   "fl_gid": 3765135846
+  },
+  "Wizard_EV1_ShieldLostExplosion": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:1489404162",
+   "fl_gid": 1489404162
+  },
+  "Wizard_hero_ground_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:530968230",
+   "fl_gid": 530968230
+  },
+  "Xbow": {
+   "table": "buildings",
+   "cf_gid": 35000010,
+   "fl_key": "form:Xbow",
+   "fl_gid": 35000010
+  },
+  "Zap": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:22000003",
+   "fl_gid": 22000003
+  },
+  "ZapMachine": {
+   "table": "characters",
+   "cf_gid": 34000034,
+   "fl_key": "form:ZapMachine",
+   "fl_gid": 34000034
+  },
+  "ZapMachineProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000027",
+   "fl_gid": 10000027
+  },
+  "Zap_EV1": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3000579373",
+   "fl_gid": 3000579373
+  },
+  "Zap_EV1_SpawnAOE_medium": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:2512827642",
+   "fl_gid": 2512827642
+  },
+  "chr_wizardProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000016",
+   "fl_gid": 10000016
+  },
+  "dead_goblinstein": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:733621596",
+   "fl_gid": 733621596
+  },
+  "electro_dragon_ev1": {
+   "table": "characters",
+   "cf_gid": 500335147,
+   "fl_key": "form:electro_dragon_ev1",
+   "fl_gid": 500335147
+  },
+  "electro_dragon_ev1_lightning_1": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:4288710640",
+   "fl_gid": 4288710640
+  },
+  "electro_dragon_ev1_lightning_1_continued": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1876937608",
+   "fl_gid": 1876937608
+  },
+  "electro_dragon_ev1_lightning_2": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:44076201",
+   "fl_gid": 44076201
+  },
+  "goblin_machine_rocket_target_signal": {
+   "table": "area_effect_objects",
+   "cf_gid": -1,
+   "fl_key": "area:3944270996",
+   "fl_gid": 3944270996
+  },
+  "goblinstein": {
+   "table": "characters",
+   "cf_gid": 1369946620,
+   "fl_key": "form:goblinstein",
+   "fl_gid": 1369946620
+  },
+  "goblinstein_doctor": {
+   "table": "characters",
+   "cf_gid": -247717066,
+   "fl_key": "form:goblinstein_doctor",
+   "fl_gid": 4047250230
+  },
+  "ice_wizardProjectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000020",
+   "fl_gid": 10000020
+  },
+  "prj_goblinstein_doctor": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:1129743725",
+   "fl_gid": 1129743725
+  },
+  "xbow_projectile": {
+   "table": "projectiles",
+   "cf_gid": -1,
+   "fl_key": "projectile:10000017",
+   "fl_gid": 10000017
+  }
+ },
+ "moved": [],
+ "fl_only": [
+  "BattleHealerSpawnHeal",
+  "GoblinDrillDamage",
+  "IceGolemiteHero_Freeze_AEO",
+  "IceGolemiteHero_KnockBack_AEO",
+  "MegaMinionSpit_CrownTowerDamage"
+ ]
+}

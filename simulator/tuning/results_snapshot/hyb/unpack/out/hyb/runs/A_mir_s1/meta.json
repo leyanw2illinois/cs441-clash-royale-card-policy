@@ -1,0 +1,62 @@
+{
+ "arm": "A_mir_s1",
+ "specs": [
+  {
+   "kind": "ours"
+  },
+  {
+   "kind": "hyb",
+   "fl": "spec2",
+   "fl_mode": "D"
+  }
+ ],
+ "agent_seat": 1,
+ "rule_y": 16000,
+ "n_games": 4,
+ "seeds": [
+  299596,
+  299599
+ ],
+ "n_envs": 4,
+ "threads": 2,
+ "wall_s": 80.5,
+ "games_per_s": 0.0497,
+ "split_s": {
+  "fl": 60.8,
+  "ours": 15.6,
+  "sim": 3.1,
+  "scan": 0.6
+ },
+ "fl": {
+  "spec2": {
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/2_6hog_expert/hog26-specialist2.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fixes": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "timing": {
+    "per_act_ms": {
+     "obs": 0.0,
+     "tensorize": 0.0,
+     "model": 0.0,
+     "decode": 0.0,
+     "shadow": 60666.815
+    },
+    "acts": 0,
+    "calls": 0,
+    "mean_batch": 0.0
+   },
+   "rec": {
+    "shadow_act": 3802,
+    "rec_wait": 3571,
+    "rec_act": 227
+   },
+   "rec_err": []
+  }
+ },
+ "steps": 5833
+}

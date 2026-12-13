@@ -1,0 +1,98 @@
+{
+  "schema": "katacr.card_profile/v1",
+  "profile": "hog_2.6_current_phone_deck",
+  "verified_at": "2026-10-11T00:34:30-05:00",
+  "equipped_deck_number": 9,
+  "verification_note": "Current deck already puts Cannon, Musketeer and Ice Golem outside special slots. Fresh Training Camp captures show base Cannon, purple-haired base Musketeer and unarmored base Ice Golem. Variant tabs in card Info show owned variants, not proof that they are equipped. No purchase or upgrade was performed.",
+  "policy_labels": [
+    "cannon",
+    "musketeer",
+    "ice-golem",
+    "the-log",
+    "hog-rider",
+    "skeletons",
+    "ice-spirit",
+    "fireball"
+  ],
+  "cards": [
+    {
+      "live_variant": "cannon",
+      "policy_label": "cannon",
+      "elixir": 3,
+      "official_asset_role": "historical_variant_reference_not_equipped",
+      "official_asset": {
+        "name": "Card_Cannon_Evolution",
+        "asset_id": 80227,
+        "format": "PNG",
+        "resolution": [800, 1017],
+        "updated": "2024-11-05",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/rScEhwNqK8ufpAtE51Y9.png?width=800"
+      }
+    },
+    {
+      "live_variant": "musketeer",
+      "policy_label": "musketeer",
+      "elixir": 4,
+      "official_asset_role": "historical_variant_reference_not_equipped",
+      "official_asset": {
+        "name": "Musketeer_Hero_card",
+        "asset_id": 124564,
+        "format": "PNG",
+        "resolution": [800, 1017],
+        "updated": "2025-12-01",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/fUFVzypwMUwwkUZwthkz.png?width=800"
+      }
+    },
+    {
+      "live_variant": "ice-golem",
+      "policy_label": "ice-golem",
+      "elixir": 2,
+      "official_asset_role": "historical_variant_reference_not_equipped",
+      "official_asset": {
+        "name": "IceGolem_Hero_card",
+        "asset_id": 126744,
+        "format": "PNG",
+        "resolution": [800, 1017],
+        "updated": "2026-01-05",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/qSyVdPYuiwzH8cVB5MNX.png?width=800"
+      }
+    },
+    {"live_variant": "the-log", "policy_label": "the-log", "elixir": 2},
+    {"live_variant": "hog-rider", "policy_label": "hog-rider", "elixir": 4},
+    {"live_variant": "skeletons", "policy_label": "skeletons", "elixir": 1},
+    {"live_variant": "ice-spirit", "policy_label": "ice-spirit", "elixir": 1},
+    {"live_variant": "fireball", "policy_label": "fireball", "elixir": 4}
+  ],
+  "official_sources": {
+    "fankit_cards": "https://fankit.supercell.com/d/BmehSDJrZNff/game-assets-1?asset-type16=Cards",
+    "creator_fankit_description": "https://creators.supercell.com/en/",
+    "fan_content_policy": "https://supercell.com/en/fan-content-policy/"
+  },
+  "local_phone_evidence": [
+    {
+      "file": "../test_out/base_deck_experiment_20261011/bridge/out/003_deck.png",
+      "sha256": "29839ee0e2313a788539d6f83fa476e8391d3ec0da1baa095724ecb99357637a"
+    },
+    {
+      "file": "../test_out/base_deck_experiment_20261011/bridge/out/015_cost_capture.png",
+      "sha256": "553241ee06c6ad22b62eacd151468d508c00252605164a5bf1da668c2435208f"
+    },
+    {
+      "file": "../test_out/base_deck_experiment_20261011/bridge/out/016_stream_capture.png",
+      "sha256": "5fabb169c4ea2be718368c38caec11d97f6c47a114371bb3657ae44dddff3aff"
+    },
+    {
+      "file": "../test_out/card_db_audit_20261009/deck_2_6_current.png",
+      "sha256": "a7fc2a9dd56a85e7fb738add9639a92d398b9a70047b896039f4cb1a8df29e3a"
+    },
+    {
+      "file": "../test_out/card_db_audit_20261009/musketeer_hero_info.png",
+      "sha256": "56d69491fadf84d319d8e3ca9fd4fc4ab478e350285fddf51567f5fb4f08e1b4"
+    },
+    {
+      "file": "../test_out/card_db_audit_20261009/ice_golem_hero_info.png",
+      "sha256": "f203f3c5a0b636af325b369ce4c073760679d3d7e30cdd95f88c4c1437cb2be0"
+    }
+  ],
+  "asset_usage": "Official Fankit files are metadata/manual-reference only. Runtime and training evidence use local phone captures; no Fankit image is vendored or transformed for bot training without written permission."
+}

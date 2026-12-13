@@ -1,0 +1,9 @@
+{"note": "dissect probe, FL General vs xi_r1, seeds 298000-298019; mean TV with 95% CI half-width, from out/dissect/probe_summary.json and control_summary.json (full files on the server)",
+ "n": {"all": 2323, "play": 1179, "wait": 1144, "control": 688},
+ "mean_tv_pm95": {
+  "all":  {"enemy_units": [0.226, 0.009], "own_units": [0.163, 0.007], "tower_hp": [0.018, 0.001], "events": [0.022, 0.001], "enemy_info": [0.081, 0.002], "own_elixir": [0.077, 0.003], "clock": [0.053, 0.002]},
+  "play": {"enemy_units": [0.354, 0.012], "own_units": [0.229, 0.010], "tower_hp": [0.025, 0.001], "events": [0.031, 0.001], "enemy_info": [0.114, 0.003], "own_elixir": [0.110, 0.005], "clock": [0.075, 0.003]},
+  "wait": {"enemy_units": [0.095, 0.006], "own_units": [0.095, 0.007], "tower_hp": [0.010, 0.001], "events": [0.011, 0.001], "enemy_info": [0.046, 0.003], "own_elixir": [0.043, 0.003], "clock": [0.031, 0.002]},
+  "control_all": {"noop": [0.0, 0.0], "clock_rem": [0.018, 0.001], "clock_mult": [0.030, 0.003]}},
+ "n_both_play_states": {"enemy_units": 676, "own_units": 745, "tower_hp": 980, "events": 841, "enemy_info": 446, "own_elixir": 590, "clock": 588},
+ "bench_ours_xi_r1_ms": {"cuda_b1": 1.46, "cuda_b8": 1.9, "cpu1_b1": 5.41, "cpu1_b8": 34.7}}

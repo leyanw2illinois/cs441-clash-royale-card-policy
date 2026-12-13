@@ -1,0 +1,40 @@
+{
+ "n": 20679,
+ "n_groups": 483,
+ "card_top1": {
+  "mean": 0.4903,
+  "lo": 0.4811,
+  "hi": 0.4999
+ },
+ "card_nll": {
+  "mean": 1.272,
+  "lo": 1.2519,
+  "hi": 1.2929
+ },
+ "pos_within1_given_card": {
+  "mean": 0.3255,
+  "lo": 0.3177,
+  "hi": 0.3334
+ },
+ "pos_exact_given_card": {
+  "mean": 0.1791,
+  "lo": 0.1729,
+  "hi": 0.1855
+ },
+ "pos_nll_given_card": {
+  "mean": 4.5514,
+  "lo": 4.5107,
+  "hi": 4.5922
+ },
+ "card_and_within1": {
+  "mean": 0.1707,
+  "lo": 0.164,
+  "hi": 0.1773
+ },
+ "args": {
+  "card": "out/pre_v3.pt",
+  "timing": "out/t_pre_bin_kin_init.pt",
+  "name": "frozen",
+  "own_vars": false
+ }
+}

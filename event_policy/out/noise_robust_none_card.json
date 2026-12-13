@@ -1,0 +1,40 @@
+{
+ "n": 20679,
+ "n_groups": 483,
+ "card_top1": {
+  "mean": 0.5399,
+  "lo": 0.5317,
+  "hi": 0.5481
+ },
+ "card_nll": {
+  "mean": 1.0422,
+  "lo": 1.029,
+  "hi": 1.0561
+ },
+ "pos_within1_given_card": {
+  "mean": 0.4418,
+  "lo": 0.4329,
+  "hi": 0.4504
+ },
+ "pos_exact_given_card": {
+  "mean": 0.2208,
+  "lo": 0.2138,
+  "hi": 0.2278
+ },
+ "pos_nll_given_card": {
+  "mean": 3.7563,
+  "lo": 3.7213,
+  "hi": 3.7887
+ },
+ "card_and_within1": {
+  "mean": 0.2371,
+  "lo": 0.2299,
+  "hi": 0.2441
+ },
+ "args": {
+  "card": "out/pre_v3n.pt",
+  "timing": "out/t_pre_n.pt",
+  "name": "robust",
+  "own_vars": false
+ }
+}

@@ -1,0 +1,830 @@
+{
+ "the round-robin runs themselves (padded multi-game FL calls), 4 lowest seeds per pair  vs  single-game in-process FLBatch, GPU": {
+  "n": 24,
+  "identical": 24,
+  "rows": [
+   {
+    "seed": 299000,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 64,
+    "commands_logged": 64,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299000,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 55,
+    "commands_logged": 55,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299001,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6026,
+    "decisions": 1188,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299001,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 6026,
+    "decisions": 1188,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 66,
+    "commands_logged": 66,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 63,
+    "commands_logged": 63,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6203,
+    "decisions": 1223,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 6203,
+    "decisions": 1223,
+    "commands_equal": 68,
+    "commands_logged": 68,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299100,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 5725,
+    "decisions": 1127,
+    "commands_equal": 67,
+    "commands_logged": 67,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299100,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 5725,
+    "decisions": 1127,
+    "commands_equal": 73,
+    "commands_logged": 73,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299101,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5168,
+    "decisions": 1016,
+    "commands_equal": 58,
+    "commands_logged": 58,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299101,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 5168,
+    "decisions": 1016,
+    "commands_equal": 61,
+    "commands_logged": 61,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299102,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 5294,
+    "decisions": 1041,
+    "commands_equal": 14,
+    "commands_logged": 14,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299102,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 5294,
+    "decisions": 1041,
+    "commands_equal": 0,
+    "commands_logged": 0,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299103,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5843,
+    "decisions": 1151,
+    "commands_equal": 77,
+    "commands_logged": 77,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299103,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 5843,
+    "decisions": 1151,
+    "commands_equal": 80,
+    "commands_logged": 80,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299200,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 4244,
+    "decisions": 831,
+    "commands_equal": 46,
+    "commands_logged": 46,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299200,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 4244,
+    "decisions": 831,
+    "commands_equal": 43,
+    "commands_logged": 43,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299201,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5217,
+    "decisions": 1026,
+    "commands_equal": 59,
+    "commands_logged": 59,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299201,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 5217,
+    "decisions": 1026,
+    "commands_equal": 56,
+    "commands_logged": 56,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299202,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6169,
+    "decisions": 1216,
+    "commands_equal": 76,
+    "commands_logged": 76,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299202,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 6169,
+    "decisions": 1216,
+    "commands_equal": 69,
+    "commands_logged": 69,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299203,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 3681,
+    "decisions": 719,
+    "commands_equal": 35,
+    "commands_logged": 35,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299203,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 3681,
+    "decisions": 719,
+    "commands_equal": 33,
+    "commands_logged": 33,
+    "first_diff": null,
+    "same_end": true
+   }
+  ]
+ },
+ "one FL call per game (b1) two-process run  vs  single-game in-process FLBatch, GPU": {
+  "n": 16,
+  "identical": 16,
+  "rows": [
+   {
+    "seed": 299000,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 64,
+    "commands_logged": 64,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299000,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 55,
+    "commands_logged": 55,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299001,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6026,
+    "decisions": 1188,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299001,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 6026,
+    "decisions": 1188,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 66,
+    "commands_logged": 66,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 63,
+    "commands_logged": 63,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6203,
+    "decisions": 1223,
+    "commands_equal": 65,
+    "commands_logged": 65,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 6203,
+    "decisions": 1223,
+    "commands_equal": 71,
+    "commands_logged": 71,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299100,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 5725,
+    "decisions": 1127,
+    "commands_equal": 67,
+    "commands_logged": 67,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299100,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 5725,
+    "decisions": 1127,
+    "commands_equal": 73,
+    "commands_logged": 73,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299101,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5168,
+    "decisions": 1016,
+    "commands_equal": 58,
+    "commands_logged": 58,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299101,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 5168,
+    "decisions": 1016,
+    "commands_equal": 61,
+    "commands_logged": 61,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299200,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 4244,
+    "decisions": 831,
+    "commands_equal": 46,
+    "commands_logged": 46,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299200,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 4244,
+    "decisions": 831,
+    "commands_equal": 43,
+    "commands_logged": 43,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299201,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5217,
+    "decisions": 1026,
+    "commands_equal": 59,
+    "commands_logged": 59,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299201,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 5217,
+    "decisions": 1026,
+    "commands_equal": 56,
+    "commands_logged": 56,
+    "first_diff": null,
+    "same_end": true
+   }
+  ]
+ },
+ "padded 2-game FL calls (first pilot)  vs  single-game in-process FLBatch, GPU": {
+  "n": 9,
+  "identical": 8,
+  "rows": [
+   {
+    "seed": 299000,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 64,
+    "commands_logged": 64,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299000,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 55,
+    "commands_logged": 55,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299001,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6026,
+    "decisions": 1188,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299001,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 6026,
+    "decisions": 1188,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 66,
+    "commands_logged": 66,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 63,
+    "commands_logged": 63,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6203,
+    "decisions": 1223,
+    "commands_equal": 65,
+    "commands_logged": 65,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 5096,
+    "decisions": 1002,
+    "commands_equal": 47,
+    "commands_logged": 71,
+    "first_diff": {
+     "tick": 5095,
+     "ref": 1905,
+     "logged": 1888
+    },
+    "same_end": false
+   },
+   {
+    "seed": 299101,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5168,
+    "decisions": 1016,
+    "commands_equal": 58,
+    "commands_logged": 58,
+    "first_diff": null,
+    "same_end": true
+   }
+  ]
+ },
+ "padded 2-game FL calls (first pilot)  vs  FL PolicyService, CPU (fl_exhibition sequence)": {
+  "n": 23,
+  "identical": 21,
+  "rows": [
+   {
+    "seed": 299000,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 64,
+    "commands_logged": 64,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299000,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6184,
+    "decisions": 1219,
+    "commands_equal": 55,
+    "commands_logged": 55,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299001,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 5061,
+    "decisions": 995,
+    "commands_equal": 39,
+    "commands_logged": 62,
+    "first_diff": {
+     "tick": 5060,
+     "ref": 1738,
+     "logged": 1737
+    },
+    "same_end": false
+   },
+   {
+    "seed": 299001,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 6026,
+    "decisions": 1188,
+    "commands_equal": 62,
+    "commands_logged": 62,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 66,
+    "commands_logged": 66,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299002,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 6194,
+    "decisions": 1221,
+    "commands_equal": 63,
+    "commands_logged": 63,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6203,
+    "decisions": 1223,
+    "commands_equal": 65,
+    "commands_logged": 65,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299003,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 5096,
+    "decisions": 1002,
+    "commands_equal": 47,
+    "commands_logged": 71,
+    "first_diff": {
+     "tick": 5095,
+     "ref": 1905,
+     "logged": 1888
+    },
+    "same_end": false
+   },
+   {
+    "seed": 299100,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 5725,
+    "decisions": 1127,
+    "commands_equal": 67,
+    "commands_logged": 67,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299100,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 5725,
+    "decisions": 1127,
+    "commands_equal": 73,
+    "commands_logged": 73,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299101,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5168,
+    "decisions": 1016,
+    "commands_equal": 58,
+    "commands_logged": 58,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299101,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 5168,
+    "decisions": 1016,
+    "commands_equal": 61,
+    "commands_logged": 61,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299102,
+    "seat": 0,
+    "pol": "general",
+    "ticks_compared": 5294,
+    "decisions": 1041,
+    "commands_equal": 14,
+    "commands_logged": 14,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299102,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 5294,
+    "decisions": 1041,
+    "commands_equal": 0,
+    "commands_logged": 0,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299103,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5843,
+    "decisions": 1151,
+    "commands_equal": 77,
+    "commands_logged": 77,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299103,
+    "seat": 1,
+    "pol": "general",
+    "ticks_compared": 5843,
+    "decisions": 1151,
+    "commands_equal": 80,
+    "commands_logged": 80,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299200,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 4244,
+    "decisions": 831,
+    "commands_equal": 46,
+    "commands_logged": 46,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299200,
+    "seat": 1,
+    "pol": "everlight",
+    "ticks_compared": 4244,
+    "decisions": 831,
+    "commands_equal": 43,
+    "commands_logged": 43,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299201,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 5217,
+    "decisions": 1026,
+    "commands_equal": 59,
+    "commands_logged": 59,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299201,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 5217,
+    "decisions": 1026,
+    "commands_equal": 56,
+    "commands_logged": 56,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299202,
+    "seat": 0,
+    "pol": "spec2",
+    "ticks_compared": 6169,
+    "decisions": 1216,
+    "commands_equal": 76,
+    "commands_logged": 76,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299203,
+    "seat": 0,
+    "pol": "everlight",
+    "ticks_compared": 3681,
+    "decisions": 719,
+    "commands_equal": 35,
+    "commands_logged": 35,
+    "first_diff": null,
+    "same_end": true
+   },
+   {
+    "seed": 299203,
+    "seat": 1,
+    "pol": "spec2",
+    "ticks_compared": 3681,
+    "decisions": 719,
+    "commands_equal": 33,
+    "commands_logged": 33,
+    "first_diff": null,
+    "same_end": true
+   }
+  ]
+ }
+}

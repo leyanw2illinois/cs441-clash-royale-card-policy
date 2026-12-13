@@ -1,0 +1,101 @@
+{
+ "A": "spec2",
+ "B": "everlight",
+ "seed0": 299200,
+ "fl_calls": "padded multi-game",
+ "games": 100,
+ "played_now": 100,
+ "n_envs": 25,
+ "wall_s": 767.9,
+ "steps": 20728,
+ "split_s": {
+  "workers": 734.0,
+  "sim": 27.4
+ },
+ "workers": {
+  "spec2": {
+   "ready": "spec2",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/2_6hog_expert/hog26-specialist2.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 7408,
+   "branch": "",
+   "jitter_env": null,
+   "b1": false,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.87,
+     "tensorize": 1.692,
+     "model": 3.821,
+     "decode": 0.197
+    },
+    "acts": 85159,
+    "calls": 4128,
+    "mean_batch": 20.6
+   },
+   "t_fl": 650.0
+  },
+  "everlight": {
+   "ready": "everlight",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR_yes_delay/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/fl_everlight/v15-general-il100-kl5e-2-v80.pt",
+   "adapter": "fl_seat_ev:FLSeatEv",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 7454,
+   "branch": "everlight",
+   "jitter_env": null,
+   "b1": false,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.896,
+     "tensorize": 1.675,
+     "model": 3.516,
+     "decode": 0.181
+    },
+    "acts": 85159,
+    "calls": 4128,
+    "mean_batch": 20.6
+   },
+   "t_fl": 624.1
+  }
+ },
+ "deck": [
+  "HogRider",
+  "Musketeer",
+  "Cannon",
+  "IceGolemite",
+  "IceSpirits",
+  "Skeletons",
+  "Fireball",
+  "Log"
+ ],
+ "flags": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "config": "LadderConfig(decision_ticks=1, max_ticks=8000) defaults: mask version 2, level 11"
+}

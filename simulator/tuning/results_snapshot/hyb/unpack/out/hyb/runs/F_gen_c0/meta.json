@@ -1,0 +1,83 @@
+{
+ "arm": "F_gen_c0",
+ "specs": [
+  {
+   "kind": "fl",
+   "fl": "spec2"
+  },
+  {
+   "kind": "fl",
+   "fl": "general"
+  }
+ ],
+ "agent_seat": 0,
+ "rule_y": 16000,
+ "n_games": 64,
+ "seeds": [
+  236000,
+  236063
+ ],
+ "n_envs": 32,
+ "threads": 2,
+ "wall_s": 1870.6,
+ "games_per_s": 0.0342,
+ "split_s": {
+  "fl": 1789.3,
+  "ours": 0.5,
+  "sim": 64.9,
+  "scan": 11.4
+ },
+ "fl": {
+  "general": {
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/General/checkpoint-step-00000460.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fixes": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "timing": {
+    "per_act_ms": {
+     "obs": 4.735,
+     "tensorize": 5.557,
+     "model": 2.207,
+     "decode": 0.613,
+     "shadow": 0.0
+    },
+    "acts": 77556,
+    "calls": 2468,
+    "mean_batch": 31.4
+   },
+   "rec": {},
+   "rec_err": []
+  },
+  "spec2": {
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/2_6hog_expert/hog26-specialist2.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fixes": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "timing": {
+    "per_act_ms": {
+     "obs": 4.455,
+     "tensorize": 2.529,
+     "model": 2.141,
+     "decode": 0.698,
+     "shadow": 0.0
+    },
+    "acts": 77556,
+    "calls": 2468,
+    "mean_batch": 31.4
+   },
+   "rec": {},
+   "rec_err": []
+  }
+ },
+ "steps": 12430
+}

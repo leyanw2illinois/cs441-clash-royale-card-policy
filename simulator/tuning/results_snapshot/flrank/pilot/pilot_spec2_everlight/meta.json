@@ -1,0 +1,98 @@
+{
+ "A": "spec2",
+ "B": "everlight",
+ "seed0": 299200,
+ "games": 4,
+ "played_now": 4,
+ "n_envs": 2,
+ "wall_s": 307.4,
+ "steps": 10419,
+ "split_s": {
+  "workers": 302.8,
+  "sim": 2.3
+ },
+ "workers": {
+  "spec2": {
+   "ready": "spec2",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/2_6hog_expert/hog26-specialist2.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 5242,
+   "branch": "",
+   "jitter_env": null,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.067,
+     "tensorize": 1.176,
+     "model": 76.963,
+     "decode": 0.132
+    },
+    "acts": 3792,
+    "calls": 2066,
+    "mean_batch": 1.8
+   },
+   "t_fl": 301.2
+  },
+  "everlight": {
+   "ready": "everlight",
+   "native_runner": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR_yes_delay/native_runner/__init__.py",
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/fl_everlight/v15-general-il100-kl5e-2-v80.pt",
+   "adapter": "fl_seat_ev:FLSeatEv",
+   "fix": [
+    "cards",
+    "events",
+    "mult",
+    "phase"
+   ],
+   "voc_n": 1466,
+   "voc_hash": "90823376cb767effd07e76795b29d5ed",
+   "pid": 5386,
+   "branch": "everlight",
+   "jitter_env": null,
+   "bye": true,
+   "timing": {
+    "per_act_ms": {
+     "obs": 0.97,
+     "tensorize": 1.052,
+     "model": 69.178,
+     "decode": 0.132
+    },
+    "acts": 3792,
+    "calls": 2066,
+    "mean_batch": 1.8
+   },
+   "t_fl": 270.8
+  }
+ },
+ "deck": [
+  "HogRider",
+  "Musketeer",
+  "Cannon",
+  "IceGolemite",
+  "IceSpirits",
+  "Skeletons",
+  "Fireball",
+  "Log"
+ ],
+ "flags": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "config": "LadderConfig(decision_ticks=1, max_ticks=8000) defaults: mask version 2, level 11"
+}

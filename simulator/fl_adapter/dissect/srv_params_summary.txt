@@ -1,0 +1,75 @@
+dissect part 1 (2026-12-11, server): exact parameter counts read from the checkpoints' state dicts (float tensors).
+Source: sim/tuning/dissect_params.py -> out/dissect/params.json (every module, sub-module and the 25 largest tensors per model)
+and params_raw.txt. Nothing was downloaded. Every FirstLight checkpoint on the server was counted: General, Hog 2.6
+specialist 2, Everlight v15, and the release's IL checkpoint (checkpoints/IL/checkpoint-step-00029396.pt).
+
+TOTALS
+model                       params        tensors  stage / step              notes
+FL General                  12,684,339    481      ppo-league-snapshot 460   UniversalCardPolicyV4
+FL Hog 2.6 specialist 2     12,684,339    481      ppo-league-snapshot 616   same architecture and config as General
+FL IL (release)             12,684,339    481      imitation 29396           same architecture and config as General
+Everlight v15               17,423,923    497      v4-ppo 80                 wider LSTM (768), larger spatial CNN (128 ch x 5 blocks)
+ours xi_r1 (card model)      4,832,702     89      SL (pre_v3 + xi labels)   EventPolicy, d 256, 5 layers, 8 heads
+ours t_pre_bin_kin_init      5,112,511     99      SL (timing, binary)       same trunk + kinematics features + timing head
+
+FL GENERAL (= spec2 = IL), by top-level module (share of 12,684,339)
+relation_transformer        3,162,464  24.9%  4 blocks, token_dim 256, 8 heads, FFN 1024 (ffn [1024,256] + [256,1024] per block), relation/spatial-pair biases
+lstm_core                   2,101,248  16.6%  LSTM 512 -> 512 (weight_ih [2048,512], weight_hh [2048,512]); RECURRENT, state carried between decisions
+candidate_encoder             898,753   7.1%  output.0 [512,1184] = 738,048
+cross_attention               788,480   6.2%  decoder query (512) over token memory; q_proj [512,512], out_proj [512,512]
+skip connections (7)          593,408   4.7%  scene/spatial/candidate -> policy, scene/spatial/scalar/event -> value
+mechanic_profile_encoder      466,816   3.7%
+input_projection              459,264   3.6%  [512,896] into the LSTM
+location head                 484,352   3.8%  location_condition 229,760 + location_query 229,760 + location_film 16,512 + location_key 8,320 (FiLM on spatial memory, 18x32 cells)
+decoder_step                  398,336   3.1%
+group_encoder                 388,737   3.1%  battle groups (output [.. ,256])
+previous_action_encoder       388,289   3.1%
+spatial_encoder               287,776   2.3%  CNN on the 18x32 board: 14 explicit + 32 learned scatter channels, 64 hidden, 3 res blocks
+decoder_initial               262,656   2.1%  [512,512]
+event_encoder                 244,737   1.9%  32 recent events, 12 features each
+child_encoder                 237,954   1.9%  up to 160 unit "children", 72 features each
+delay_offset_head             230,917   1.8%  5 delay bins (0-200 ms)
+continue_head                 199,426   1.6%  second micro action in the same decision
+card_token_encoder            175,489   1.4%
+action_embedding              139,648   1.1%
+gate_head                     131,842   1.0%  WAIT / ACT
+value_head                    131,585   1.0%
+tower_encoder                 107,008   0.8%
+card_encoder                  105,217   0.8%
+effect / active-effect enc     79,489   0.6%
+scalar_encoder                 18,944   0.1%  18 match scalars
+norms, embeddings (misc)        ~5,000
+Config (all three): board 18x32, decision every 5 ticks (0.25 s), up to 2 micro actions per decision, 5 delay offsets,
+max 8 own cards, 9 opponent card slots, 6 towers, 48 battle groups, 160 children, 32 recent events, 6 action candidates;
+token_dim 256, group_dim 256, child_dim 128, lstm 512, decoder 512, 4 transformer layers, 8 heads.
+
+EVERLIGHT v15 differences (17,423,923)
+lstm_core 4,724,736 (27.1%; [3072,768] x2), spatial_encoder 1,588,512 (9.1%; 128 ch, 5 res blocks), input_projection 688,896 ([768,896]),
+decoder_initial 393,728 ([512,768]), skips/value/gate heads scaled to 768, card_runtime_feature_dim 21 (General 16); all other blocks identical.
+
+OURS, xi_r1 (4,832,702)
+enc (TransformerEncoder)    3,948,800  81.7%  5 layers x 789,760: d 256, 8 heads, FFN 1024, pre-norm, GELU; NOT recurrent
+pos_head                      558,144  11.5%  Linear 512->512, Linear 512->576 (one 18x32 placement map per chosen hand card)
+card_head                     131,585   2.7%  pointer over the 4 hand cards
+ctx MLP (12 scalars)           69,120   1.4%  time, phase bins, own / opp elixir estimate, time since last own / opp play, play counts
+afford MLP                     66,560   1.4%  (elixir - cost) per hand card
+embeddings                     57,856   1.2%  card 125x256 = 32,000; age, x (19), y (33), rank, who, var, type, age-float
+final norm 512, cost buffer 125
+t_pre_bin_kin_init (5,112,511): the same trunk 4,832,702 + kinematics 82,688 (kin_mlp 70,656, kin_arr 3,584, kin_y 8,448)
+  + binary timing head 197,121 (Linear 768->256, Linear 256->1).
+
+TOKENS AT A DECISION
+ours: 46 tokens = 1 context + 40 play-history slots (card, side, x, y, age, rank; both players' card plays only) + 4 hand + 1 next card.
+  There are no unit, tower-HP or event tokens and no recurrent state.
+FL: token memory = 6 towers + 8 own cards + 9 opponent card slots + up to 48 battle groups (pooled from up to 160 unit
+  children), plus 32 event slots (own encoder -> event summary), 6 action candidates, an 18x32 spatial map, relation edges
+  between tokens, the previous action, and an LSTM state carried every 0.25 s. The measured valid counts from the 2,400
+  probe states are in srv_probe_summary.txt ("valid tokens per decision").
+
+FORWARD COST (already measured; same server GPU)
+FL General (rs3 profile, 9-12 other processes sharing the GPU): batch 1, 70.3 ms per decision = obs 1.6 + tensorize 1.6
+  + model 65.6 + decode 1.3; batch 8, 15.1 ms per decision (model 10.5); batch 32, 7.7 (model 2.1); batch 64, 8.3 (model 1.1).
+  Split at batch 1: GPU forward 58 ms, host->device 155 ms (under load); one-thread CPU forward 152 ms (batch 8: 263 ms).
+  About 1,900 CUDA kernel launches per forward. This probe run (20 games batched, 1 process): model 1.5 ms per decision at batch 20.
+ours xi_r1 (dissect_bench_ours.py, with the probe running on the GPU; card logits + all 4 placement maps):
+  GPU 1.46 ms at batch 1, 1.90 ms at batch 8; one-thread CPU 5.4 ms at batch 1, 34.7 ms at batch 8.

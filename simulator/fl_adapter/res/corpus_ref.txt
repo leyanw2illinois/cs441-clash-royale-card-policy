@@ -1,0 +1,10 @@
+sides 1141  plays 58402  plays/min 13.61  hog share 12.8%  own-half 94%  first hog median 17.1s
+  skeletons  n  8899  own-half 99%  top rows [(14, 2984), (8, 787), (13, 728), (12, 675)]
+  the-log    n  6842  own-half 100%  top rows [(14, 3527), (8, 524), (7, 502), (10, 392)]
+  musketeer  n  6666  own-half 99%  top rows [(0, 930), (7, 921), (8, 817), (1, 747)]
+  ice-spirit n  9479  own-half 99%  top rows [(14, 3363), (0, 809), (8, 745), (13, 719)]
+  cannon     n  6003  own-half 100%  top rows [(9, 2475), (13, 1367), (10, 890), (11, 383)]
+  hog-rider  n  7463  own-half 99%  top rows [(14, 6307), (13, 364), (0, 286), (12, 142)]
+  ice-golem  n  9068  own-half 99%  top rows [(14, 4073), (12, 708), (8, 684), (9, 658)]
+  fireball   n  3982  own-half 23%  top rows [(22, 1215), (23, 520), (24, 225), (25, 174)]
+forms [(('ice-spirit', 'unknown'), 9479), (('ice-golem', 'unknown'), 9068), (('skeletons', 'unknown'), 8899), (('hog-rider', 'unknown'), 7463), (('the-log', 'unknown'), 6842), (('musketeer', 'unknown'), 6666), (('cannon', 'unknown'), 6003), (('fireball', 'unknown'), 3982)]

@@ -1,0 +1,70 @@
+11-10 detector fine-tune recipe as found on the server (read 2026-11-18, nothing edited)
+====================================================================================
+
+Server: NCSA ICRN JupyterHub, ~/katacr-detector. 18 Nov session got an A100-SXM4-80GB MIG 2g.20gb slice
+(12 CPU, 226 GB RAM), not the H200 slice; no other GPU process / training job at start; home on a
+1.7 PB NFS share (1.5 PB free, no quota command); ~/katacr-detector = 23 GB before the upload.
+
+Python / env: ~/katacr-detector/envs/det/bin/python (torch 2.2.2+cu121, ultralytics 8.1.24),
+author code at ~/katacr-reproduction/KataCR (sys.path insert), KATACR_DATASET =
+~/katacr-detector/data/Clash-Royale-Detection-Dataset.
+
+Driver: ~/katacr-detector/queue_ft.sh (for D in 1 2, sequential):
+  PY=envs/det/bin/python ; R=~/katacr-detector/data/realset ; W=weights/detector${D}_v0.7.13.pt
+  $PY val_detector.py --detector $D --weights $W --path $R --list test.txt --out results/base_d${D}_realtest.json
+  $PY train_detector_ft.py --detector $D --init $W --real-list $R/train.txt --real-ratio 0.35 \
+      --epochs 10 --datasize 6000 --no-val --name ft_real_d$D  > logs/ft_real_d$D.log
+  $PY val_detector.py --detector $D --weights runs/ft_real_d$D/weights/last.pt --out results/ft_real_d${D}_authorval.json
+  $PY val_detector.py --detector $D --weights runs/ft_real_d$D/weights/last.pt --path $R --list test.txt --out results/ft_real_d${D}_realtest.json
+
+train_detector_ft.py (in-process patches, author code unchanged):
+  - verify_image_label wrapped: AxisError/ValueError -> empty label (0,6).
+  - MixedCRDataset(CRDataset): each train sample is, with prob --real-ratio (0.35), a random frame of a
+    second CRDataset built from --real-list (absolute image paths, label = same path .txt, rect=False,
+    augment=False), else the author's sprite generator sample. Prints "[mixed] real images N ratio 0.35".
+  - custom_dataset.train_datasize = --datasize (6000 samples per epoch).
+  - data.yaml = katacr/yolov8/detector{D}/data.yaml with path = <author dataset>/images/part2,
+    val = yolo_annotation.txt (author real validation set, 6,939 images), train = None.
+  - cfg = ClashRoyale.yaml + epochs 10, batch 16, imgsz 896 (from yaml), device 0, workers 12, SGD,
+    lr0 0.002, lrf 0.1, cos_lr, warmup_epochs 0.5, momentum 0.937, wd 0.0005, mosaic 0, rect True,
+    amp, pretrained, save_period 1, val False (ultralytics still validates on the author val set at the
+    final epoch -> results.csv last row), plots False. Output runs/<name>/ (weights/last.pt, best.pt, epochN.pt).
+  - No class-order assert in the 11-10 script.
+
+val_detector.py: YOLO_CR(weights).val(imgsz 896, batch 16, rect, split val) on the author val list
+  (or --path/--list), per-class p/r/map50/map to results/<name>.json.
+
+Timing (logs/queue.log, UTC 11-10): ft_real_d1 10:06-11:14 (68 min), ft_real_d2 11:17-12:20 (63 min),
+  each on the H200 slice. Real set then: data/realset, 1,622 train frames ("[mixed] real images 1622").
+Final-epoch row of runs/ft_real_d1/results.csv: train box 0.1729 cls 0.1297 dfl 0.7574,
+  P 0.914 R 0.810 mAP50 0.855 mAP50-95 0.651 (author val).
+
+11-18 ft_clock adaptation (new files only):
+  ~/katacr-detector/train_detector_ft_clock.py = copy of train_detector_ft.py + in-process network block,
+    checkpoint-vs-data.yaml class-order assert (+ trainer names assert), --expect-real count assert,
+    empty-batch loss patch (CRDetectionLoss.preprocess), finite-loss check, --sanity-iters, refuses an
+    existing run dir. Recipe arguments unchanged.
+  Real list: ~/katacr-detector/data/realset_bundle_20261117/train_abs.txt (bundle train.txt with absolute paths).
+
+11-18/19 run log (server UTC)
+-----------------------------
+Upload: 40 parts + SHA256SUMS -> ~/katacr-detector/data/realset_bundle_20261117/archive/; sha256sum -c parts OK;
+  cat -> tar.gz 359,518,353 B, sha256 011ae6f2...6e87 = expected; extracted to .../realset_bundle_20261117/realset_bundle/
+  2,922 train + 98 val images, each with .txt; all 576x896.
+Sanity: ft_clock_sanity_d1 (6 iters): class order OK (85 names), "[mixed] real images 2922", finite losses, 12.4 GB GPU.
+Run: nohup bash run_ft_clock.sh  (00:13) -> ft_clock_d1 train 00:13-01:18 (65 min), authorval eval 01:21.
+  ft_clock_d2 stopped 01:58 at epoch 7 iter 2281 by the new strict finite-loss check (box loss inf in one batch;
+  11-10 ft_real_d2 / ft_nospell_d2 logs show the same inf and continued). runs/ft_clock_d2 kept (partial, epochs 1-6);
+  its results renamed *_partial_e6_*.
+  Restart: nohup bash run_ft_clock_d2.sh _r2 (02:04) with --nonfinite warn -> ft_clock_d2_r2 train 02:04-03:09 (65 min),
+  3 non-finite iterations of 3750; evals done 03:12.
+Results (mAP50 / mAP50-95):
+  author val (6,939):  d1 base 0.842/0.624  ft_real 0.856/0.653  ft_clock 0.856/0.657
+                       d2 base 0.879/0.748  ft_real 0.875/0.760  ft_clock(r2) 0.883/0.766
+  bundle val_rf (98):  d1 base 0.602/0.375  ft_real 0.571/0.367  ft_clock 0.686/0.477
+                       d2 base 0.619/0.401  ft_real 0.643/0.413  ft_clock(r2) 0.768/0.561
+Weights (not downloaded):
+  runs/ft_clock_d1/weights/last.pt  87,785,065 B sha256 da1b3713daab764a7d62f8fbdf1cb1867b10e6d7daeadbd3f9c7e9c57e8dbdf7
+  runs/ft_clock_d1/weights/best.pt  87,785,065 B sha256 ec279b33cdecb1ea43ce8f3926588e7b0139da9c51a39f5cb831f1394c66ee35
+  runs/ft_clock_d2_r2/weights/last.pt 87,785,321 B sha256 cf41919e48ce560e35be61507741fd736089d5e22a947b1c9d5d4feeba7fb819
+  runs/ft_clock_d2_r2/weights/best.pt 87,785,321 B sha256 0dcf76d007ec2027e71a0e8a88ff77a0b87e0670e991281f25c4f6c257c7475c

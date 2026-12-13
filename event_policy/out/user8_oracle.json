@@ -1,0 +1,55 @@
+{
+ "n": 313,
+ "n_groups": 8,
+ "card_top1": {
+  "mean": 0.5527,
+  "lo": 0.4847,
+  "hi": 0.6231
+ },
+ "card_nll": {
+  "mean": 0.9828,
+  "lo": 0.8671,
+  "hi": 1.0683
+ },
+ "pos_within1_given_card": {
+  "mean": 0.4313,
+  "lo": 0.3791,
+  "hi": 0.4852
+ },
+ "pos_exact_given_card": {
+  "mean": 0.2045,
+  "lo": 0.1656,
+  "hi": 0.2401
+ },
+ "pos_nll_given_card": {
+  "mean": 3.7956,
+  "lo": 3.5586,
+  "hi": 4.0598
+ },
+ "card_and_within1": {
+  "mean": 0.246,
+  "lo": 0.2033,
+  "hi": 0.2866
+ },
+ "expert_card_share": {
+  "skeletons": 0.153,
+  "hog-rider": 0.147,
+  "ice-spirit": 0.147,
+  "musketeer": 0.141,
+  "ice-golem": 0.141,
+  "the-log": 0.102,
+  "cannon": 0.093,
+  "fireball": 0.077
+ },
+ "model_card_share": {
+  "musketeer": 0.182,
+  "ice-golem": 0.153,
+  "ice-spirit": 0.131,
+  "skeletons": 0.128,
+  "hog-rider": 0.121,
+  "the-log": 0.118,
+  "fireball": 0.089,
+  "cannon": 0.077
+ },
+ "prior_in_hand_top1": null
+}

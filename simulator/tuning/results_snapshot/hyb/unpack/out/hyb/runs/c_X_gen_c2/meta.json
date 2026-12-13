@@ -1,0 +1,57 @@
+{
+ "arm": "c_X_gen_c2",
+ "specs": [
+  {
+   "kind": "ours"
+  },
+  {
+   "kind": "fl",
+   "fl": "general"
+  }
+ ],
+ "agent_seat": 0,
+ "rule_y": 16000,
+ "n_games": 18,
+ "seeds": [
+  8102332,
+  8102349
+ ],
+ "n_envs": 18,
+ "threads": 2,
+ "wall_s": 160.3,
+ "games_per_s": 0.1123,
+ "split_s": {
+  "fl": 121.7,
+  "ours": 27.7,
+  "sim": 6.6,
+  "scan": 2.8
+ },
+ "fl": {
+  "general": {
+   "ckpt": "/home/leyanw2/katacr-reproduction/third_party/FirstLight_CR/checkpoints/General/checkpoint-step-00000460.pt",
+   "adapter": "fl_seat2:FLSeat2",
+   "fixes": [
+    "cards",
+    "events",
+    "mult",
+    "pend",
+    "phase"
+   ],
+   "timing": {
+    "per_act_ms": {
+     "obs": 1.532,
+     "tensorize": 1.907,
+     "model": 2.969,
+     "decode": 0.171,
+     "shadow": 0.0
+    },
+    "acts": 18370,
+    "calls": 1224,
+    "mean_batch": 15.0
+   },
+   "rec": {},
+   "rec_err": []
+  }
+ },
+ "steps": 6209
+}
